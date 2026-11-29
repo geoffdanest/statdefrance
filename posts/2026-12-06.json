@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "slot": "matin",
+  "num": "N° 100",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Énergie",
+  "template": "halteres",
+  "title": "Sobriété : la France a consommé 17 % de gaz en moins qu’avant la crise.",
+  "legend_a": "2018-2019",
+  "legend_b": "2022-2023",
+  "scale": "Gaz consommé en un an (août à juillet), en TWh",
+  "range": [
+    100,
+    450
+  ],
+  "step": 50,
+  "decimals": 0,
+  "rows": [
+    {
+      "name": "Industrie",
+      "a": 144.4,
+      "b": 109.8
+    },
+    {
+      "name": "Autres usages",
+      "a": 294.8,
+      "b": 254.6
+    },
+    {
+      "name": "Total",
+      "a": 439.2,
+      "b": 364.4,
+      "highlight": true
+    }
+  ],
+  "source": "ODRÉ, gaz 2022-2023",
+  "source_url": "https://odre.opendatasoft.com/explore/dataset/indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine/",
+  "dataset_id": "odre:indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine",
+  "question": "Tu as baissé le chauffage ?",
+  "calc": "indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine, 53 semaines du 01/08/2022 au 31/07/2023, sommes en TWh, colonnes _2018 (même période 2018-2019) et _2022 : consommation_industriel_total 144,4 → 109,8 (−24,0 %) ; consommation_dp_corr_totale (réseaux de distribution, corrigé du climat) 294,8 → 254,6 (−13,6 %) ; consommation_finale_corr_totale 439,2 → 364,4 (−17,0 %).",
+  "caption": "On disait que la sobriété ne servirait à rien. Les compteurs disent l’inverse.\n\nEntre août 2022 et juillet 2023, au plus fort de la crise de l’énergie, la France a consommé 17 % de gaz en moins qu’en 2018-2019, à météo comparable. L’industrie a réduit d’un quart.\n\nÀ noter : « autres usages » : logements, commerces, bureaux… ; hors centrales électriques ; chiffres corrigés des écarts de météo.\n\nTu as baissé le chauffage ?\n\nSource : ODRÉ (GRTgaz, Teréga), « Suivi des consommations de gaz par semaine - Période 2022/2023 »\nhttps://odre.opendatasoft.com/explore/dataset/indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine/\n\n#statdefrance #opendata #energie #gaz #sobriete #chauffage"
+}

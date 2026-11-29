@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "slot": "matin",
+  "num": "N° 094",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Transports",
+  "template": "unsurn",
+  "n": 5,
+  "label": "Un soir de novembre 2026, une gare équipée sur cinq avait un ascenseur ou un escalator en panne.",
+  "source": "SNCF, état des ascenseurs en gare (nov. 2026)",
+  "source_url": "https://ressources.data.sncf.com/explore/dataset/etat-fonctionnement-elevatique-gare/",
+  "dataset_id": "sncf:etat-fonctionnement-elevatique-gare",
+  "question": "Ça t’est déjà arrivé ?",
+  "calc": "etat-fonctionnement-elevatique-gare, relevé du 22/11/2026 vers 21h30 (heure de Paris, last_modified 2026-11-22T20:30Z) : 2 550 équipements dans 605 gares ; 170 KO, 116 INCONNU, 2 264 OK. Gares avec au moins un équipement KO : 120 / 605 = 19,8 %. KO parmi les états connus : 170 / 2 434 = 7,0 %.",
+  "caption": "Fauteuil, poussette, valise : en gare, l’ascenseur ne suit pas toujours.\n\nLe 22 novembre au soir, 170 ascenseurs et escalators étaient hors service dans les gares SNCF. Résultat : une gare équipée sur cinq avait au moins un appareil en panne. Ce jeudi, c’est la Journée internationale des personnes handicapées.\n\nÀ noter : photographie à un instant donné ; l’état est mis à jour toutes les heures.\n\nÇa t’est déjà arrivé ?\n\nSource : SNCF, « Etat de fonctionnement des équipements d’élévatique en gare »\nhttps://ressources.data.sncf.com/explore/dataset/etat-fonctionnement-elevatique-gare/\n\n#statdefrance #opendata #transports #sncf #accessibilite #handicap"
+}

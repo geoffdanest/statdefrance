@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "slot": "soir",
+  "num": "N° 095",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Travail",
+  "template": "carte",
+  "number": 79,
+  "unit": "millions de jours",
+  "hook": "d’arrêt liés au travail en 2024 : 40 % de plus qu’en 2015.",
+  "source": "Assurance Maladie, risques pro 2024",
+  "source_url": "https://data.ameli.fr/explore/dataset/arrets-de-travail-par-secteur-d-activite-naf-1-et-naf-5/",
+  "dataset_id": "ameli:arrets-de-travail-par-secteur-d-activite-naf-1-et-naf-5",
+  "question": "Ça te surprend ?",
+  "calc": "arrets-de-travail-par-secteur-d-activite-naf-1-et-naf-5, ligne « Tous secteurs confondus » (code_naf5=TOUS), risque « Tous risques confondus », nb_jours_arret_travail : 2015 56 305 940 ; 2024 78 886 247 (+40,1 %). 2024 : accidents du travail 54 034 448 ; trajet 8 833 811 ; maladies professionnelles 16 017 988.",
+  "caption": "Le travail abîme de plus en plus de journées.\n\nEn 2024, les accidents du travail, les accidents de trajet et les maladies professionnelles ont coûté 79 millions de jours d’arrêt aux salariés du privé. C’est 40 % de plus qu’en 2015.\n\nÀ noter : le nombre de salariés a lui aussi augmenté sur la période.\n\nÇa te surprend ?\n\nSource : Assurance Maladie, « Risques professionnels : arrêts de travail par secteur d’activité (NAF 1 et NAF 5) »\nhttps://data.ameli.fr/explore/dataset/arrets-de-travail-par-secteur-d-activite-naf-1-et-naf-5/\n\n#statdefrance #opendata #travail #sante #accidentsdutravail #assurancemaladie"
+}

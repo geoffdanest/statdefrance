@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "slot": "soir",
+  "num": "N° 101",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Santé",
+  "template": "grille",
+  "pct": 18,
+  "label": "des assurés en mutuelle individuelle n’ont pas la chambre seule remboursée.",
+  "source": "DREES, enquête complémentaires santé 2023",
+  "source_url": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/datastory-oc-9-4-duree-prise-en-charge-chambre/",
+  "dataset_id": "drees:datastory-oc-9-4-duree-prise-en-charge-chambre",
+  "question": "Ta mutuelle la rembourse ?",
+  "calc": "datastory-oc-9-4-duree-prise-en-charge-chambre, 2023, famille_d_organismes=Ensemble, en % des bénéficiaires, « 5. Pas de prise en charge » : contrats individuels 18 ; contrats collectifs 4 ; ensemble 10. Prise en charge illimitée : individuels 59, collectifs 79.",
+  "caption": "Hospitalisé, tu veux une chambre seule ? Ça dépend de ta mutuelle.\n\nEn 2023, 18 % des personnes couvertes par une mutuelle individuelle n’avaient aucun remboursement pour une chambre particulière à l’hôpital. Avec une mutuelle d’entreprise, c’est 4 %.\n\nTa mutuelle la rembourse ?\n\nSource : DREES, « Datastory OC - 3.3 Durée maximale de la prise en charge d’une chambre particulière à l’hôpital »\nhttps://data.drees.solidarites-sante.gouv.fr/explore/dataset/datastory-oc-9-4-duree-prise-en-charge-chambre/\n\n#statdefrance #opendata #sante #mutuelle #hopital #drees"
+}

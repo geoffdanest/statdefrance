@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "slot": "soir",
+  "num": "N° 093",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Logement",
+  "template": "compare",
+  "title": "En Guyane, près de 9 logements sur 100 n’ont pas l’électricité.",
+  "per_dot": 0.2,
+  "dot_unit": "% des logements",
+  "rows": [
+    {
+      "name": "Guyane",
+      "value": 8.9,
+      "highlight": true
+    },
+    {
+      "name": "Guadeloupe",
+      "value": 1.5
+    },
+    {
+      "name": "Martinique",
+      "value": 1.1
+    },
+    {
+      "name": "La Réunion",
+      "value": 0.6
+    }
+  ],
+  "source": "Insee, recensement 2023 (DOM)",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_RP_LOGEMENT_DOM_PRINC",
+  "dataset_id": "insee:DS_RP_LOGEMENT_DOM_PRINC",
+  "question": "Tu le savais ?",
+  "calc": "DS_RP_LOGEMENT_DOM_PRINC, 2023, GEO_OBJECT=DEP, résidences principales, toutes autres dimensions à _T, ELEC=0 / ELEC=_T : Guyane 7 877 / 88 425 = 8,9 % ; Guadeloupe 2 705 / 179 833 = 1,5 % ; Martinique 1 919 / 171 743 = 1,1 % ; La Réunion 2 105 / 359 288 = 0,6 %. Guyane 2012 : 13,4 %. Mayotte absente du jeu.",
+  "caption": "En 2023, des milliers de foyers français vivent encore sans électricité.\n\nEn Guyane, près de 8 000 résidences principales n’ont pas l’électricité : 9 % des logements. À La Réunion, c’est moins de 1 %.\n\nÀ noter : Mayotte n’est pas couverte par ce jeu de données.\n\nTu le savais ?\n\nSource : Insee, « Logements dans les départements d’Outre-mer (DOM) - Principaux indicateurs »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_RP_LOGEMENT_DOM_PRINC\n\n#statdefrance #opendata #logement #outremer #guyane #electricite"
+}

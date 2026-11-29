@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "slot": "matin",
+  "num": "N° 096",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Institutions",
+  "template": "hemicycle",
+  "pct": 25,
+  "title": "Préfets : la première femme n’est arrivée qu’en 1981.",
+  "label": "de femmes chez les préfets depuis 2010",
+  "source": "Archives nationales, préfets depuis 1800",
+  "source_url": "https://www.data.gouv.fr/datasets/prefets-et-prefetes-francais-depuis-1800",
+  "dataset_id": "642e445d0d25370b8c538672",
+  "question": "Tu aurais dit quelle année ?",
+  "calc": "prefets-et-prefetes-francais-depuis-1800 : 3 918 personnes, 99 « féminin ». Année du premier poste en département (première date de « Poste en département (dates) ») : première femme 1981 (Yvette Chassagne, Loir-et-Cher). Premier poste à partir de 2010 : 62 femmes sur 250 = 24,8 % (2010-2019 : 40/159 ; 2020-2026 : 22/91).",
+  "caption": "Plus de 200 ans de préfets, et presque que des hommes.\n\nDepuis 1800, seules 99 femmes figurent parmi les préfets recensés. La toute première a pris son poste en 1981, dans le Loir-et-Cher. Depuis 2010, c’est une nomination sur quatre.\n\nÀ noter : d’après les dossiers recensés par les Archives nationales, qui s’enrichissent au fil des versements.\n\nTu aurais dit quelle année ?\n\nSource : Ministère de la Culture (Archives nationales), « Préfets et préfètes français depuis 1800 », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/prefets-et-prefetes-francais-depuis-1800\n\n#statdefrance #opendata #institutions #prefets #egalite #histoire"
+}

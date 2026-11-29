@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-05",
+  "slot": "soir",
+  "num": "N° 099",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Transports",
+  "template": "classement",
+  "title": "Paris–Chambéry : le TGV le plus souvent en retard de France.",
+  "axis_label": "TGV à l’heure en 2025, liaisons nationales",
+  "range": [
+    70,
+    95
+  ],
+  "step": 5,
+  "value_suffix": " %",
+  "rows": [
+    {
+      "name": "Paris–Chambéry",
+      "value": 74.7,
+      "highlight": true
+    },
+    {
+      "name": "Lyon–Chessy",
+      "value": 75.2
+    },
+    {
+      "name": "Lyon–Lille",
+      "value": 77.2
+    },
+    {
+      "name": "Moyenne",
+      "value": 85.2
+    },
+    {
+      "name": "Paris–Brest",
+      "value": 91.4
+    }
+  ],
+  "source": "SNCF, régularité TGV par liaison 2025",
+  "source_url": "https://ressources.data.sncf.com/explore/dataset/regularite-mensuelle-tgv-aqst/",
+  "dataset_id": "sncf:regularite-mensuelle-tgv-aqst",
+  "question": "Ta ligne fait mieux ?",
+  "calc": "regularite-mensuelle-tgv-aqst, service National, 12 mois de 2025, deux sens regroupés, liaisons > 2 000 trains prévus : à l’heure = 1 − Σ nb_train_retard_arrivee / Σ (nb_train_prevu − nb_annulation). Chambéry–Paris Lyon 1 413/5 585 → 74,7 % ; Lyon Part-Dieu–Marne-la-Vallée-Chessy 2 200/8 855 → 75,2 % ; Lille–Lyon 1 901/8 337 → 77,2 % ; Brest–Paris Montparnasse 566/6 577 → 91,4 % ; ensemble des 55 liaisons 85,2 %.",
+  "caption": "Un TGV sur quatre en retard : bienvenue sur Paris–Chambéry.\n\nEn 2025, seuls 75 % des TGV entre Paris et Chambéry sont arrivés à l’heure, le pire score des liaisons nationales. Paris–Brest fait figure de bon élève avec 91 %.\n\nÀ noter : un train compte en retard au-delà de 5 à 15 minutes selon la durée du trajet.\n\nTa ligne fait mieux ?\n\nSource : SNCF, « Régularité mensuelle TGV par liaisons »\nhttps://ressources.data.sncf.com/explore/dataset/regularite-mensuelle-tgv-aqst/\n\n#statdefrance #opendata #transports #sncf #tgv #retards"
+}

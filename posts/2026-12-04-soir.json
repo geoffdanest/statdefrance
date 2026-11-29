@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "slot": "soir",
+  "num": "N° 097",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Démographie",
+  "template": "colonnes",
+  "title": "Mortalité des bébés : la France ne progresse plus depuis 2011.",
+  "series": [
+    [
+      2005,
+      3.8
+    ],
+    [
+      2011,
+      3.5
+    ],
+    [
+      2015,
+      3.7
+    ],
+    [
+      2020,
+      3.6
+    ],
+    [
+      2022,
+      3.9
+    ],
+    [
+      2024,
+      4.1
+    ],
+    [
+      2025,
+      4.0
+    ]
+  ],
+  "per_dot": 0.3,
+  "dot_unit": "décès pour 1 000 naissances",
+  "decimals": 1,
+  "source": "Insee, décès et mortalité 2025",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DECES_MORTALITE_SERIES",
+  "dataset_id": "insee:DS_DECES_MORTALITE_SERIES",
+  "question": "Tu t’en doutais ?",
+  "calc": "DS_DECES_MORTALITE_SERIES, EC_MEASURE=MOR_INF_RT (taux de mortalité infantile, pour mille), FREQ=A, GEO=F (France), SEX=_T : 2005 3,8 ; 2011 3,5 (minimum, aussi 2012 et 2014) ; 2015 3,7 ; 2020 3,6 ; 2022 3,9 ; 2024 4,1 ; 2025 4,0.",
+  "caption": "On croyait que ça ne pouvait que s’améliorer. Raté.\n\nEn 2025, 4 bébés sur 1 000 sont morts avant leur premier anniversaire. En 2011, c’était 3,5. La baisse s’est arrêtée, puis le taux est reparti à la hausse.\n\nÀ noter : le chiffre de 2025 est encore provisoire.\n\nTu t’en doutais ?\n\nSource : Insee, « Décès et mortalité - séries longues »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DECES_MORTALITE_SERIES\n\n#statdefrance #opendata #demographie #sante #bebes #insee"
+}

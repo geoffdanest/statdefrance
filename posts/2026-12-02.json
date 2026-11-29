@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "slot": "matin",
+  "num": "N° 092",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Environnement",
+  "template": "matrice",
+  "display": "+66%",
+  "label": "d’investissements de l’industrie pour l’environnement en trois ans.",
+  "history": [
+    [
+      "2021",
+      "1,8 Md€"
+    ],
+    [
+      "2022",
+      "2,3 Md€"
+    ],
+    [
+      "2023",
+      "2,7 Md€"
+    ],
+    [
+      "2024",
+      "3,1 Md€"
+    ]
+  ],
+  "source": "Insee, enquête Antipol 2024",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ANTIPOL",
+  "dataset_id": "insee:DS_ANTIPOL",
+  "question": "C’est beaucoup ou peu ?",
+  "calc": "DS_ANTIPOL, ENVT_DEPINV=2 (total des investissements), ENVT_DOMAIN=_T, ACTIVITY=_T, NB_EMPL=_T, GEO=F, millions d’euros courants, série comparable depuis 2021 (COMPARE_TIME=1_2021) : 2021 1 847,6 ; 2022 2 279,0 ; 2023 2 650,8 ; 2024 3 067,7. 2024/2021 = 1,660. En 2024 : économies d’énergie 721,4 + énergies renouvelables 811,9 = 1 533,3 (50 %).",
+  "caption": "Les usines n’ont jamais autant investi pour polluer moins.\n\nEn 2024, l’industrie a investi 3,1 milliards d’euros pour protéger l’environnement, 66 % de plus qu’en 2021. La moitié va à l’énergie : économiser et produire du renouvelable.\n\nÀ noter : montants sans retirer l’inflation ; l’enquête a changé en 2021, d’où la comparaison depuis cette date.\n\nC’est beaucoup ou peu ?\n\nSource : Insee, « Enquête annuelle sur les investissements pour protéger l’environnement (Antipol) »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ANTIPOL\n\n#statdefrance #opendata #environnement #industrie #climat #energie"
+}

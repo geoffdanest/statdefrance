@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "slot": "soir",
+  "num": "N° 089",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Transports",
+  "template": "bulles",
+  "title": "Paris Gare du Nord voit passer 13 fois plus de voyageurs que Marseille.",
+  "unit": "millions",
+  "rows": [
+    {
+      "name": "Paris Gare du Nord",
+      "value": 263.2,
+      "highlight": true
+    },
+    {
+      "name": "Lyon Part-Dieu",
+      "value": 47.3
+    },
+    {
+      "name": "Marseille Saint-Charles",
+      "value": 19.8
+    }
+  ],
+  "source": "SNCF, fréquentation des gares 2025",
+  "source_url": "https://ressources.data.sncf.com/explore/dataset/frequentation-gares/",
+  "dataset_id": "sncf:frequentation-gares",
+  "question": "Tu passes par laquelle ?",
+  "calc": "frequentation-gares, colonne total_voyageurs_2025 : Paris Gare du Nord 263 160 032 ; Lyon Part-Dieu 47 278 206 (1re hors Paris) ; Marseille Saint-Charles 19 793 826. Ratio GdN / St-Charles = 13,3. Les 2 486 plus petites gares (sur 2 998) cumulent moins que Gare du Nord.",
+  "caption": "Une seule gare parisienne, et le reste de la France paraît minuscule.\n\nEn 2025, 263 millions de voyageurs sont passés par Paris Gare du Nord, la plus fréquentée du pays. C’est 13 fois plus que Marseille Saint-Charles. À elle seule, elle pèse autant que les 2 486 plus petites gares de France réunies.\n\nTu passes par laquelle ?\n\nSource : SNCF, « Fréquentation en gares »\nhttps://ressources.data.sncf.com/explore/dataset/frequentation-gares/\n\n#statdefrance #opendata #transports #sncf #gares #paris"
+}
