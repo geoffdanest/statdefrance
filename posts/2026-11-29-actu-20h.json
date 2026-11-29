@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Santé",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 29.11",
+  "une": [
+    "Le Sénat recule sur l'impôt des malades chroniques.",
+    "« Nous ne sommes collectivement pas prêts », admet la rapporteure."
+  ],
+  "photo": "posts/photos/2026-11-29-actu-20h.jpg",
+  "photo_credit": "Photo : Diane A. Reid, domaine public",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Patient_room_with_hospital_bed.jpg",
+  "photo_focus": 0.5,
+  "source": "Public Sénat, Le Monde (29/11/2026)",
+  "source_url": "https://www.publicsenat.fr/actualites/politique/le-senat-supprime-la-fiscalisation-des-indemnites-journalieres-pour-les-affections-de-longue-duree",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente exploitable. Deux collectes (affections de longue durée, ALD, bénéficiaires ALD, indemnités journalières, arrêts de travail/maladie, maladies chroniques, prix agricoles) : les jeux Ameli « effectifs » et « comorbidités » et le jeu DREES « dépenses de santé et restes à charge » ont été coupés à 12 Mo (fichiers incomplets, sans meta.json, écartés du index) ; restent la couverture des risques sociaux par les assureurs privés (DREES, hors sujet : prévoyance privée, pas les indemnités de la Sécurité sociale) et des jeux Odissé par maladie (SLA, hépatites : trop étroits). data.ameli.fr et data.drees ne sont pas joignables depuis l'environnement. Post « une » seule, sans chiffre calculé. Faits de la une : seconde délibération du Sénat le dimanche 29/11/2026 supprimant la fiscalisation intégrale des indemnités journalières liées aux ALD votée plus tôt dans la semaine (Public Sénat 29/11 17h09 ; titre Le Monde du 29/11 « Budget 2027 : le Sénat fait machine arrière sur la fiscalisation des affections longue durée »). Citation exacte de Christine Lavarde, rapporteure générale (LR), rapportée par Public Sénat : « nous ne sommes collectivement pas prêts pour une fiscalisation de ces indemnités ». Sujets écartés : mobilisation du 1er décembre (sujet du post de 12h), affaire Boulin (décès, enquête), affaire des « fuites » au profit du RN et Sarkozy (affaires judiciaires), rugby et sport, élections en Espagne (étranger), heurts de Biarritz (violences), Glucksmann/Hollande (un seul média).",
+  "news_topic": "Budget 2027 : le Sénat revient sur l'imposition complète des indemnités journalières des malades en ALD",
+  "news_links": [
+    "https://www.publicsenat.fr/actualites/politique/le-senat-supprime-la-fiscalisation-des-indemnites-journalieres-pour-les-affections-de-longue-duree",
+    "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html",
+    "https://www.publicsenat.fr/actualites/politique/taxation-totale-des-indemnites-pour-affections-de-longue-duree-les-senateurs-lr-font-machine-arriere-et-vont-demander-un-nouveau-vote"
+  ],
+  "caption": "Arrêts maladie des malades de longue durée : le Sénat revient sur son vote.\n\nCe dimanche, lors d'un second vote sur le budget 2027, les sénateurs ont supprimé l'imposition complète des indemnités versées pendant un arrêt maladie lié à une affection de longue durée (cancer, AVC, Alzheimer…), qu'ils avaient adoptée plus tôt dans la semaine. « Nous ne sommes collectivement pas prêts pour une fiscalisation de ces indemnités », a reconnu la rapporteure générale du budget, Christine Lavarde. Le budget reste en discussion au Parlement.\n\nSource : Public Sénat, Le Monde\nhttps://www.publicsenat.fr/actualites/politique/le-senat-supprime-la-fiscalisation-des-indemnites-journalieres-pour-les-affections-de-longue-duree\nPhoto : Diane A. Reid, domaine public\n\n#statdefrance #actu #budget2027 #senat #sante #arretmaladie #impots"
+}
