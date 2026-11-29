@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "6b080c646874c037b158cd43",
+  "title": "Communes de la région Centre-Val de Loire",
+  "page": "https://www.data.gouv.fr/datasets/communes-de-la-region-centre-val-de-loire",
+  "organization": "DRANE Centre-Val de Loire",
+  "description": "**Liste des communes** de la **région Centre-Val de Loire** (Cher, Eure-et-Loir, Indre, Indre-et-Loire, Loir-et-Cher, Loiret).\n\nL’objectif principal est de fournir une version **lisible, homogène et prête à l’emploi** pour toute personne amenée à manipuler des données, que ce soit dans des outils de type Grist, des tableaux de bord, des indicateurs ou d’autres applications métier.\n\nLes libellés des colonnes sont volontairement verbeux et en français clair afin de faciliter la compréhension et l’utilisation directe, sans avoir à renommer les champs.\n\nUne colonne **Commune** permet de faciliter l’identification en limitant les erreurs, notamment lors de la sélection d’une commune dans un formulaire Grist. Elle distingue les homonymes par le département (exemple : Amilly · 28 Eure-et-Loir).\n\n## Contenu\n\nLe fichier contient notamment les informations suivantes :\n\n* Nom de la commune et libellé **Commune** pour la sélection\n* Code INSEE et SIREN de la commune\n* Département\n* EPCI de rattachement : nom, SIREN et nature juridique\n\n## Sources utilisées\n\n* Liste des communes de la région Centre-Val de Loire, produite à partir de l’[API Géo](https://geo.api.gouv.fr) : nom, code INSEE, SIREN, département et EPCI\n\n## Traitements spécifiques\n\n* Conservation des seules communes de Centre-Val de Loire (code région INSEE `24`)\n* Harmonisation et simplification des données pour une meilleure lisibilité (accents manquants, ponctuation, typographie, etc.)\n* Séparation des colonnes du fichier CS",
+  "resource_title": "drane-cvl-communes-region-centre-val-de-loire.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/communes-de-la-region-centre-val-de-loire/20261126-111023/drane-cvl-communes-region-centre-val-de-loire-2026-11-26.csv",
+  "last_modified": "2026-11-26T11:10:31.736000+00:00",
+  "license": "lov2",
+  "origin": "theme",
+  "label": "Territoires",
+  "query": "communes",
+  "news": []
+}

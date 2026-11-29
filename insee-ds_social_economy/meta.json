@@ -1,0 +1,18 @@
+{
+  "source": "insee",
+  "dataset_id": "insee:DS_SOCIAL_ECONOMY",
+  "title": "L'économie sociale et solidaire",
+  "page": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_SOCIAL_ECONOMY",
+  "organization": "Insee",
+  "description": "L'économie sociale et solidaire regroupe des entreprises (au sens unités légales) dont la forme juridique est celle d'une coopérative, d'une mutuelle, d'une association ou d'une fondation ainsi que des organismes privés à but non lucratif. Les données sur les effectifs sont déclinées par sexe. Le champ est celui des postes de travail (hors intérimaires), sur la France hors Mayotte, actifs durant la dernière semaine de décembre ou en équivalent temps plein sur l’année selon les tableaux. \nLes secteurs d’activité correspondent à l’activité principale exercée par l’établissement employeur (APET) pour les données exprimées en nombre de salariés ou en nombre d’établissements. Les secteurs d’activité correspondent à l’activité principale exercée par l’unité légale (APEN) pour les données exprimées en nombre d’unités légales.",
+  "resource_title": "DS_SOCIAL_ECONOMY",
+  "resource_url": "https://api.insee.fr/melodi/file/DS_SOCIAL_ECONOMY/DS_SOCIAL_ECONOMY_2023_CSV_FR",
+  "last_modified": "2026-07-28T12:22:22.187929971",
+  "license": "Licence ouverte Etalab",
+  "num_observations": 5558,
+  "origin": "theme",
+  "label": "Économie",
+  "query": "Économie",
+  "news": [],
+  "lecture": "CSV séparé par « ; ». Valeur = OBS_VALUE. Les colonnes contiennent des codes : leurs libellés sont dans labels.csv (COD_VAR/LIB_VAR pour les colonnes, COD_MOD/LIB_MOD pour les valeurs)."
+}

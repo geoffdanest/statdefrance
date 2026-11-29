@@ -1,0 +1,17 @@
+{
+  "source": "odre",
+  "dataset_id": "odre:nombre-installation-production-stockage-electricite-3112025",
+  "title": "Nombre d'installations de production et de stockage d'électricité de moins de 36kW par IRIS (au 31 décembre 2025)",
+  "page": "https://odre.opendatasoft.com/explore/dataset/nombre-installation-production-stockage-electricite-3112025/",
+  "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+  "description": "Ce jeu de données présente le nombre d’installations de moins de 36KW par maille géographique IRIS. Il s'agit de l'agrégation des installations ayant une puissance installée ou raccordée de moins de 36KW et ayant le même code IRIS. Dans le cadre de l'arrêté du 7 juillet 2016 (cf PJ), ce nombre d'installation par maille IRIS doit être rendu public. Les mailles IRIS (Ilots Regroupés pour l'Information Statistique) sont référencées par l'INSEE. Ce jeu de données est en lien avec les données du \"Registre national des installations de production d'électricité et de stockage (au 31 décembre 2025)\" : Registre national des installations de production et de stockage d'électricité (au 31/12/2025) — Open Data Réseaux Énergies (ODRÉ) Ce jeu de données est rafraîchi deux fois par an.",
+  "resource_title": "Nombre d'installations de production et de stockage d'électricité de moins de 36kW par IRIS (au 31 décembre 2025)",
+  "resource_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/nombre-installation-production-stockage-electricite-3112025/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-03-11T20:21:14+00:00",
+  "license": "Licence ouverte",
+  "origin": "theme",
+  "label": "Énergie",
+  "query": "production électricité",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

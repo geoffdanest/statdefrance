@@ -1,0 +1,17 @@
+{
+  "source": "sncf",
+  "dataset_id": "sncf:horaires-sncf",
+  "title": "HORAIRES SNCF",
+  "page": "https://ressources.data.sncf.com/explore/dataset/horaires-sncf/",
+  "organization": "SNCF",
+  "description": "Horaires théoriques et en temps réel de la SNCF Théorique : les horaires des lignes TER, Intercités et TGV opérées par la SNCF Voyageurs pour les 151j à venir, sont fournis au format GTFS et au format NeTEx (qui est la norme technique européenne pour l'échange de données de transport). Les fichiers sont disponibles aux liens suivants : pour le GTFS : https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip pour le NeTEx : https://eu.ftp.opendatasoft.com/sncf/plandata/export-opendata-sncf-netex.zip Temps réel : les horaires en temps réel sont fournis selon les deux standards GTFS RT et SIRI pour les horaires et les informations contextuelles sur un périmètre élargi comprenant notamment les TGV, les IC et TER (y compris les sociétés dédiées TER) : GTFS-RT TU (Trip Updates) mis à jour toutes les 2 minutes pour les trains circulant dans les 60 prochaines minutes et GTFS-RT SA (Service Alerts) pour les circulations à venir SIRI ET Lite (service \"Situation eXchange\") mis à jour toutes les 2 minutes pour les trains circulant dans les 60 prochaines minutes et SIRI SX Lite (service \"Situation eXchange\") pour les circulations à venir Les fichiers sont disponibles aux liens suivants : pour le GTFS-RT TU : https://proxy.transport.data.gouv.fr/resource/sncf-gtfs-rt-trip-updates pour le GTFS-RT SA : https://proxy.transport.data.gouv.fr/resource/sncf-gtfs-rt-service-alerts pour le SIRI ET LITE (version Béta) : https://proxy.transport.data.gouv.fr/resource/sncf-s",
+  "resource_title": "HORAIRES SNCF",
+  "resource_url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/horaires-sncf/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2025-06-18T08:51:30+00:00",
+  "license": "Licence ouverte",
+  "origin": "theme",
+  "label": "Transports",
+  "query": "TGV",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,17 @@
+{
+  "source": "odre",
+  "dataset_id": "odre:conso-rpt-par-secteur",
+  "title": "Consommation d'électricité du RPT par secteur d'activité",
+  "page": "https://odre.opendatasoft.com/explore/dataset/conso-rpt-par-secteur/",
+  "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+  "description": "Ce jeu de données présente les données de consommation d’électricité des clients raccordés au réseau public de transport. Elle inclut l' autoconsommation des clients, et est détaillé par secteur . La Grande Industrie désigne les grands consommateurs raccordés au Réseau de Transport Public, qui relèvent pour la plupart du secteur industriel. Les données de consommation présentées sont hors pertes des réseaux électriques. Le transport ferroviaire comprend le transport urbain et suburbain (métro, tramway).",
+  "resource_title": "Consommation d'électricité du RPT par secteur d'activité",
+  "resource_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/conso-rpt-par-secteur/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-10-16T12:55:53+00:00",
+  "license": "Licence ouverte",
+  "origin": "theme",
+  "label": "Énergie",
+  "query": "consommation électricité",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

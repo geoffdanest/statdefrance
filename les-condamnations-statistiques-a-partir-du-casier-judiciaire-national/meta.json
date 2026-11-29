@@ -1,0 +1,32 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "539a67b7a3a7293bc2728384",
+  "title": "Les condamnations (statistiques à partir du casier judiciaire national)",
+  "page": "https://www.data.gouv.fr/datasets/les-condamnations-statistiques-a-partir-du-casier-judiciaire-national",
+  "organization": "Ministère de la Justice",
+  "description": "Les données sur les condamnations sont issues du casier judiciaire national qui est une source riche d’informations. Son exploitation permet de décrire les condamnations par nature d’infraction, de peine mais également de fournir des renseignements démographiques sur le profil condamnés. L’étude des condamnations ne donne pas une image complète de la réponse judiciaire à la délinquance. En effet, les données ne portent que sur les personnes condamnées. D’autres réponses pénales peuvent être apportées, par exemple la composition pénale qui s’applique principalement au contentieux routier (70 000 compositions pénales en 2013).",
+  "resource_title": "tableaux-des-condamnations-2012.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/les-condamnations-statistiques-a-partir-du-casier-judiciaire-national/20221006-161342/tableaux-des-condamnations-2012.csv",
+  "last_modified": "2022-10-06T16:13:51.495000+00:00",
+  "license": "fr-lo",
+  "origin": "actu",
+  "label": "nations",
+  "query": "nations",
+  "news": [
+    {
+      "title": "Au bout du suspense, le XV de France remporte le premier Championnat des nations face à l'Afrique du Sud",
+      "link": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Blessé à la cheville, Louis Bielle-Biarrey sort sur civière pendant la finale du Championnat des nations contre l'Afrique du Sud",
+      "link": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/blesse-a-la-cheville-louis-bielle-biarrey-sort-sur-civiere-pendant-la-finale-du-championnat-des-nations-contre-l-afrique-du-sud_8306049.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "France-Afrique du Sud : revivez le premier sacre des Bleus dans le Championnat des nations",
+      "link": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ]
+}

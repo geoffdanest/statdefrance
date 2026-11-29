@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "685d4e2c169657b095ff8a5b",
+  "title": "Zones de collecte des déchets - Ville de Soissons",
+  "page": "https://www.data.gouv.fr/datasets/zones-de-collecte-des-dechets-ville-de-soissons",
+  "organization": "Ville de Soissons",
+  "description": "Ce jeu de données présente les zones de collecte des déchets dans la ville de Soissons, incluant les secteurs desservis pour les ordures ménagères, les emballages recyclables et le verre. Il facilite la gestion et la planification du service de collecte.\n",
+  "resource_title": "zones-de-collecte-des-dechets-ville-de-soissons.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/zones-de-collecte-des-dechets-ville-de-soissons/20250626-134204/zones-de-collecte-des-dechets-ville-de-soissons.csv",
+  "last_modified": "2025-06-26T13:42:04.833000+00:00",
+  "license": "lov2",
+  "origin": "theme",
+  "label": "Environnement",
+  "query": "déchets",
+  "news": []
+}

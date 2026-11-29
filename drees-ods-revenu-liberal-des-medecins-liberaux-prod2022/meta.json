@@ -1,0 +1,17 @@
+{
+  "source": "drees",
+  "dataset_id": "drees:ods_revenu-liberal-des-medecins-liberaux_prod2022",
+  "title": "Les revenus des professionnels de santé libéraux",
+  "page": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/ods_revenu-liberal-des-medecins-liberaux_prod2022/",
+  "organization": "DREES",
+  "description": "Le revenu de professionnels de santé libéraux (*) est calculé tous les trois ou quatre ans à partir d’une source exhaustive (Insee-CNAM-DGFiP) associant à chaque professionnel de santé libéral des données relatives à son activité – fournies par la Caisse nationale de l’assurance maladie (CNAM) – et des données relatives à ses différents types de revenus, issues de la déclaration d’imposition sur le revenu et fournies par la Direction générale des finances publiques (DGFiP). Cette source permet ainsi de disposer, pour chaque professionnel de santé exerçant une activité libérale, à la fois de son revenu libéral et de son éventuel revenu salarié, dont la somme constitue son revenu d’activité total. Le revenu libéral correspond au revenu tiré des recettes perçues au titre de l’activité professionnelle de santé (majoritairement des honoraires) une fois les charges fiscales et sociales déduites. Les professionnels de santé exerçant en nom propre déclarent le revenu libéral à l’administration fiscale en tant que bénéfice non commercial (BNC). Pour ceux exerçant en société soumise à l’impôt sur les sociétés, comme les sociétés d’exercice libéral (SEL, SELARL, SELAS, ...), le revenu libéral est déclaré en tant que revenu de fonctions technique (RFT) complété parfois d’une rémunération de mandat social (RMS) ou de dividendes versés par la société. À partir de ces éléments, la DREES recalcule un revenu libéral homogène pour tous les professionnels de santé, quel que soit le cadre juridi",
+  "resource_title": "Les revenus des professionnels de santé libéraux",
+  "resource_url": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/ods_revenu-liberal-des-medecins-liberaux_prod2022/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-09-15T15:04:15+00:00",
+  "license": "Licence ouverte",
+  "origin": "theme",
+  "label": "Santé",
+  "query": "hôpital",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

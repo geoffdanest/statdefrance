@@ -1,0 +1,32 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "6682d0c255dcda5df20b1d90",
+  "title": "Élections législatives des 30 juin et 7 juillet 2024 - Résultats définitifs du 1er tour ",
+  "page": "https://www.data.gouv.fr/datasets/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour",
+  "organization": "Ministère de l'intérieur",
+  "description": "7 fichiers sont disponibles sous format .csv et .xlsx : résultats à l'échelle France entière, régions, départements, circonscriptions législatives, cantons, communes et bureaux de vote.\n\nCes résultats tiennent compte des rectifications opérées par les commissions locales de recensement. Ils sont publiés sous réserve des recours éventuels. ",
+  "resource_title": "resultats-definitifs-par-cantons.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour/20240710-171425/resultats-definitifs-par-cantons.csv",
+  "last_modified": "2024-07-10T17:14:29.011000+00:00",
+  "license": "lov2",
+  "origin": "actu",
+  "label": "législatives",
+  "query": "législatives",
+  "news": [
+    {
+      "title": "Législatives en Espagne : la droite donnée en tête, en route vers une majorité absolue en s'alliant avec l'extrême droite, selon des résultats provisoires",
+      "link": "https://www.franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
+      "link": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Élections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ]
+}

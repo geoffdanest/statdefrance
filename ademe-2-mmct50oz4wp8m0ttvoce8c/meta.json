@@ -1,0 +1,33 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:2-mmct50oz4wp8m0ttvoce8c",
+  "title": "data_infra_ecoles",
+  "page": "https://data.ademe.fr/datasets/2-mmct50oz4wp8m0ttvoce8c",
+  "organization": "ADEME",
+  "description": "La [base permanente des équipements (BPE)](https://www.insee.fr/fr/metadonnees/source/serie/s1161) est une source statistique qui fournit le niveau d'équipements et de services accessibles à la population sur un territoire. Les résultats sont proposés sous forme de jeux de données pour des niveaux géographiques allant de la commune ou l'IRIS jusqu'à la région, en intégrant des zonages d'étude (aire d'attraction des villes 2020, unité urbaine 2020, bassins de vie 2022). L'offre comprend également une base de données géolocalisée au niveau équipement. Les données sont toutes diffusées en géographie au 1er janvier 2023. Elles sont référencées au 1er janvier 2023, excepté pour les équipements sportifs référencés au 1er janvier 2024 et les professionnels de santé référencés au 1er janvier 2022 Le fichier contient l'appartenance des équipements aux quartiers de la politique de la ville selon les contours définis en 2015 (variable QP2015) et, pour la France métropolitaine uniquement, selon les nouveaux contours actualisés en 2024 (variable QP).",
+  "resource_title": "data_infra_ecoles",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/2-mmct50oz4wp8m0ttvoce8c/lines?format=csv&size=10000",
+  "last_modified": "2025-05-21T14:22:52.386Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "sportifs",
+  "query": "sportifs",
+  "news": [
+    {
+      "title": "Quatorze sportifs français ont été arrêtés au Chili après être entrés illégalement sur un site archéologique",
+      "link": "https://www.franceinfo.fr/monde/ameriques/quatorze-sportifs-francais-ont-ete-arretes-pour-la-profanation-d-un-site-archeologique-au-chili_8305965.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Chili : quatorze sportifs français arrêtés pour la profanation d’un site archéologique vieux de plus de 600 ans situé dans le désert d’Atacama",
+      "link": "https://www.lemonde.fr/international/article/2026/11/29/chili-quatorze-sportifs-francais-arretes-pour-la-profanation-d-un-site-archeologique_6816369_3210.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Chili : Des sportifs français arrêtés pour avoir profané un site archéologique",
+      "link": "https://www.20minutes.fr/monde/chili/4266610-20261129-chili-sportifs-francais-arretes-avoir-profane-site-archeologique?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

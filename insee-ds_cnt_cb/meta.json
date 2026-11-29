@@ -1,0 +1,18 @@
+{
+  "source": "insee",
+  "dataset_id": "insee:DS_CNT_CB",
+  "title": "Comptes des branches",
+  "page": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_CNT_CB",
+  "organization": "Insee",
+  "description": "Données trimestrielles sur l'activité des branches qui est retracée par les comptes de production et d'exploitation. Le compte de production décrit la relation entre la production et la consommation intermédiaire nécessaire à cette production. Il a pour solde la valeur ajoutée brute qui mesure la richesse créée lors du processus de production.\n\nLe compte d'exploitation décrit comment la valeur ajoutée brute couvre la rémunération versée aux salariés et les impôts sur la production. Il a pour solde l'excédent brut d'exploitation et le revenu mixte brut qui mesurent le profit d'exploitation des branches.\n\nLes données sont diffusées suivant la nomenclature française A17. \n\nLes comptes trimestriels sont calés sur les comptes annuels et suivent les concepts et méthodes des comptes nationaux en base 2020 (première publication fin mai 2024).",
+  "resource_title": "DS_CNT_CB",
+  "resource_url": "https://api.insee.fr/melodi/file/DS_CNT_CB/DS_CNT_CB_CSV_FR",
+  "last_modified": "2026-11-27T08:45:30.902767838",
+  "license": "Licence ouverte Etalab",
+  "num_observations": 184734,
+  "origin": "theme",
+  "label": "Récents",
+  "query": "Récents",
+  "news": [],
+  "lecture": "CSV séparé par « ; ». Valeur = OBS_VALUE. Les colonnes contiennent des codes : leurs libellés sont dans labels.csv (COD_VAR/LIB_VAR pour les colonnes, COD_MOD/LIB_MOD pour les valeurs)."
+}

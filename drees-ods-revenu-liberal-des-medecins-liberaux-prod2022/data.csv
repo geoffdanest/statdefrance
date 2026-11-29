@@ -1,0 +1,253 @@
+﻿annee;profession;specialites_medicales;secteur_de_conventionnement;type_de_revenu;revenu_annuel_moyen_en_euros_courants;taux_de_croissance_annuel_moyen_2017_2021_en_en_euros_constants
+2017;Chirurgiens-dentistes;Sans objet;Secteur 2;Revenu d'activité;161800;1.4
+2021;Chirurgiens-dentistes;Sans objet;Ensemble;Revenu d'activité;118100;1.2
+2021;Chirurgiens-dentistes;Sans objet;Secteur 1;Revenu d'activité;118000;1.2
+2017;Chirurgiens-dentistes;Sans objet;Ensemble;Revenu libéral;86800;4.5
+2017;Infirmiers (y compris IPA);Sans objet;Conventionnés;Revenu d'activité;48200;3.0
+2021;Infirmiers (y compris IPA);Sans objet;Conventionnés;Revenu d'activité;57100;3.0
+2017;Kinésithérapeutes;Sans objet;Conventionnés;Revenu d'activité;45900;1.4
+2017;Médecins;Anesthésistes-réanimateurs;Secteur 1;Revenu d'activité;43700;0.8
+2017;Médecins;Cardiologues;Ensemble;Revenu d'activité;31400;6.3
+2017;Médecins;Cardiologues;Secteur 1;Revenu d'activité;42200;6.3
+2017;Médecins;Cardiologues;Secteur 2;Revenu d'activité;42200;6.3
+2017;Médecins;Dermatologues;Ensemble;Revenu d'activité;26900;6.9
+2017;Médecins;Gastro-entérologues;Secteur 2;Revenu d'activité;149800;-1.5
+2017;Médecins;Médecins nucléaires;Ensemble;Revenu d'activité;210500;-1.0
+2017;Médecins;Omnipraticiens;Ensemble;Revenu d'activité;90800;0.7
+2017;Médecins;Oncologues médicaux;Ensemble;Revenu d'activité;146700;4.9
+2017;Médecins;Ophtalmologistes;Ensemble;Revenu d'activité;183400;-0.1
+2017;Médecins;Ophtalmologistes;Secteur 1;Revenu d'activité;140500;0.4
+2017;Médecins;Pneumologues;Secteur 1;Revenu d'activité;129600;-0.2
+2017;Médecins;Pneumologues;Secteur 2;Revenu d'activité;111500;-1.4
+2017;Médecins;Psychiatres et neuropsychiatres;Secteur 2;Revenu d'activité;88700;-0.5
+2017;Médecins;Radiologues;Ensemble;Revenu d'activité;275200;-0.5
+2017;Médecins;Radiologues;Secteur 1;Revenu d'activité;275900;-0.2
+2017;Médecins;Radiologues;Secteur 2;Revenu d'activité;262800;-4.9
+2017;Médecins;Radiothérapeutes;Ensemble;Revenu d'activité;430000;-2.0
+2017;Médecins;Rhumatologues;Ensemble;Revenu d'activité;97400;-2.6
+2017;Médecins;Spécialités chirurgicales;Ensemble;Revenu d'activité;180900;-1.6
+2021;Médecins;Anatomo-cyto-pathologistes;Ensemble;Revenu d'activité;189400;-0.2
+2021;Médecins;Anesthésistes-réanimateurs;Ensemble;Revenu d'activité;191700;-2.7
+2021;Médecins;Anesthésistes-réanimateurs;Secteur 2;Revenu d'activité;201200;-4.5
+2021;Médecins;Autres spécialistes;Secteur 1;Revenu d'activité;128100;-0.5
+2021;Médecins;Autres spécialistes;Secteur 2;Revenu d'activité;97200;-1.3
+2021;Médecins;Médecins nucléaires;Ensemble;Revenu d'activité;212600;-1.0
+2021;Médecins;Oncologues médicaux;Ensemble;Revenu d'activité;187000;4.9
+2021;Médecins;Oncologues médicaux;Secteur 1;Revenu d'activité;181800;4.4
+2021;Médecins;Ophtalmologistes;Ensemble;Revenu d'activité;191900;-0.1
+2021;Médecins;Oto-rhino-laryngologistes;Secteur 1;Revenu d'activité;125700;-0.5
+2021;Médecins;Pédiatres;Ensemble;Revenu d'activité;88300;-0.3
+2021;Médecins;Pédiatres;Secteur 1;Revenu d'activité;86800;0.5
+2021;Médecins;Pédiatres;Secteur 2;Revenu d'activité;90100;-1.6
+2021;Médecins;Pneumologues;Ensemble;Revenu d'activité;129800;-0.6
+2021;Médecins;Pneumologues;Secteur 2;Revenu d'activité;111000;-1.4
+2021;Médecins;Psychiatres et neuropsychiatres;Secteur 2;Revenu d'activité;91600;-0.5
+2021;Médecins;Radiologues;Ensemble;Revenu d'activité;283300;-0.5
+2021;Médecins;Radiologues;Secteur 1;Revenu d'activité;287900;-0.2
+2021;Médecins;Radiothérapeutes;Secteur 2;Revenu d'activité;486600;-0.3
+2021;Médecins;Rhumatologues;Secteur 1;Revenu d'activité;90100;-2.7
+2021;Médecins;Spécialités chirurgicales;Ensemble;Revenu d'activité;178300;-1.6
+2017;Médecins;Anesthésistes-réanimateurs;Ensemble;Revenu libéral;190900;-2.4
+2017;Médecins;Autres spécialistes;Secteur 2;Revenu libéral;78100;0.3
+2017;Médecins;Cardiologues;Secteur 2;Revenu libéral;141500;-1.1
+2017;Médecins;Dermatologues;Secteur 2;Revenu libéral;93100;0.4
+2017;Médecins;Gastro-entérologues;Secteur 1;Revenu libéral;118000;1.7
+2017;Médecins;Gynécologues-obstétriciens;Secteur 1;Revenu libéral;72400;1.1
+2017;Médecins;Médecins nucléaires;Secteur 1;Revenu libéral;165400;3.4
+2017;Médecins;Médecins nucléaires;Secteur 2;Revenu libéral;195800;-2.2
+2017;Médecins;Ophtalmologistes;Ensemble;Revenu libéral;172200;0.2
+2017;Médecins;Ophtalmologistes;Secteur 2;Revenu libéral;200700;-0.9
+2017;Médecins;Oto-rhino-laryngologistes;Secteur 2;Revenu libéral;116500;-0.1
+2017;Médecins;Psychiatres et neuropsychiatres;Ensemble;Revenu libéral;75300;0.7
+2017;Médecins;Psychiatres et neuropsychiatres;Secteur 1;Revenu libéral;75700;1.0
+2017;Médecins;Radiologues;Secteur 1;Revenu libéral;214000;3.4
+2017;Médecins;Radiologues;Secteur 2;Revenu libéral;252100;-4.7
+2017;Médecins;Radiothérapeutes;Ensemble;Revenu libéral;379300;-0.2
+2017;Médecins;Radiothérapeutes;Secteur 2;Revenu libéral;458000;-1.8
+2017;Médecins;Rhumatologues;Ensemble;Revenu libéral;88200;-2.7
+2017;Médecins;Rhumatologues;Secteur 1;Revenu libéral;89400;-2.8
+2017;Médecins;Spécialités chirurgicales;Ensemble;Revenu libéral;151800;-0.4
+2017;Médecins;Spécialités chirurgicales;Secteur 2;Revenu libéral;165600;-1.4
+2021;Médecins;Anesthésistes-réanimateurs;Secteur 2;Revenu libéral;194100;-4.4
+2021;Médecins;Autres spécialistes;Secteur 2;Revenu libéral;83200;0.3
+2021;Médecins;Cardiologues;Secteur 1;Revenu libéral;145400;-0.1
+2021;Médecins;Dermatologues;Secteur 1;Revenu libéral;87300;0.4
+2021;Médecins;Gynécologues-obstétriciens;Ensemble;Revenu libéral;102500;0.9
+2021;Médecins;Médecins nucléaires;Ensemble;Revenu libéral;196000;2.2
+2021;Médecins;Oncologues médicaux;Ensemble;Revenu libéral;171100;8.2
+2021;Médecins;Pédiatres;Ensemble;Revenu libéral;79900;0.6
+2021;Médecins;Pédiatres;Secteur 1;Revenu libéral;77400;1.0
+2021;Médecins;Pneumologues;Ensemble;Revenu libéral;114700;-0.1
+2021;Médecins;Psychiatres et neuropsychiatres;Ensemble;Revenu libéral;81400;0.7
+2021;Médecins;Radiologues;Secteur 2;Revenu libéral;218600;-4.7
+2017;Sages-femmes;Sans objet;Conventionnés;Revenu d'activité;31400;6.3
+2017;Chirurgiens-dentistes;Sans objet;Ensemble;Revenu d'activité;107100;1.2
+2017;Chirurgiens-dentistes;Sans objet;Secteur 1;Revenu d'activité;106900;1.2
+2021;Chirurgiens-dentistes;Sans objet;Secteur 2;Revenu d'activité;179600;1.4
+2017;Chirurgiens-dentistes;Sans objet;Secteur 2;Revenu libéral;89900;6.9
+2021;Chirurgiens-dentistes;Sans objet;Ensemble;Revenu libéral;108900;4.5
+2021;Chirurgiens-dentistes;Sans objet;Secteur 1;Revenu libéral;108900;4.5
+2021;Kinésithérapeutes;Sans objet;Conventionnés;Revenu libéral;47500;0.8
+2017;Médecins;Autres spécialistes;Secteur 1;Revenu d'activité;47500;0.8
+2017;Médecins;Dermatologues;Secteur 1;Revenu d'activité;26900;6.9
+2017;Médecins;Dermatologues;Secteur 2;Revenu d'activité;36900;6.9
+2017;Médecins;Gastro-entérologues;Secteur 1;Revenu d'activité;138700;0.6
+2017;Médecins;Médecins nucléaires;Secteur 1;Revenu d'activité;204300;0.1
+2017;Médecins;Omnipraticiens;Secteur 1;Revenu d'activité;92200;0.5
+2017;Médecins;Oncologues médicaux;Secteur 2;Revenu d'activité;149400;6.5
+2017;Médecins;Ophtalmologistes;Secteur 2;Revenu d'activité;216000;-1.5
+2017;Médecins;Oto-rhino-laryngologistes;Ensemble;Revenu d'activité;129500;-0.6
+2017;Médecins;Oto-rhino-laryngologistes;Secteur 2;Revenu d'activité;134200;-0.9
+2017;Médecins;Pédiatres;Secteur 1;Revenu d'activité;81000;0.5
+2017;Médecins;Pneumologues;Ensemble;Revenu d'activité;126400;-0.6
+2017;Médecins;Radiothérapeutes;Secteur 1;Revenu d'activité;426200;-2.5
+2017;Médecins;Rhumatologues;Secteur 2;Revenu d'activité;99400;-2.7
+2017;Médecins;Spécialités chirurgicales;Secteur 2;Revenu d'activité;190200;-2.4
+2021;Médecins;Anatomo-cyto-pathologistes;Secteur 1;Revenu d'activité;196400;1.3
+2021;Médecins;Cardiologues;Ensemble;Revenu d'activité;163000;-1.1
+2021;Médecins;Cardiologues;Secteur 1;Revenu d'activité;164700;-0.8
+2021;Médecins;Dermatologues;Ensemble;Revenu d'activité;96800;0.2
+2021;Médecins;Gastro-entérologues;Ensemble;Revenu d'activité;149000;-0.3
+2021;Médecins;Gastro-entérologues;Secteur 1;Revenu d'activité;149300;0.6
+2021;Médecins;Gastro-entérologues;Secteur 2;Revenu d'activité;148600;-1.5
+2021;Médecins;Médecins nucléaires;Secteur 1;Revenu d'activité;216100;0.1
+2021;Médecins;Oncologues médicaux;Secteur 2;Revenu d'activité;202000;6.5
+2021;Médecins;Ophtalmologistes;Secteur 1;Revenu d'activité;150100;0.4
+2021;Médecins;Ophtalmologistes;Secteur 2;Revenu d'activité;213500;-1.5
+2021;Médecins;Pneumologues;Secteur 1;Revenu d'activité;135500;-0.2
+2021;Médecins;Radiologues;Secteur 2;Revenu d'activité;226600;-4.9
+2021;Médecins;Rhumatologues;Ensemble;Revenu d'activité;92100;-2.6
+2021;Médecins;Rhumatologues;Secteur 2;Revenu d'activité;93700;-2.7
+2021;Médecins;Spécialités chirurgicales;Secteur 2;Revenu d'activité;181700;-2.4
+2017;Médecins;Anatomo-cyto-pathologistes;Secteur 1;Revenu libéral;162100;2.2
+2017;Médecins;Anatomo-cyto-pathologistes;Secteur 2;Revenu libéral;192900;-6.3
+2017;Médecins;Cardiologues;Secteur 1;Revenu libéral;138600;-0.1
+2017;Médecins;Gynécologues-obstétriciens;Secteur 2;Revenu libéral;108700;-0.5
+2017;Médecins;Omnipraticiens;Ensemble;Revenu libéral;86700;0.6
+2017;Médecins;Omnipraticiens;Secteur 1;Revenu libéral;88300;0.3
+2017;Médecins;Oncologues médicaux;Ensemble;Revenu libéral;118600;8.2
+2017;Médecins;Oncologues médicaux;Secteur 2;Revenu libéral;111300;10.5
+2017;Médecins;Oto-rhino-laryngologistes;Secteur 1;Revenu libéral;105200;-0.1
+2017;Médecins;Pédiatres;Secteur 1;Revenu libéral;70600;1.0
+2017;Médecins;Pédiatres;Secteur 2;Revenu libéral;80500;-0.6
+2017;Médecins;Pneumologues;Secteur 2;Revenu libéral;92900;-0.6
+2017;Médecins;Psychiatres et neuropsychiatres;Secteur 2;Revenu libéral;75100;0.1
+2017;Médecins;Radiologues;Ensemble;Revenu libéral;216100;2.9
+2017;Médecins;Rhumatologues;Secteur 2;Revenu libéral;87000;-2.4
+2017;Médecins;Spécialités chirurgicales;Secteur 1;Revenu libéral;109900;0.9
+2021;Médecins;Anatomo-cyto-pathologistes;Ensemble;Revenu libéral;178600;0.4
+2021;Médecins;Cardiologues;Ensemble;Revenu libéral;144600;-0.3
+2021;Médecins;Gastro-entérologues;Secteur 1;Revenu libéral;132700;1.7
+2021;Médecins;Gastro-entérologues;Secteur 2;Revenu libéral;135400;-1.1
+2021;Médecins;Gynécologues-obstétriciens;Secteur 2;Revenu libéral;112300;-0.5
+2021;Médecins;Médecins nucléaires;Secteur 2;Revenu libéral;188400;-2.2
+2021;Médecins;Omnipraticiens;Secteur 1;Revenu libéral;94000;0.3
+2021;Médecins;Omnipraticiens;Secteur 2;Revenu libéral;82900;1.8
+2021;Médecins;Oncologues médicaux;Secteur 2;Revenu libéral;174500;10.5
+2021;Médecins;Psychiatres et neuropsychiatres;Secteur 2;Revenu libéral;79400;0.1
+2021;Médecins;Radiothérapeutes;Ensemble;Revenu libéral;395400;-0.2
+2021;Médecins;Rhumatologues;Ensemble;Revenu libéral;83300;-2.7
+2021;Médecins;Rhumatologues;Secteur 1;Revenu libéral;83900;-2.8
+2021;Médecins;Rhumatologues;Secteur 2;Revenu libéral;82900;-2.4
+2021;Médecins;Spécialités chirurgicales;Secteur 1;Revenu libéral;120000;0.9
+2021;Sages-femmes;Sans objet;Conventionnés;Revenu d'activité;42200;6.3
+2017;Sages-femmes;Sans objet;Conventionnés;Revenu libéral;26900;6.9
+2021;Sages-femmes;Sans objet;Conventionnés;Revenu libéral;36900;6.9
+2017;Chirurgiens-dentistes;Sans objet;Secteur 1;Revenu libéral;86800;4.5
+2021;Chirurgiens-dentistes;Sans objet;Secteur 2;Revenu libéral;123600;6.9
+2017;Infirmiers (y compris IPA);Sans objet;Conventionnés;Revenu libéral;46500;2.1
+2021;Infirmiers (y compris IPA);Sans objet;Conventionnés;Revenu libéral;53100;2.1
+2021;Kinésithérapeutes;Sans objet;Conventionnés;Revenu d'activité;51100;1.4
+2017;Kinésithérapeutes;Sans objet;Conventionnés;Revenu libéral;43700;0.8
+2017;Médecins;Anatomo-cyto-pathologistes;Ensemble;Revenu d'activité;45900;1.4
+2017;Médecins;Anatomo-cyto-pathologistes;Secteur 1;Revenu d'activité;45900;1.4
+2017;Médecins;Anatomo-cyto-pathologistes;Secteur 2;Revenu d'activité;51100;1.4
+2017;Médecins;Anesthésistes-réanimateurs;Ensemble;Revenu d'activité;51100;1.4
+2017;Médecins;Anesthésistes-réanimateurs;Secteur 2;Revenu d'activité;43700;0.8
+2017;Médecins;Autres spécialistes;Ensemble;Revenu d'activité;47500;0.8
+2017;Médecins;Autres spécialistes;Secteur 2;Revenu d'activité;31400;6.3
+2017;Médecins;Gastro-entérologues;Ensemble;Revenu d'activité;36900;6.9
+2017;Médecins;Gynécologues-obstétriciens;Ensemble;Revenu d'activité;110700;0.2
+2017;Médecins;Gynécologues-obstétriciens;Secteur 1;Revenu d'activité;88700;0.9
+2017;Médecins;Gynécologues-obstétriciens;Secteur 2;Revenu d'activité;126000;-1.1
+2017;Médecins;Médecins nucléaires;Secteur 2;Revenu d'activité;238900;-5.2
+2017;Médecins;Omnipraticiens;Secteur 2;Revenu d'activité;78200;1.9
+2017;Médecins;Oncologues médicaux;Secteur 1;Revenu d'activité;145700;4.4
+2017;Médecins;Oto-rhino-laryngologistes;Secteur 1;Revenu d'activité;122100;-0.5
+2017;Médecins;Pédiatres;Ensemble;Revenu d'activité;84800;-0.3
+2017;Médecins;Pédiatres;Secteur 2;Revenu d'activité;91500;-1.6
+2017;Médecins;Psychiatres et neuropsychiatres;Ensemble;Revenu d'activité;88400;-0.1
+2017;Médecins;Psychiatres et neuropsychiatres;Secteur 1;Revenu d'activité;88500;0.1
+2017;Médecins;Radiothérapeutes;Secteur 2;Revenu d'activité;467300;-0.3
+2017;Médecins;Rhumatologues;Secteur 1;Revenu d'activité;95700;-2.7
+2017;Médecins;Spécialités chirurgicales;Secteur 1;Revenu d'activité;153700;0.1
+2021;Médecins;Anatomo-cyto-pathologistes;Secteur 2;Revenu d'activité;169300;-5.7
+2021;Médecins;Anesthésistes-réanimateurs;Secteur 1;Revenu d'activité;178300;-1.5
+2021;Médecins;Autres spécialistes;Ensemble;Revenu d'activité;114900;-0.8
+2021;Médecins;Cardiologues;Secteur 2;Revenu d'activité;158000;-2.3
+2021;Médecins;Dermatologues;Secteur 1;Revenu d'activité;90100;0.3
+2021;Médecins;Dermatologues;Secteur 2;Revenu d'activité;105400;-0.2
+2021;Médecins;Gynécologues-obstétriciens;Ensemble;Revenu d'activité;117600;0.2
+2021;Médecins;Gynécologues-obstétriciens;Secteur 1;Revenu d'activité;96700;0.9
+2021;Médecins;Gynécologues-obstétriciens;Secteur 2;Revenu d'activité;126600;-1.1
+2021;Médecins;Médecins nucléaires;Secteur 2;Revenu d'activité;202900;-5.2
+2021;Médecins;Omnipraticiens;Ensemble;Revenu d'activité;98300;0.7
+2021;Médecins;Omnipraticiens;Secteur 1;Revenu d'activité;98800;0.5
+2021;Médecins;Omnipraticiens;Secteur 2;Revenu d'activité;88600;1.9
+2021;Médecins;Oto-rhino-laryngologistes;Ensemble;Revenu d'activité;133100;-0.6
+2021;Médecins;Oto-rhino-laryngologistes;Secteur 2;Revenu d'activité;136400;-0.9
+2021;Médecins;Psychiatres et neuropsychiatres;Ensemble;Revenu d'activité;92700;-0.1
+2021;Médecins;Psychiatres et neuropsychiatres;Secteur 1;Revenu d'activité;93600;0.1
+2021;Médecins;Radiothérapeutes;Ensemble;Revenu d'activité;417400;-2.0
+2021;Médecins;Radiothérapeutes;Secteur 1;Revenu d'activité;405300;-2.5
+2021;Médecins;Spécialités chirurgicales;Secteur 1;Revenu d'activité;162200;0.1
+2017;Médecins;Anatomo-cyto-pathologistes;Ensemble;Revenu libéral;167100;0.4
+2017;Médecins;Anesthésistes-réanimateurs;Secteur 1;Revenu libéral;165700;-1.2
+2017;Médecins;Anesthésistes-réanimateurs;Secteur 2;Revenu libéral;220700;-4.4
+2017;Médecins;Autres spécialistes;Ensemble;Revenu libéral;92300;0.4
+2017;Médecins;Autres spécialistes;Secteur 1;Revenu libéral;102600;0.6
+2017;Médecins;Cardiologues;Ensemble;Revenu libéral;139100;-0.3
+2017;Médecins;Dermatologues;Ensemble;Revenu libéral;86500;0.4
+2017;Médecins;Dermatologues;Secteur 1;Revenu libéral;81800;0.4
+2017;Médecins;Gastro-entérologues;Ensemble;Revenu libéral;124400;0.6
+2017;Médecins;Gastro-entérologues;Secteur 2;Revenu libéral;134300;-1.1
+2017;Médecins;Gynécologues-obstétriciens;Ensemble;Revenu libéral;93900;0.9
+2017;Médecins;Médecins nucléaires;Ensemble;Revenu libéral;170900;2.2
+2017;Médecins;Omnipraticiens;Secteur 2;Revenu libéral;73300;1.8
+2017;Médecins;Oncologues médicaux;Secteur 1;Revenu libéral;121100;7.4
+2017;Médecins;Ophtalmologistes;Secteur 1;Revenu libéral;134700;0.2
+2017;Médecins;Oto-rhino-laryngologistes;Ensemble;Revenu libéral;112100;0.1
+2017;Médecins;Pédiatres;Ensemble;Revenu libéral;74200;0.6
+2017;Médecins;Pneumologues;Ensemble;Revenu libéral;109600;-0.1
+2017;Médecins;Pneumologues;Secteur 1;Revenu libéral;113200;0.3
+2017;Médecins;Radiothérapeutes;Secteur 1;Revenu libéral;371200;-0.3
+2021;Médecins;Anatomo-cyto-pathologistes;Secteur 1;Revenu libéral;186200;2.2
+2021;Médecins;Anatomo-cyto-pathologistes;Secteur 2;Revenu libéral;156600;-6.3
+2021;Médecins;Anesthésistes-réanimateurs;Ensemble;Revenu libéral;182400;-2.4
+2021;Médecins;Anesthésistes-réanimateurs;Secteur 1;Revenu libéral;166000;-1.2
+2021;Médecins;Autres spécialistes;Ensemble;Revenu libéral;98800;0.4
+2021;Médecins;Autres spécialistes;Secteur 1;Revenu libéral;110400;0.6
+2021;Médecins;Cardiologues;Secteur 2;Revenu libéral;142300;-1.1
+2021;Médecins;Dermatologues;Ensemble;Revenu libéral;92600;0.4
+2021;Médecins;Dermatologues;Secteur 2;Revenu libéral;99500;0.4
+2021;Médecins;Gastro-entérologues;Ensemble;Revenu libéral;134000;0.6
+2021;Médecins;Gynécologues-obstétriciens;Secteur 1;Revenu libéral;79700;1.1
+2021;Médecins;Médecins nucléaires;Secteur 1;Revenu libéral;198800;3.4
+2021;Médecins;Omnipraticiens;Ensemble;Revenu libéral;93500;0.6
+2021;Médecins;Oncologues médicaux;Secteur 1;Revenu libéral;169800;7.4
+2021;Médecins;Ophtalmologistes;Ensemble;Revenu libéral;182700;0.2
+2021;Médecins;Ophtalmologistes;Secteur 1;Revenu libéral;143100;0.2
+2021;Médecins;Ophtalmologistes;Secteur 2;Revenu libéral;203300;-0.9
+2021;Médecins;Oto-rhino-laryngologistes;Ensemble;Revenu libéral;118400;0.1
+2021;Médecins;Oto-rhino-laryngologistes;Secteur 1;Revenu libéral;110300;-0.1
+2021;Médecins;Oto-rhino-laryngologistes;Secteur 2;Revenu libéral;122100;-0.1
+2021;Médecins;Pédiatres;Secteur 2;Revenu libéral;82800;-0.6
+2021;Médecins;Pneumologues;Secteur 1;Revenu libéral;120600;0.3
+2021;Médecins;Pneumologues;Secteur 2;Revenu libéral;95300;-0.6
+2021;Médecins;Psychiatres et neuropsychiatres;Secteur 1;Revenu libéral;82900;1.0
+2021;Médecins;Radiologues;Ensemble;Revenu libéral;254400;2.9
+2021;Médecins;Radiologues;Secteur 1;Revenu libéral;257300;3.4
+2021;Médecins;Radiothérapeutes;Secteur 1;Revenu libéral;386200;-0.3
+2021;Médecins;Radiothérapeutes;Secteur 2;Revenu libéral;448000;-1.8
+2021;Médecins;Spécialités chirurgicales;Ensemble;Revenu libéral;156900;-0.4
+2021;Médecins;Spécialités chirurgicales;Secteur 2;Revenu libéral;164700;-1.4

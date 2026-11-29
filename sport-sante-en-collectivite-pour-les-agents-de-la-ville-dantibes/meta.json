@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "62875ca978a7f2f47105116b",
+  "title": "Sport Santé en Collectivité pour les agents de la Ville d'Antibes",
+  "page": "https://www.data.gouv.fr/datasets/sport-sante-en-collectivite-pour-les-agents-de-la-ville-dantibes",
+  "organization": "Ville d'Antibes",
+  "description": "Activités organisées en interne au titre du Sport Santé en Collectivité pour les agents de la Ville d'Antibes, accompagnées des données de fréquentation depuis 2018. Pour la réutilisation du présent jeu de données, dont les conditions (licence ouverte / open licence 2.0) sont très souples, il est en revanche obligatoire de mentionner la paternité de l’information sous la forme suivante : « Source : Ville d’Antibes, disponible sur data.gouv.fr, mise à jour du \\[indiquer la dernière date de mise à jour] ». Merci.\n",
+  "resource_title": "antibes-sport-sante-interne.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/sport-sante-en-collectivite-pour-les-agents-de-la-ville-dantibes/20251203-132121/antibes-sport-sante-interne.csv",
+  "last_modified": "2025-12-03T13:21:21.410000+00:00",
+  "license": "lov2",
+  "origin": "theme",
+  "label": "Sport",
+  "query": "sport",
+  "news": []
+}
