@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "slot": "actu12",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Travail",
   "palette": "nuit",
@@ -46,5 +46,8 @@
     "https://www.ouest-france.fr/economie/greve/un-nouvel-appel-a-la-greve-dans-la-fonction-publique-le-1er-decembre-les-syndicats-demandent-une-hausse-des-salaires-12e92e7c-e4db-11f1-afa7-9a0bb82a33d1",
     "https://www.ici.fr/infos/economie-social/nouvel-appel-a-la-greve-dans-la-fonction-publique-pour-le-mardi-1er-decembre-7436080"
   ],
-  "caption": "Fonctionnaires et salariés sont appelés à la grève mardi pour leurs salaires. Côté public, la paie a très peu bougé en 13 ans.\n\nEn 2024, un agent public gagnait en moyenne 2 740 euros nets par mois à temps plein, selon l'Insee. Une fois l'inflation retirée, c'est seulement 1,6 % de plus qu'en 2011.\n\nÀ noter : moyenne de l'État, des collectivités et des hôpitaux réunis, en équivalent temps plein.\n\nTa paie a suivi les prix ?\n\nSource : Insee, « Séries longues des salaires dans la fonction publique »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DERA_PUBLIC_SERIES_LONGUES\nPhoto : Daderot, domaine public\n\n#statdefrance #opendata #actu #salaires #fonctionpublique #greve #pouvoirdachat"
+  "caption": "Fonctionnaires et salariés sont appelés à la grève mardi pour leurs salaires. Côté public, la paie a très peu bougé en 13 ans.\n\nEn 2024, un agent public gagnait en moyenne 2 740 euros nets par mois à temps plein, selon l'Insee. Une fois l'inflation retirée, c'est seulement 1,6 % de plus qu'en 2011.\n\nÀ noter : moyenne de l'État, des collectivités et des hôpitaux réunis, en équivalent temps plein.\n\nTa paie a suivi les prix ?\n\nSource : Insee, « Séries longues des salaires dans la fonction publique »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DERA_PUBLIC_SERIES_LONGUES\nPhoto : Daderot, domaine public\n\n#statdefrance #opendata #actu #salaires #fonctionpublique #greve #pouvoirdachat",
+  "ig_media_id": "18651555898060969",
+  "ig_permalink": "https://www.instagram.com/p/DgUrfgyDXw8/",
+  "published_at": "2026-11-29T12:03:44.622388+01:00"
 }
