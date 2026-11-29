@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Travail",
+  "palette": "nuit",
+  "template": "matrice",
+  "num": "ACTU · 29.11",
+  "une": [
+    "Salaires : public et privé appelés à la grève mardi.",
+    "Hors inflation, la paie moyenne d'un agent public : +1,6 % de 2011 à 2024."
+  ],
+  "photo": "posts/photos/2026-11-29-actu-12h.jpg",
+  "photo_credit": "Photo : Daderot, domaine public",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Town_hall_of_Lyon_-_DSC05617.JPG",
+  "photo_focus": 0.5,
+  "display": "+1,6%",
+  "label": "hausse de la paie moyenne d'un agent public depuis 2011, inflation retirée.",
+  "history": [
+    [
+      "2011",
+      "2 698 €"
+    ],
+    [
+      "2015",
+      "2 681 €"
+    ],
+    [
+      "2020",
+      "2 740 €"
+    ],
+    [
+      "2024",
+      "2 742 €"
+    ]
+  ],
+  "source": "Insee, salaires dans la fonction publique (2024)",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DERA_PUBLIC_SERIES_LONGUES",
+  "dataset_id": "insee:DS_DERA_PUBLIC_SERIES_LONGUES",
+  "question": "Ta paie a suivi les prix ?",
+  "calc": "Insee, DS_DERA_PUBLIC_SERIES_LONGUES (Séries longues des salaires dans la fonction publique, data.csv ';', last_modified 25/11/2026). Filtres : AGE=_T, SEX=_T, QUANTILE=_T, WKTIME=_T, PUBLIC_LEGAL_FORM=_T (3 versants : État, territoriale, hospitalière), CIVILSERVANT_STATUS=_T, GEO=F, DERA_MEASURE=SALAIRE_NET_EQTP_MENSUEL_MOYEN_EUROS_CONSTANTS (UNIT_MEASURE=XDC, euros constants). Valeurs : 2011 = 2 698 ; 2015 = 2 681 ; 2020 = 2 740 ; 2024 = 2 742 (euros nets par mois en équivalent temps plein). 2 742 / 2 698 - 1 = +1,63 % → « +1,6 % ». Contrôle : indice base 100 (même fichier, DERA_MEASURE=..._INDICE_100_1996) = 100,00 en 2011 et 101,63 en 2024. Départ en 2011 = première année avec le détail des trois versants (hospitalière absente du détail en 2009-2010). Fait d'actu : appel des syndicats du public et du privé à une journée de grève et de mobilisation pour les salaires le mardi 1er décembre 2026 (franceinfo, Ouest-France, ICI).",
+  "news_topic": "Salaires : fonctionnaires et salariés appelés à la grève le mardi 1er décembre",
+  "news_links": [
+    "https://www.franceinfo.fr/societe/manifestations/fonctionnaires-et-salaries-de-nouveau-appeles-a-la-greve-mardi-pour-reclamer-de-meilleurs-salaires_8305452.html",
+    "https://www.ouest-france.fr/economie/greve/un-nouvel-appel-a-la-greve-dans-la-fonction-publique-le-1er-decembre-les-syndicats-demandent-une-hausse-des-salaires-12e92e7c-e4db-11f1-afa7-9a0bb82a33d1",
+    "https://www.ici.fr/infos/economie-social/nouvel-appel-a-la-greve-dans-la-fonction-publique-pour-le-mardi-1er-decembre-7436080"
+  ],
+  "caption": "Fonctionnaires et salariés sont appelés à la grève mardi pour leurs salaires. Côté public, la paie a très peu bougé en 13 ans.\n\nEn 2024, un agent public gagnait en moyenne 2 740 euros nets par mois à temps plein, selon l'Insee. Une fois l'inflation retirée, c'est seulement 1,6 % de plus qu'en 2011.\n\nÀ noter : moyenne de l'État, des collectivités et des hôpitaux réunis, en équivalent temps plein.\n\nTa paie a suivi les prix ?\n\nSource : Insee, « Séries longues des salaires dans la fonction publique »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DERA_PUBLIC_SERIES_LONGUES\nPhoto : Daderot, domaine public\n\n#statdefrance #opendata #actu #salaires #fonctionpublique #greve #pouvoirdachat"
+}
