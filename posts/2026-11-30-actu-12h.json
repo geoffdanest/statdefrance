@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 30.11",
+  "une": [
+    "Présidentielle : la droite et le centre cherchent leur candidat.",
+    "Attal, Lisnard, Philippe et Retailleau réunis ce soir."
+  ],
+  "photo": "posts/photos/2026-11-30-actu-12h.jpg",
+  "photo_credit": "Photo : Pug Girl, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=42128408",
+  "photo_focus": 0.5,
+  "source": "franceinfo, 20 Minutes (30/11/2026)",
+  "source_url": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente exploitable. Trois collectes (présidentielle premier tour, élection présidentielle 2022, candidats présidentielle, élections agrégées, présidentielle résultats par département, présidentielles 1965 ; réserves : prix du gaz, tarifs réglementés, gaz naturel, chauffage, énergie de chauffage, combustible, consommation de gaz, salaire minimum, vaccination grippe) : seuls le temps de parole Arcom 2022 (exclu : temps de parole), le dictionnaire des nuances politiques de « Données des élections agrégées » (pas de résultats, nuances = camps), la description des champs du jeu Ecolab « résidences principales par énergie de chauffage » (sans données), l'IPC par catégorie de ménages (ensemble des produits, pas le gaz) et des jeux hors sujet (bois, biométhane, Bretagne, Polynésie). Aucun chiffre ne relie solidement l'info ni ses réserves (hausse du gaz au 1er décembre, smic). Post « une » seule. Faits de la une : Gérard Larcher, président du Sénat, réunit le lundi 30/11/2026 au soir quatre candidats de la droite et du centre, Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau, pour trouver un mode de départage (titres franceinfo « les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse », 20 Minutes « Gérard Larcher va réunir Attal, Lisnard, Philippe et Retailleau », CNews « invite ce soir les candidats de la droite et du centre pour trouver un mode de départage », Europe 1 « réunit les prétendants ce lundi »). Sujets écartés : décision en appel dans l'affaire Sarkozy (affaire judiciaire), législatives espagnoles (étranger), titre mondial du XV de France (sport), cyberattaque du CHU de Bordeaux, Ukraine/Gaza (conflits), procès à Bordeaux et faits divers.",
+  "news_topic": "Présidentielle 2027 : Gérard Larcher réunit les quatre candidats de la droite et du centre pour trouver un mode de départage",
+  "news_links": [
+    "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html",
+    "https://www.cnews.fr/france/2026-11-30/presidentielle-2027-gerard-larcher-invite-ce-soir-les-candidats-de-la-droite-et",
+    "https://www.europe1.fr/politique/presidentielle-la-primaire-toujours-un-sujet-de-discorde-a-droite-et-au-centre-gerard-larcher-reunit-les-pretendants-ce-lundi-1247470"
+  ],
+  "caption": "Présidentielle 2027 : quatre candidats de la droite et du centre autour d'une même table ce soir.\n\nCe lundi soir, le président du Sénat, Gérard Larcher, réunit quatre candidats de la droite et du centre : Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau. Objectif affiché : s'accorder sur une façon de les départager. L'idée d'une primaire divise encore les intéressés.\n\nSource : franceinfo, 20 Minutes\nhttps://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html\nPhoto : Pug Girl, CC BY\n\n#statdefrance #actu #presidentielle2027 #election #politique #senat"
+}
