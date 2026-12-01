@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 01.12",
+  "une": [
+    "Vote à 16 ans : la demande des lycéens arrive à l'Assemblée.",
+    "Sébastien Lecornu : « C'est un débat noble »."
+  ],
+  "photo": "posts/photos/2026-12-01-actu-20h.jpg",
+  "photo_credit": "Photo : European Parliament, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=149227091",
+  "photo_focus": 0.5,
+  "source": "franceinfo, LCP, 20 Minutes (01/12/2026)",
+  "source_url": "https://lcp.fr/actualites/droit-de-vote-a-16-ans-c-est-prendre-au-serieux-les-problemes-que-la-jeunesse-souleve",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente exploitable. Chiffre visé : nombre de jeunes de 16-17 ans en France (électeurs potentiels). Trois collectes (population par âge ; pyramide des âges ; estimation de population ; taux de pauvreté ; pauvreté ; crédit immobilier / estimation de population ; population au 1er janvier ; âge quinquennal ; population par sexe et âge / estimations de population ; âge détaillé ; âge révolu ; population par sexe et âge détaillé) + une collecte de réserve (crédits à l'habitat ; taux d'intérêt crédits ; crédits nouveaux ; répertoire électoral ; électeurs inscrits, aucun résultat) : seules des séries Insee par grandes tranches (DS_POP_STRUCT_SERIES : moins de 15 ans, moins de 20 ans… sans détail 16-17 ans), des données communales (Grand Paris Sud Est Avenir, Soissons 2014, Antibes) hors sujet. Réserve pauvreté (Observatoire des inégalités) écartée : le chiffre national 2024 (Insee ERFS) a déjà été publié le 23/11. Sujet choisi : 2 titres du flux (franceinfo « débat noble », 20 Minutes « Il faut être cohérent »), plus LCP, CNews, qz ; lié aux règles du scrutin avant la présidentielle. Faits de la une (LCP, 01/12/2026, 17h46) : aux questions au gouvernement, Mathilde Panot (LFI) demande une loi sur le droit de vote à 16 ans, en réaction à la mobilisation lycéenne et à une tribune de lycéens dans Le Monde ; Sébastien Lecornu répond « C'est un débat noble » (citation exacte, aussi dans le titre franceinfo), juge « déraisonnable » (en citant Bastien Lachaud) de « toucher au corps électoral quelques semaines avant le premier tour », et lie majorité civique, civile et pénale (« être cohérent »). Sujets écartés : condamnation de Nicolas Sarkozy, Robert Ménard, affaire Zecler (affaires judiciaires visant des personnes), Proche-Orient et Ukraine (conflits), Léon Marchand (sport), Michael Caine (décès), accord LFI-Écologistes (sujet du post de 12h), grève du 1er décembre (déjà traitée le 29/11).",
+  "news_topic": "Droit de vote à 16 ans : interpellé à l'Assemblée après la mobilisation lycéenne, Sébastien Lecornu parle d'un « débat noble »",
+  "news_links": [
+    "https://lcp.fr/actualites/droit-de-vote-a-16-ans-c-est-prendre-au-serieux-les-problemes-que-la-jeunesse-souleve",
+    "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-sebastien-lecornu-estime-que-le-droit-de-vote-a-16-ans-est-un-debat-noble_8309658.html",
+    "https://www.20minutes.fr/politique/assemblee_nationale/4267180-20261201-faut-etre-coherent-lecornu-droit-vote-16-ans-va-pair-majorite-penale-age"
+  ],
+  "caption": "Voter dès 16 ans ? La question a été posée au Premier ministre.\n\nAprès plusieurs semaines de mobilisation lycéenne, Mathilde Panot (LFI) a demandé mardi à l'Assemblée une loi ouvrant le droit de vote à 16 ans. Sébastien Lecornu a répondu : « C'est un débat noble ». Depuis 1974, on vote en France à partir de 18 ans.\n\nSource : LCP, franceinfo, 20 Minutes\nhttps://lcp.fr/actualites/droit-de-vote-a-16-ans-c-est-prendre-au-serieux-les-problemes-que-la-jeunesse-souleve\nPhoto : European Parliament, CC BY\n\n#statdefrance #actu #presidentielle2027 #droitdevote #election #jeunesse"
+}
