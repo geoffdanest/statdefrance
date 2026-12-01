@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 090",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Salaires",
   "template": "halteres",
   "title": "Dans le public aussi, les hommes sont mieux payés.",
@@ -39,5 +39,8 @@
   "dataset_id": "insee:DS_DERA_PUBLIC_ANNUEL",
   "question": "Normal ou pas ?",
   "calc": "DS_DERA_PUBLIC_ANNUEL, 2023, DERA_MEASURE=SALAIRE_NET_EQTP_MENSUEL_MOYENNE, AGE=_T, CIVILSERVANT_STATUS=_T, PUBLIC_LEGAL_FORM=_T (3 versants), WKTIME=_T, QUANTILE=_T, F/M : Pompiers (533A) 2 611,8 / 2 889,7 ; Médecins hospitaliers sans activité libérale (344A) 6 283,8 / 7 289,6 (cité en légende) ; Professeurs des écoles (421B) 2 727,6 / 2 884,4 ; Infirmiers en soins généraux salariés (431F) 2 791,9 / 2 809,6 ; Total 2 552,3 / 2 834,2 (+11,0 %).",
-  "caption": "Fonctionnaire ou pas, une femme gagne moins qu’un homme.\n\nEn 2023, une femme de la fonction publique touchait en moyenne 2 550 € net par mois, un homme 2 830 €. Chez les médecins des hôpitaux, l’écart dépasse 1 000 €. Ce mardi, public et privé sont appelés à la grève pour les salaires.\n\nÀ noter : salaires moyens à temps plein ; l’âge, le grade et l’ancienneté jouent aussi sur l’écart.\n\nNormal ou pas ?\n\nSource : Insee, « Salaires dans la fonction publique par catégorie socioprofessionnelle détaillée »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DERA_PUBLIC_ANNUEL\n\n#statdefrance #opendata #salaires #fonctionpublique #egalite #greve"
+  "caption": "Fonctionnaire ou pas, une femme gagne moins qu’un homme.\n\nEn 2023, une femme de la fonction publique touchait en moyenne 2 550 € net par mois, un homme 2 830 €. Chez les médecins des hôpitaux, l’écart dépasse 1 000 €. Ce mardi, public et privé sont appelés à la grève pour les salaires.\n\nÀ noter : salaires moyens à temps plein ; l’âge, le grade et l’ancienneté jouent aussi sur l’écart.\n\nNormal ou pas ?\n\nSource : Insee, « Salaires dans la fonction publique par catégorie socioprofessionnelle détaillée »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_DERA_PUBLIC_ANNUEL\n\n#statdefrance #opendata #salaires #fonctionpublique #egalite #greve",
+  "ig_media_id": "18115071731351842",
+  "ig_permalink": "https://www.instagram.com/p/DgaeMpmkdgT/",
+  "published_at": "2026-12-01T18:03:16.146977+01:00"
 }

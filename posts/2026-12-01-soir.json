@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 091",
   "palette": "papier",
-  "status": "validated",
+  "status": "published",
   "theme": "Énergie",
   "template": "matrice",
   "display": "-13%",
@@ -31,5 +31,8 @@
   "dataset_id": "odre:production-nette-nucleaire",
   "question": "Tu aurais dit plus ou moins ?",
   "calc": "production-nette-nucleaire : somme des valeurs horaires (GWh) par année civile, années complètes : 2005 429 978 ; 2015 416 768 ; 2022 278 945 ; 2025 372 796 GWh. 2025/2005 = 0,867 (−13,3 %).",
-  "caption": "Le nucléaire remonte, mais il reste loin de son âge d’or.\n\nEn 2025, les centrales nucléaires ont produit 373 TWh d’électricité. C’est 13 % de moins qu’en 2005, l’année record. Le creux date de 2022 : 279 TWh seulement.\n\nTu aurais dit plus ou moins ?\n\nSource : ODRÉ, « Production nucléaire »\nhttps://odre.opendatasoft.com/explore/dataset/production-nette-nucleaire/\n\n#statdefrance #opendata #energie #nucleaire #electricite #edf"
+  "caption": "Le nucléaire remonte, mais il reste loin de son âge d’or.\n\nEn 2025, les centrales nucléaires ont produit 373 TWh d’électricité. C’est 13 % de moins qu’en 2005, l’année record. Le creux date de 2022 : 279 TWh seulement.\n\nTu aurais dit plus ou moins ?\n\nSource : ODRÉ, « Production nucléaire »\nhttps://odre.opendatasoft.com/explore/dataset/production-nette-nucleaire/\n\n#statdefrance #opendata #energie #nucleaire #electricite #edf",
+  "ig_media_id": "17883640023553395",
+  "ig_permalink": "https://www.instagram.com/p/DgaeP0FD0j6/",
+  "published_at": "2026-12-01T18:03:16.146977+01:00"
 }
