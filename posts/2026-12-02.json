@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 092",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Environnement",
   "template": "matrice",
   "display": "+66%",
@@ -31,5 +31,8 @@
   "dataset_id": "insee:DS_ANTIPOL",
   "question": "C’est beaucoup ou peu ?",
   "calc": "DS_ANTIPOL, ENVT_DEPINV=2 (total des investissements), ENVT_DOMAIN=_T, ACTIVITY=_T, NB_EMPL=_T, GEO=F, millions d’euros courants, série comparable depuis 2021 (COMPARE_TIME=1_2021) : 2021 1 847,6 ; 2022 2 279,0 ; 2023 2 650,8 ; 2024 3 067,7. 2024/2021 = 1,660. En 2024 : économies d’énergie 721,4 + énergies renouvelables 811,9 = 1 533,3 (50 %).",
-  "caption": "Les usines n’ont jamais autant investi pour polluer moins.\n\nEn 2024, l’industrie a investi 3,1 milliards d’euros pour protéger l’environnement, 66 % de plus qu’en 2021. La moitié va à l’énergie : économiser et produire du renouvelable.\n\nÀ noter : montants sans retirer l’inflation ; l’enquête a changé en 2021, d’où la comparaison depuis cette date.\n\nC’est beaucoup ou peu ?\n\nSource : Insee, « Enquête annuelle sur les investissements pour protéger l’environnement (Antipol) »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ANTIPOL\n\n#statdefrance #opendata #environnement #industrie #climat #energie"
+  "caption": "Les usines n’ont jamais autant investi pour polluer moins.\n\nEn 2024, l’industrie a investi 3,1 milliards d’euros pour protéger l’environnement, 66 % de plus qu’en 2021. La moitié va à l’énergie : économiser et produire du renouvelable.\n\nÀ noter : montants sans retirer l’inflation ; l’enquête a changé en 2021, d’où la comparaison depuis cette date.\n\nC’est beaucoup ou peu ?\n\nSource : Insee, « Enquête annuelle sur les investissements pour protéger l’environnement (Antipol) »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ANTIPOL\n\n#statdefrance #opendata #environnement #industrie #climat #energie",
+  "ig_media_id": "18082731296761985",
+  "ig_permalink": "https://www.instagram.com/p/DgcFOcvmk4l/",
+  "published_at": "2026-12-02T09:03:23.842632+01:00"
 }
