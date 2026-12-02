@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 02.12",
+  "une": [
+    "Macron ne ferme pas la porte à un retour en 2032.",
+    "Il ne sait pas s'il sera « la bonne personne au bon moment »."
+  ],
+  "photo": "posts/photos/2026-12-02-actu-12h.jpg",
+  "photo_credit": "Photo : R Boed, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=121809748",
+  "photo_focus": 0.4,
+  "source": "franceinfo, 20 Minutes (02/12/2026)",
+  "source_url": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Collecte avec « élection présidentielle ; résultats élection présidentielle ; nucléaire ; production d’électricité ; immatriculations ; véhicules électriques » : aucun jeu électoral (seulement des jeux nucléaire, véhicules électriques, bornes de recharge, assistants médicaux), et aucun chiffre électoral neutre ne relie l'info. Présidentielle choisie en priorité (NEWS.md) : l'info sur Macron et 2032 figure dans trois médias (franceinfo, 20 Minutes, Le Monde « l'impossible retrait ») ; Wikipédia et Google montrent aussi la présidentielle en tête (sondages, Lisnard, Morançais). Post « une » seule. Faits de la une : Macron « ne ferme pas la porte à une nouvelle candidature à la présidentielle en 2032, sans savoir s'il sera \"la bonne personne au bon moment\" » (titre franceinfo ; 20 Minutes : « La bonne personne, au bon moment »… Macron ne ferme pas la porte pour 2032) ; entretien à Politico (Yahoo/AFP, Le Tribunal du Net). Limite de deux mandats consécutifs : article 6 de la Constitution. Sujets écartés : sondage plaçant David Lisnard au second tour (sondage, exclu), mort de Michael Caine, Warren Buffett, Alain Carpentier (décès), Ukraine (guerre), disparitions (faits divers), condamnation de Nicolas Sarkozy (affaire judiciaire), Bielle-Biarrey (sport). Réserves : huit nouveaux réacteurs nucléaires annoncés « dans quelques jours » (un seul titre dans le flux), voitures électriques plus vendues que les thermiques.",
+  "news_topic": "Présidentielle : Emmanuel Macron ne ferme pas la porte à une nouvelle candidature en 2032",
+  "news_links": [
+    "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html",
+    "https://www.20minutes.fr/politique/4267259-20261202-presidentielle-bonne-personne-bon-moment-macron-ferme-porte-2032",
+    "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html"
+  ],
+  "caption": "Emmanuel Macron n'exclut pas de briguer à nouveau l'Élysée en 2032.\n\nDans un entretien à Politico, le président dit ne pas savoir s'il sera « la bonne personne au bon moment ». La Constitution interdit plus de deux mandats consécutifs : il ne peut pas se représenter en 2027, mais il le pourrait en 2032.\n\nSource : franceinfo, 20 Minutes\nhttps://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html\nPhoto : R Boed, CC BY\n\n#statdefrance #actu #presidentielle2027 #presidentielle2032 #election #politique"
+}
