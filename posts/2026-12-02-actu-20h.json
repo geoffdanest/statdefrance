@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Climat",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 02.12",
+  "une": [
+    "Climat : la planète a dépassé +2 °C en novembre.",
+    "Jamais un mois entier n'avait franchi ce seuil."
+  ],
+  "photo": "posts/photos/2026-12-02-actu-20h.jpg",
+  "photo_credit": "Photo : Tomas Castelazo, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Drought.jpg",
+  "photo_focus": 0.5,
+  "source": "franceinfo, Le Monde, 20 Minutes (02/12/2026)",
+  "source_url": "https://www.franceinfo.fr/environnement/crise-climatique/le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-2026-par-rapport-a-l-ere-preindustrielle-une-premiere_8311164.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente retenue. Sujet principal d'abord envisagé : la Cour des comptes juge la baisse du nombre d'élèves « historique » (franceinfo, Le Monde Décodeurs, 20 Minutes) ; collectes « effectifs d'élèves ; élèves premier degré ; … », « effectifs d'élèves par niveau ; nombre de classes par école ; … », « projections d'effectifs ; démographie scolaire ; … » : les deux jeux nationaux (effectifs par école, effectifs des collèges) arrivent tronqués à 12 Mo sans meta.json (incomplets), seuls restent le lycée professionnel (effectifs en hausse, hors sujet) et des jeux communaux ; articles illisibles depuis cette session (WebFetch refusé), donc pas assez d'éléments vérifiés pour une une solide. Réserve RTE (électrification, franceinfo + Le Monde) : collecte « consommation d'électricité ; éCO2mix ; … » sans série nationale exploitable (éCO2mix tronqué, pics régionaux, RPT industriel). Sujet retenu : climat, présent dans quatre titres du flux (franceinfo, Le Monde, 20 Minutes ×2 dont « une première ») et confirmé par recherche web (dépêche AFP 02/12 16h19 via Boursorama, Ouest-France, L'essentiel, Radio-Canada, Copenhagen Post « first month more than 2 degrees above preindustrial average »). Collecte « indicateur thermique ; température moyenne ; … » : seul un jeu Ecolab « en cours de revue » dont seule la description des champs est publiée → aucune donnée. Faits de la une : monde plus de 2 °C au-dessus de l'ère préindustrielle en novembre 2026 (franceinfo, Le Monde, 20 Minutes) ; première fois sur un mois (Le Monde : « dépassé pour la première fois », Copenhagen Post : « first month »), le seuil n'ayant été franchi auparavant que sur une journée (AFP, nov. 2023). Accord de Paris : objectif « bien en dessous de 2 °C » mesuré sur le long terme. Sujets écartés : Macron/2032 et Le Pen (sujet du post de 12h), sondage Lisnard (sondage), Ukraine (guerre), Maceo Parker, Warren Buffett, Louis Gardel (décès), Bardella/Mediapart, prêtre, maire de Cenon, Sarkozy (affaires judiciaires), natation (sport), budget 49.3 (pas de chiffre neutre), bronchiolite (un seul titre).",
+  "news_topic": "Climat : le monde s'est réchauffé de plus de 2 °C en novembre 2026 par rapport à l'ère préindustrielle, une première",
+  "news_links": [
+    "https://www.franceinfo.fr/environnement/crise-climatique/le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-2026-par-rapport-a-l-ere-preindustrielle-une-premiere_8311164.html",
+    "https://www.ouest-france.fr/environnement/rechauffement-climatique/avec-plus-de-2-c-en-moyenne-dans-le-monde-par-rapport-a-lere-preindustrielle-le-mois-de-novembre-2026-est-le-plus-chaud-jamais-enregistre-fb88b434-ee51-11f1-abac-4b71c6510ef6",
+    "https://www.boursorama.com/actualite-economique/actualites/climat-le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-par-rapport-a-l-ere-preindustrielle-une-premiere-5f1973e5c9ca0849296b9ef6cbc1a701"
+  ],
+  "caption": "Pour la première fois, la planète a passé un mois entier à plus de 2 °C au-dessus de l'ère préindustrielle.\n\nC'est ce qu'ont montré les relevés de novembre 2026, publiés ce mercredi. Jusqu'ici, ce seuil n'avait été dépassé que sur des journées isolées. L'accord de Paris fixe une limite bien en dessous de 2 °C, mais mesurée sur le long terme : un mois isolé ne suffit pas à la franchir.\n\nSource : franceinfo, Le Monde, 20 Minutes\nhttps://www.franceinfo.fr/environnement/crise-climatique/le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-2026-par-rapport-a-l-ere-preindustrielle-une-premiere_8311164.html\nPhoto : Tomas Castelazo, CC BY\n\n#statdefrance #actu #climat #rechauffementclimatique #environnement #planete"
+}
