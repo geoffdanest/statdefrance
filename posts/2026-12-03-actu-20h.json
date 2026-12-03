@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Climat",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 03.12",
+  "une": [
+    "2026, l'année la plus chaude jamais mesurée en France.",
+    "Environ 15 °C en moyenne, selon Météo-France."
+  ],
+  "photo": "posts/photos/2026-12-03-actu-20h.jpg",
+  "photo_credit": "Photo : Tomas Castelazo, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Drought.jpg",
+  "photo_focus": 0.5,
+  "source": "Météo-France, franceinfo (03/12/2026)",
+  "source_url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Info retenue : le bilan climatique 2026 de Météo-France (titres franceinfo, Le Monde, 20 Minutes ; Ouest-France) : 2026 année la plus chaude depuis le début des mesures (1900), température moyenne estimée à environ 15,0 °C (+2,0 °C par rapport à 1991-2020), devant 2022 (page Météo-France du 03/12/2026). Quatre collectes de jeux (mots-clés : température, températures quotidiennes, climat, canicule, vagues de chaleur, feux de forêt, données climatologiques, normales climatiques, température moyenne annuelle, indicateur thermique, sécheresse, incendies) : seuls remontés des jeux sans lien direct ou sans 2026 (eau de mer à Antibes ; Odissé sévérité des canicules, 2021-2025, indice technique ; Odissé décès attribuables à la chaleur, écarté : chiffre posé sur des décès) et les fiches descriptives des données climatologiques Météo-France (le CSV des mesures n'a pas été collecté, téléchargement direct bloqué). Réserves sans donnée : inégalités femmes-hommes au travail (Insee) et grippe (mots-clés salaires femmes hommes, écart de rémunération, temps partiel, syndromes grippaux, grippe urgences : aucun jeu). Exclus : attentat de Trappes et hommage, Gaza, Ukraine, Liban, affaires judiciaires et faits divers, sport, tweets de David Lisnard (polémique visant un candidat), sujet du post de 12h (présidentielle, retrait de Karim Bouamrane). Photo : sol craquelé par la sécheresse, Wikimedia Commons, licence « by » selon l'index photos, réduite à 1 600 px.",
+  "news_topic": "Bilan climatique Météo-France : 2026, année la plus chaude jamais enregistrée en France",
+  "news_links": [
+    "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france",
+    "https://www.franceinfo.fr/environnement/crise-climatique/l-annee-2026-a-ete-la-plus-chaude-jamais-enregistree-en-france-avec-une-temperature-moyenne-de-15-c-annonce-la-ministre-de-la-transition-ecologique_8312388.html",
+    "https://www.ouest-france.fr/meteo/3-3-c-au-dessus-de-la-normale-par-rapport-a-avant-1900-lannee-2026-est-la-plus-chaude-jamais-enregistree-en-france-18e0c6dc-eeea-11f1-abac-4b71c6510ef6"
+  ],
+  "caption": "2026, nouveau record de chaleur pour la France.\n\nAvec une température moyenne estimée à environ 15 °C, 2026 est l'année la plus chaude depuis le début des mesures, selon le bilan publié ce jeudi par Météo-France. Elle détrône 2022, précédente année record.\n\nSource : Météo-France, franceinfo\nhttps://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france\nPhoto : Tomas Castelazo, CC BY\n\n#statdefrance #actu #climat #meteo #rechauffementclimatique #chaleur"
+}
