@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "slot": "actu20",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Climat",
   "palette": "nuit",
@@ -25,5 +25,8 @@
     "https://www.franceinfo.fr/environnement/crise-climatique/l-annee-2026-a-ete-la-plus-chaude-jamais-enregistree-en-france-avec-une-temperature-moyenne-de-15-c-annonce-la-ministre-de-la-transition-ecologique_8312388.html",
     "https://www.ouest-france.fr/meteo/3-3-c-au-dessus-de-la-normale-par-rapport-a-avant-1900-lannee-2026-est-la-plus-chaude-jamais-enregistree-en-france-18e0c6dc-eeea-11f1-abac-4b71c6510ef6"
   ],
-  "caption": "2026, nouveau record de chaleur pour la France.\n\nAvec une température moyenne estimée à environ 15 °C, 2026 est l'année la plus chaude depuis le début des mesures, selon le bilan publié ce jeudi par Météo-France. Elle détrône 2022, précédente année record.\n\nSource : Météo-France, franceinfo\nhttps://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france\nPhoto : Tomas Castelazo, CC BY\n\n#statdefrance #actu #climat #meteo #rechauffementclimatique #chaleur"
+  "caption": "2026, nouveau record de chaleur pour la France.\n\nAvec une température moyenne estimée à environ 15 °C, 2026 est l'année la plus chaude depuis le début des mesures, selon le bilan publié ce jeudi par Météo-France. Elle détrône 2022, précédente année record.\n\nSource : Météo-France, franceinfo\nhttps://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france\nPhoto : Tomas Castelazo, CC BY\n\n#statdefrance #actu #climat #meteo #rechauffementclimatique #chaleur",
+  "ig_media_id": "18135917605688210",
+  "ig_permalink": "https://www.instagram.com/p/Dgf1kKMjZSF/",
+  "published_at": "2026-12-03T20:03:48.372974+01:00"
 }
