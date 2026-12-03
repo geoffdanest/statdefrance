@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 094",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Transports",
   "template": "unsurn",
   "n": 5,
@@ -13,5 +13,8 @@
   "dataset_id": "sncf:etat-fonctionnement-elevatique-gare",
   "question": "Ça t’est déjà arrivé ?",
   "calc": "etat-fonctionnement-elevatique-gare, relevé du 22/11/2026 vers 21h30 (heure de Paris, last_modified 2026-11-22T20:30Z) : 2 550 équipements dans 605 gares ; 170 KO, 116 INCONNU, 2 264 OK. Gares avec au moins un équipement KO : 120 / 605 = 19,8 %. KO parmi les états connus : 170 / 2 434 = 7,0 %.",
-  "caption": "Fauteuil, poussette, valise : en gare, l’ascenseur ne suit pas toujours.\n\nLe 22 novembre au soir, 170 ascenseurs et escalators étaient hors service dans les gares SNCF. Résultat : une gare équipée sur cinq avait au moins un appareil en panne. Ce jeudi, c’est la Journée internationale des personnes handicapées.\n\nÀ noter : photographie à un instant donné ; l’état est mis à jour toutes les heures.\n\nÇa t’est déjà arrivé ?\n\nSource : SNCF, « Etat de fonctionnement des équipements d’élévatique en gare »\nhttps://ressources.data.sncf.com/explore/dataset/etat-fonctionnement-elevatique-gare/\n\n#statdefrance #opendata #transports #sncf #accessibilite #handicap"
+  "caption": "Fauteuil, poussette, valise : en gare, l’ascenseur ne suit pas toujours.\n\nLe 22 novembre au soir, 170 ascenseurs et escalators étaient hors service dans les gares SNCF. Résultat : une gare équipée sur cinq avait au moins un appareil en panne. Ce jeudi, c’est la Journée internationale des personnes handicapées.\n\nÀ noter : photographie à un instant donné ; l’état est mis à jour toutes les heures.\n\nÇa t’est déjà arrivé ?\n\nSource : SNCF, « Etat de fonctionnement des équipements d’élévatique en gare »\nhttps://ressources.data.sncf.com/explore/dataset/etat-fonctionnement-elevatique-gare/\n\n#statdefrance #opendata #transports #sncf #accessibilite #handicap",
+  "ig_media_id": "18145949737715576",
+  "ig_permalink": "https://www.instagram.com/p/DgeqCuIjW9m/",
+  "published_at": "2026-12-03T09:03:41.987050+01:00"
 }
