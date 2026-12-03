@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 03.12",
+  "une": [
+    "Présidentielle : Karim Bouamrane se retire.",
+    "Il soutient Raphaël Glucksmann."
+  ],
+  "photo": "posts/photos/2026-12-03-actu-12h.jpg",
+  "photo_credit": "Photo : Havang(nl), CC0",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Saint-Ouen,_h%C3%B4tel_de_ville.JPG",
+  "photo_focus": 0.5,
+  "source": "BFMTV, LCP (03/12/2026)",
+  "source_url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Trois collectes avec mots-clés électoraux (« élection présidentielle ; présidentielle candidats », « élection présidentielle 2022 résultats premier tour ; … 2017 … ; présidentielle 2002 », « Election présidentielle des 10 et 24 avril 2022 ; … 23 avril et 7 mai 2017 ; candidats élection présidentielle ») : seuls « Temps de parole des candidats 2022 » (Arcom, exclu : temps de parole) et des résultats 2017 d'une seule commune (Soissons, sans lien) sont remontés ; aucun chiffre électoral neutre national (nombre de candidats, participation) disponible. Présidentielle choisie en priorité (NEWS.md) : elle domine les titres du matin (franceinfo, 20 Minutes, Le Monde) et Wikipédia (David Lisnard, sondages 2027, Mathilde Panot). Info retenue : le retrait de Karim Bouamrane (titre franceinfo ; direct 20 Minutes ; LCP ; BFMTV repris par Yahoo Actualités ; Ouest-France), fait factuel de la catégorie « retraits ». Écartée : la critique d'Édouard Philippe contre le quinquennat d'Emmanuel Macron (opinion d'un camp sur un autre) et le sondage Lisnard (sondage). Réserves : cancer du sein reconnu maladie professionnelle (données Ameli/Odissé trouvées mais sans lien évident : incapacités par secteur, participation au dépistage), échec de la CMP sur le projet de loi logement. Autres sujets exclus : Ukraine (guerre), Népal (catastrophe), décès (Michel Bonnus, Michael Caine), affaires judiciaires et faits divers. Photo : hôtel de ville de Saint-Ouen-sur-Seine (place de la République), Wikimedia Commons, CC0 ; panneau publicitaire (visage) flouté, photo réduite à 1 600 px.",
+  "news_topic": "Présidentielle 2027 : Karim Bouamrane, maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+  "news_links": [
+    "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+    "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-saint-ouen-074245211.html",
+    "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
+  ],
+  "caption": "Présidentielle 2027 : un retrait et un ralliement.\n\nLe maire PS de Saint-Ouen-sur-Seine, Karim Bouamrane, a annoncé ce jeudi sur BFMTV qu'il renonçait à se présenter. Il soutient désormais Raphaël Glucksmann, candidat du PS et de Place publique : « Ce n'est pas une histoire d'ego, ce qui doit prévaloir c'est l'intérêt des Français », a-t-il déclaré.\n\nSource : LCP, BFMTV\nhttps://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et\nPhoto : Havang(nl), CC0\n\n#statdefrance #actu #presidentielle2027 #election #politique #saintouen"
+}
