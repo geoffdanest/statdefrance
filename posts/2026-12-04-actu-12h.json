@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Éducation",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 04.12",
+  "une": [
+    "Lycéens, étudiants : Lecornu promet des annonces lundi.",
+    "Plus de 1 000 lycées perturbés au plus fort du mouvement."
+  ],
+  "photo": "posts/photos/2026-12-04-actu-12h.jpg",
+  "photo_credit": "Photo : Garden Sprite, CC0",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Ohio_University_Lecture_Hall.jpg",
+  "photo_focus": 0.5,
+  "source": "franceinfo, Le Monde, Sortiraparis (04/12/2026)",
+  "source_url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Info retenue : Matignon annonce une conférence de presse de Sébastien Lecornu lundi 7 décembre avec des « annonces importantes » pour les lycéens et étudiants, inscrites dans le budget 2027 (titres franceinfo, Le Monde, direct 20 Minutes ; Ouest-France, Sortiraparis). Le chiffre de la une (plus de 1 000 lycées perturbés au pic du mouvement, début-mi-octobre, selon le gouvernement) est rapporté par Sortiraparis et Hespress (dépêche du 04/12/2026). Deux collectes (boursiers ; bourses sur critères sociaux ; effectifs étudiants ; Parcoursup ; étudiants inscrits ; livret A — puis enseignement supérieur ; inscrits en université ; bourses étudiants ; Crous ; épargne réglementée ; arrêts de travail) : seuls des jeux sans lien direct ou trop anciens (boursiers du secondaire par département, rentrée 2020 ; effectifs CPGE par sexe ; Inserjeunes agricole ; élections Crous ; achats Crous Grenoble ; arrêts de travail par secteur ; indice de défavorisation) ; le fichier Parcoursup 2025 n'a été téléchargé que partiellement (fichier tronqué, « trop gros »), donc écarté. Sujets exclus : hommage national aux victimes de l'attentat de Trappes et La Verrière (attentat), Ukraine et fausse conversation Macron-Burnham (guerre), incendie d'un site nucléaire russe (victimes), blocage du convoi de Jordan Bardella en Guadeloupe (incident et accusations de violences visant un candidat), affaires judiciaires et faits divers, rugby. Réserves : plafond du Livret A (Banque de France), arrêts maladie : aucune donnée remontée. Photo : amphithéâtre vide (Ohio University), Wikimedia Commons, licence cc0 selon l'index photos, réduite à 1 600 px.",
+  "news_topic": "Colère des lycéens et étudiants : Sébastien Lecornu promet des « annonces importantes » lundi 7 décembre (budget 2027)",
+  "news_links": [
+    "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html",
+    "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
+    "https://www.sortiraparis.com/actualites/a-paris/articles/360324-crise-lyceenne-et-etudiante-sebastien-lecornu-prend-la-parole-ce-lundi-7-decembre"
+  ],
+  "caption": "Lycéens et étudiants : le gouvernement promet des réponses lundi.\n\nLe Premier ministre tiendra lundi 7 décembre une conférence de presse avec des « annonces importantes » pour les lycéens et les étudiants, qui seront intégrées au budget 2027. Lancé mi-septembre, le mouvement a perturbé plus de 1 000 lycées au plus fort de la mobilisation, selon le gouvernement.\n\nSource : franceinfo, Le Monde, Sortiraparis\nhttps://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html\nPhoto : Garden Sprite, CC0\n\n#statdefrance #actu #education #lycee #etudiants #universite"
+}
