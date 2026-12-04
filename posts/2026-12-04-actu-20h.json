@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "slot": "actu20",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Sécurité civile",
   "palette": "nuit",
@@ -17,9 +17,19 @@
   "photo_focus": 0.5,
   "title": "Les pompiers sortent près de 14 fois plus pour secourir quelqu'un que pour un feu.",
   "rows": [
-    {"name": "Secours à personne (malaises, chutes, blessures)", "value": 3778000, "highlight": true},
-    {"name": "Accidents de la circulation", "value": 305000},
-    {"name": "Incendies", "value": 277000}
+    {
+      "name": "Secours à personne (malaises, chutes, blessures)",
+      "value": 3778000,
+      "highlight": true
+    },
+    {
+      "name": "Accidents de la circulation",
+      "value": 305000
+    },
+    {
+      "name": "Incendies",
+      "value": 277000
+    }
   ],
   "unit": "",
   "question": "Tu as déjà appelé les pompiers ?",
@@ -33,5 +43,8 @@
     "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
     "https://www.boursorama.com/actualite-economique/actualites/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures-b3ee7cfa9b314b0adae423e9764c1da5"
   ],
-  "caption": "Les pompiers éteignent des feux ? Bien moins souvent qu'on ne le croit.\n\nEn 2023, les pompiers sont intervenus près de 4,8 millions de fois en France. Près de 8 sorties sur 10 étaient des secours à personne (malaises, chutes, blessures), contre moins de 6 % pour des incendies. Ce vendredi, les pompiers professionnels, en grève jusqu'en février, manifestaient devant les préfectures.\n\nTu as déjà appelé les pompiers ?\n\nSource : Ministère de l'Intérieur, « Interventions réalisées par les services d'incendie et de secours », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/interventions-realisees-par-les-services-d-incendie-et-de-secours\nPhoto : Benoît Prieur, CC0\n\n#statdefrance #opendata #actu #pompiers #securitecivile #greve"
+  "caption": "Les pompiers éteignent des feux ? Bien moins souvent qu'on ne le croit.\n\nEn 2023, les pompiers sont intervenus près de 4,8 millions de fois en France. Près de 8 sorties sur 10 étaient des secours à personne (malaises, chutes, blessures), contre moins de 6 % pour des incendies. Ce vendredi, les pompiers professionnels, en grève jusqu'en février, manifestaient devant les préfectures.\n\nTu as déjà appelé les pompiers ?\n\nSource : Ministère de l'Intérieur, « Interventions réalisées par les services d'incendie et de secours », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/interventions-realisees-par-les-services-d-incendie-et-de-secours\nPhoto : Benoît Prieur, CC0\n\n#statdefrance #opendata #actu #pompiers #securitecivile #greve",
+  "ig_media_id": "18107114753372872",
+  "ig_permalink": "https://www.instagram.com/p/DgiaZbRGsD_/",
+  "published_at": "2026-12-04T20:03:10.867954+01:00"
 }
