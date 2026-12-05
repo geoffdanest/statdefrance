@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 099",
   "palette": "papier",
-  "status": "validated",
+  "status": "published",
   "theme": "Transports",
   "template": "classement",
   "title": "Paris–Chambéry : le TGV le plus souvent en retard de France.",
@@ -42,5 +42,8 @@
   "dataset_id": "sncf:regularite-mensuelle-tgv-aqst",
   "question": "Ta ligne fait mieux ?",
   "calc": "regularite-mensuelle-tgv-aqst, service National, 12 mois de 2025, deux sens regroupés, liaisons > 2 000 trains prévus : à l’heure = 1 − Σ nb_train_retard_arrivee / Σ (nb_train_prevu − nb_annulation). Chambéry–Paris Lyon 1 413/5 585 → 74,7 % ; Lyon Part-Dieu–Marne-la-Vallée-Chessy 2 200/8 855 → 75,2 % ; Lille–Lyon 1 901/8 337 → 77,2 % ; Brest–Paris Montparnasse 566/6 577 → 91,4 % ; ensemble des 55 liaisons 85,2 %.",
-  "caption": "Un TGV sur quatre en retard : bienvenue sur Paris–Chambéry.\n\nEn 2025, seuls 75 % des TGV entre Paris et Chambéry sont arrivés à l’heure, le pire score des liaisons nationales. Paris–Brest fait figure de bon élève avec 91 %.\n\nÀ noter : un train compte en retard au-delà de 5 à 15 minutes selon la durée du trajet.\n\nTa ligne fait mieux ?\n\nSource : SNCF, « Régularité mensuelle TGV par liaisons »\nhttps://ressources.data.sncf.com/explore/dataset/regularite-mensuelle-tgv-aqst/\n\n#statdefrance #opendata #transports #sncf #tgv #retards"
+  "caption": "Un TGV sur quatre en retard : bienvenue sur Paris–Chambéry.\n\nEn 2025, seuls 75 % des TGV entre Paris et Chambéry sont arrivés à l’heure, le pire score des liaisons nationales. Paris–Brest fait figure de bon élève avec 91 %.\n\nÀ noter : un train compte en retard au-delà de 5 à 15 minutes selon la durée du trajet.\n\nTa ligne fait mieux ?\n\nSource : SNCF, « Régularité mensuelle TGV par liaisons »\nhttps://ressources.data.sncf.com/explore/dataset/regularite-mensuelle-tgv-aqst/\n\n#statdefrance #opendata #transports #sncf #tgv #retards",
+  "ig_media_id": "18381333415240562",
+  "ig_permalink": "https://www.instagram.com/p/DgkxY1eDGKU/",
+  "published_at": "2026-12-05T18:03:19.431403+01:00"
 }
