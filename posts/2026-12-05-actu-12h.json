@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 05.12",
+  "une": [
+    "Présidentielle : Bruno Retailleau saisit le Conseil constitutionnel.",
+    "Il conteste les dates des 18 avril et 2 mai."
+  ],
+  "photo": "posts/photos/2026-12-05-actu-12h.jpg",
+  "photo_credit": "Photo : Jebulon, CC0",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Conseil_Constitutionnel_Paris.jpg",
+  "photo_focus": 0.5,
+  "source": "AFP, franceinfo, Ouest-France (05/12/2026)",
+  "source_url": "https://www.boursorama.com/actualite-economique/actualites/retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle-6e3cdad075215fa076161939dbce56e6",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Collecte avec mots-clés « élection présidentielle ; participation électorale ; abstention ; calendrier scolaire ; Téléthon ; maladies rares » : seul « Le calendrier scolaire » (Éducation nationale) est remonté. Écarté : les vacances de printemps 2027 (zone C du 3 au 19 avril, A du 10 au 26 avril, B du 17 avril au 3 mai) touchent aussi bien les dates retenues que celles demandées ; ce n'est pas l'argument du recours (le 1er-Mai), et montrer un seul calendrier risquait de lire comme une prise de parti. Aucun chiffre électoral national neutre (participation, candidats) disponible, comme lors des collectes des 22/11 et 03/12. Présidentielle choisie en priorité (NEWS.md) : elle domine les titres du matin (franceinfo, 20 Minutes, Le Monde) et Wikipédia (sondages 2027, David Lisnard). Info retenue : le recours de Bruno Retailleau contre les dates des 18 avril et 2 mai 2027 (dépêche AFP de 9h04 reprise par Boursorama ; titres franceinfo et Ouest-France), fait factuel sur les règles du scrutin. 2e phrase de la une : rapportée par au moins trois médias. Les 11 et 25 avril demandés et la citation « risquerait de porter une atteinte grave à la sincérité du scrutin » viennent de la dépêche AFP. Écartés : accusation de Retailleau contre Emmanuel Macron (opinion d'un camp), percée de David Lisnard (sondages), meetings Mélenchon / Glucksmann (prévus plus tard dans la journée), banquet du Canon français à Vannes (polémique sensible), hommage aux victimes de Trappes (attentat), mises en examen d'anciens proches du RN et affaire libyenne (affaires judiciaires), Ukraine et Iran (guerres), agression d'une élue et collision de tramway à Lyon (faits divers), football. Réserves : Téléthon 2026 (aucun jeu remonté), budget 2027. Photo : porte du Conseil constitutionnel (Palais-Royal, Paris), Wikimedia Commons, licence cc0 selon l'index photos, sans personne, réduite à 1 600 px.",
+  "news_topic": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil constitutionnel contre les dates des 18 avril et 2 mai",
+  "news_links": [
+    "https://www.boursorama.com/actualite-economique/actualites/retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle-6e3cdad075215fa076161939dbce56e6",
+    "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html",
+    "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-des-premier-et-second-tours-quil-conteste-83685326-f084-11f1-92a4-d1a3d49e8576"
+  ],
+  "caption": "Présidentielle 2027 : les dates du vote portées devant le Conseil constitutionnel.\n\nBruno Retailleau (LR) a saisi le Conseil constitutionnel contre le calendrier fixé par le gouvernement : premier tour le 18 avril, second tour le 2 mai. Il demande d'avancer le scrutin d'une semaine, aux 11 et 25 avril, en invoquant les défilés du 1er-Mai, la veille du second tour. Selon lui, le calendrier actuel « risquerait de porter une atteinte grave à la sincérité du scrutin ».\n\nSource : AFP, franceinfo, Ouest-France\nhttps://www.boursorama.com/actualite-economique/actualites/retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle-6e3cdad075215fa076161939dbce56e6\nPhoto : Jebulon, CC0\n\n#statdefrance #actu #presidentielle2027 #election #politique #conseilconstitutionnel"
+}
