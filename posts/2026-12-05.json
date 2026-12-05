@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 098",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Santé",
   "template": "carte",
   "number": 29400,
@@ -14,5 +14,8 @@
   "dataset_id": "odisse:parkinson-incidence-et-prevalence_dep",
   "question": "Tu aurais dit combien ?",
   "calc": "parkinson-incidence-et-prevalence_dep, 2023, somme sur 101 départements : nbinc_park_cor_ens 29 408 (nouveaux cas) → 80,6 par jour ; nbprev_park_cor_ens 188 832 (personnes prises en charge). 2010 : 149 348 (+26 %).",
-  "caption": "Parkinson, ce n’est pas une maladie rare.\n\nEn 2023, environ 29 400 personnes ont commencé à être soignées pour la maladie de Parkinson en France, plus de 80 chaque jour. Au total, près de 190 000 personnes vivent avec la maladie.\n\nÀ noter : estimation à partir des remboursements de traitements et des séjours à l’hôpital.\n\nTu aurais dit combien ?\n\nSource : Santé publique France, « Parkinson : Incidence et prévalence (Département) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/parkinson-incidence-et-prevalence_dep/\n\n#statdefrance #opendata #sante #parkinson #maladie #santepubliquefrance"
+  "caption": "Parkinson, ce n’est pas une maladie rare.\n\nEn 2023, environ 29 400 personnes ont commencé à être soignées pour la maladie de Parkinson en France, plus de 80 chaque jour. Au total, près de 190 000 personnes vivent avec la maladie.\n\nÀ noter : estimation à partir des remboursements de traitements et des séjours à l’hôpital.\n\nTu aurais dit combien ?\n\nSource : Santé publique France, « Parkinson : Incidence et prévalence (Département) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/parkinson-incidence-et-prevalence_dep/\n\n#statdefrance #opendata #sante #parkinson #maladie #santepubliquefrance",
+  "ig_media_id": "18118772516188225",
+  "ig_permalink": "https://www.instagram.com/p/DgjzjFcDE5T/",
+  "published_at": "2026-12-05T09:02:54.052216+01:00"
 }
