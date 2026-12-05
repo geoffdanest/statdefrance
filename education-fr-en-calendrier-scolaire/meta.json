@@ -1,0 +1,17 @@
+{
+  "source": "education",
+  "dataset_id": "education:fr-en-calendrier-scolaire",
+  "title": "Le calendrier scolaire",
+  "page": "https://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/",
+  "organization": "Ministère de l'Éducation nationale",
+  "description": "Le calendrier scolaire officiel, publié par le Ministère de l'Education nationale, de l'Enseignement supérieur et de la Recherche Consulter l'espace \"Le calendrier scolaire\" http://www.education.gouv.fr/vacances. Le départ en vacances a lieu après la classe des jours indiqués. La reprise des cours s'effectue le matin des jours indiqués. Les enseignants appelés à participer aux opérations liées aux examens sont en service jusqu'à la date fixée pour la clôture des examens par la note de service établissant le calendrier de la session. Le calendrier scolaire restreint à la métropole est téléchargeable au format iCal en utilisant l'adresse suivante : https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Zone-A-B-C-Corse.ics Des calendriers sont aussi disponibles par zones au format ics : zone A https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Zone-A.ics zone B https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Zone-B.ics zone C https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Zone-C.ics Corse https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Corse.ics Guadeloupe https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Guadeloupe.ics Guyane https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Guyane.ics Martinique https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Martinique.ics Mayotte https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Mayotte.",
+  "resource_title": "Le calendrier scolaire",
+  "resource_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-calendrier-scolaire/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-10-01T09:45:11.998000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "calendrier scolaire",
+  "query": "calendrier scolaire",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}
