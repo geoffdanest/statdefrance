@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "6ae0ae37ed06175539b5f842",
+  "title": "Prénoms des nouveaux-nés (Ville d'Autun)",
+  "page": "https://www.data.gouv.fr/datasets/prenoms-des-nouveaux-nes-ville-dautun",
+  "organization": "Ville d'Autun",
+  "description": "Ce jeu de données répond aux spécifications du schéma Prénoms des nouveaux-nés.\nIl contient toutes les données disponibles entre 2018 et octobre 2026. Le fichier mis à disposition est au format CSV, codage UTF-8.\n",
+  "resource_title": "autun-prenoms-2018-2026.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/prenoms-des-nouveaux-nes-ville-dautun/20261027-140125/donnees-prenoms.csv",
+  "last_modified": "2026-10-27T14:10:18.071000+00:00",
+  "license": "lov2",
+  "origin": "theme",
+  "label": "Territoires",
+  "query": "prénoms",
+  "news": []
+}

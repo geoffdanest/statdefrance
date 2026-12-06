@@ -1,0 +1,1849 @@
+﻿annee;code_carsat;libelle_carsat;risque;nb_sinistres;nb_salaries;indice_frequence;indice_frequence_int;nb_sinistres_int;nb_salaries_int
+2005;13;Sud-Est;Accidents de trajet;6819;1317299;5.2;5.2;6819;1317299
+2005;13;Sud-Est;Accidents du travail;57729;1317299;43.8;43.8;57729;1317299
+2005;13;Sud-Est;Maladies professionnelles;2249;1317299;NC;;2249;1317299
+2005;13;Sud-Est;Tous risques confondus;66797;1317299;NC;;66797;1317299
+2005;21;Bourgogne-Franche Comté;Accidents de trajet;3040;738503;4.1;4.1;3040;738503
+2005;21;Bourgogne-Franche Comté;Accidents du travail;32246;738503;43.7;43.7;32246;738503
+2005;21;Bourgogne-Franche Comté;Maladies professionnelles;1960;738503;NC;;1960;738503
+2005;21;Bourgogne-Franche Comté;Tous risques confondus;37246;738503;NC;;37246;738503
+2005;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2005;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2005;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2005;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2005;31;Midi-Pyrénées;Accidents de trajet;3219;716798;4.5;4.5;3219;716798
+2005;31;Midi-Pyrénées;Accidents du travail;28973;716798;40.4;40.4;28973;716798
+2005;31;Midi-Pyrénées;Maladies professionnelles;717;716798;NC;;717;716798
+2005;31;Midi-Pyrénées;Tous risques confondus;32909;716798;NC;;32909;716798
+2005;33;Aquitaine;Accidents de trajet;3232;804531;4.0;4.0;3232;804531
+2005;33;Aquitaine;Accidents du travail;31576;804531;39.2;39.2;31576;804531
+2005;33;Aquitaine;Maladies professionnelles;1533;804531;NC;;1533;804531
+2005;33;Aquitaine;Tous risques confondus;36341;804531;NC;;36341;804531
+2005;34;Languedoc-Roussillon;Accidents de trajet;2351;563929;4.2;4.2;2351;563929
+2005;34;Languedoc-Roussillon;Accidents du travail;26784;563929;47.5;47.5;26784;563929
+2005;34;Languedoc-Roussillon;Maladies professionnelles;596;563929;NC;;596;563929
+2005;34;Languedoc-Roussillon;Tous risques confondus;29731;563929;NC;;29731;563929
+2005;35;Bretagne;Accidents de trajet;2983;810391;3.7;3.7;2983;810391
+2005;35;Bretagne;Accidents du travail;36457;810391;45.0;45.0;36457;810391
+2005;35;Bretagne;Maladies professionnelles;3918;810391;NC;;3918;810391
+2005;35;Bretagne;Tous risques confondus;43358;810391;NC;;43358;810391
+2005;44;Pays de la Loire;Accidents de trajet;4333;991715;4.4;4.4;4333;991715
+2005;44;Pays de la Loire;Accidents du travail;42756;991715;43.1;43.1;42756;991715
+2005;44;Pays de la Loire;Maladies professionnelles;4638;991715;NC;;4638;991715
+2005;44;Pays de la Loire;Tous risques confondus;51727;991715;NC;;51727;991715
+2005;45;Centre Val de Loire;Accidents de trajet;3128;667805;4.7;4.7;3128;667805
+2005;45;Centre Val de Loire;Accidents du travail;30157;667805;45.2;45.2;30157;667805
+2005;45;Centre Val de Loire;Maladies professionnelles;1515;667805;NC;;1515;667805
+2005;45;Centre Val de Loire;Tous risques confondus;34800;667805;NC;;34800;667805
+2005;54;Nord Est;Accidents de trajet;2529;687095;3.7;3.7;2529;687095
+2005;54;Nord Est;Accidents du travail;30018;687095;43.7;43.7;30018;687095
+2005;54;Nord Est;Maladies professionnelles;2044;687095;NC;;2044;687095
+2005;54;Nord Est;Tous risques confondus;34591;687095;NC;;34591;687095
+2005;59;Hauts de France;Accidents de trajet;6099;1578454;3.9;3.9;6099;1578454
+2005;59;Hauts de France;Accidents du travail;65080;1578454;41.2;41.2;65080;1578454
+2005;59;Hauts de France;Maladies professionnelles;4968;1578454;NC;;4968;1578454
+2005;59;Hauts de France;Tous risques confondus;76147;1578454;NC;;76147;1578454
+2005;63;Auvergne;Accidents de trajet;1336;340807;3.9;3.9;1336;340807
+2005;63;Auvergne;Accidents du travail;14364;340807;42.1;42.1;14364;340807
+2005;63;Auvergne;Maladies professionnelles;676;340807;NC;;676;340807
+2005;63;Auvergne;Tous risques confondus;16376;340807;NC;;16376;340807
+2005;67;Alsace-Moselle;Accidents de trajet;3712;811486;4.6;4.6;3712;811486
+2005;67;Alsace-Moselle;Accidents du travail;33399;811486;41.2;41.2;33399;811486
+2005;67;Alsace-Moselle;Maladies professionnelles;2923;811486;NC;;2923;811486
+2005;67;Alsace-Moselle;Tous risques confondus;40034;811486;NC;;40034;811486
+2005;69;Rhône-Alpes;Accidents de trajet;8060;1934357;4.2;4.2;8060;1934357
+2005;69;Rhône-Alpes;Accidents du travail;82892;1934357;42.9;42.9;82892;1934357
+2005;69;Rhône-Alpes;Maladies professionnelles;3295;1934357;NC;;3295;1934357
+2005;69;Rhône-Alpes;Tous risques confondus;94247;1934357;NC;;94247;1934357
+2005;71;Guadeloupe;Accidents de trajet;215;86012;2.5;2.5;215;86012
+2005;71;Guadeloupe;Accidents du travail;1400;86012;16.3;16.3;1400;86012
+2005;71;Guadeloupe;Maladies professionnelles;21;86012;NC;;21;86012
+2005;71;Guadeloupe;Tous risques confondus;1636;86012;NC;;1636;86012
+2005;72;Martinique;Accidents de trajet;186;89687;2.1;2.1;186;89687
+2005;72;Martinique;Accidents du travail;1522;89687;17.0;17.0;1522;89687
+2005;72;Martinique;Maladies professionnelles;2;89687;NC;;2;89687
+2005;72;Martinique;Tous risques confondus;1710;89687;NC;;1710;89687
+2005;73;Guyane;Accidents de trajet;48;29082;1.7;1.7;48;29082
+2005;73;Guyane;Accidents du travail;428;29082;14.7;14.7;428;29082
+2005;73;Guyane;Maladies professionnelles;5;29082;NC;;5;29082
+2005;73;Guyane;Tous risques confondus;481;29082;NC;;481;29082
+2005;74;La Réunion;Accidents de trajet;414;154412;2.7;2.7;414;154412
+2005;74;La Réunion;Accidents du travail;3865;154412;25.0;25.0;3865;154412
+2005;74;La Réunion;Maladies professionnelles;94;154412;NC;;94;154412
+2005;74;La Réunion;Tous risques confondus;4373;154412;NC;;4373;154412
+2005;75;Ile-de-France (CRAMIF);Accidents de trajet;23244;4469302;5.2;5.2;23244;4469302
+2005;75;Ile-de-France (CRAMIF);Accidents du travail;118621;4469302;26.5;26.5;118621;4469302
+2005;75;Ile-de-France (CRAMIF);Maladies professionnelles;4509;4469302;NC;;4509;4469302
+2005;75;Ile-de-France (CRAMIF);Tous risques confondus;146374;4469302;NC;;146374;4469302
+2005;76;Normandie;Accidents de trajet;3865;910497;4.2;4.2;3865;910497
+2005;76;Normandie;Accidents du travail;36901;910497;40.5;40.5;36901;910497
+2005;76;Normandie;Maladies professionnelles;3743;910497;NC;;3743;910497
+2005;76;Normandie;Tous risques confondus;44509;910497;NC;;44509;910497
+2005;87;Centre Ouest;Accidents de trajet;2550;597188;4.3;4.3;2550;597188
+2005;87;Centre Ouest;Accidents du travail;25866;597188;43.3;43.3;25866;597188
+2005;87;Centre Ouest;Maladies professionnelles;1776;597188;NC;;1776;597188
+2005;87;Centre Ouest;Tous risques confondus;30192;597188;NC;;30192;597188
+2005;99;FRANCE;Accidents de trajet;81363;18299350;4.4;4.4;81363;18299350
+2005;99;FRANCE;Accidents du travail;701034;18299350;38.3;38.3;701034;18299350
+2005;99;FRANCE;Maladies professionnelles;41182;18299350;NC;;41182;18299350
+2005;99;FRANCE;Tous risques confondus;823579;18299350;NC;;823579;18299350
+2006;13;Sud-Est;Accidents de trajet;7154;1310083;5.5;5.5;7154;1310083
+2006;13;Sud-Est;Accidents du travail;58399;1310083;44.6;44.6;58399;1310083
+2006;13;Sud-Est;Maladies professionnelles;2332;1310083;NC;;2332;1310083
+2006;13;Sud-Est;Tous risques confondus;67885;1310083;NC;;67885;1310083
+2006;21;Bourgogne-Franche Comté;Accidents de trajet;3205;729879;4.4;4.4;3205;729879
+2006;21;Bourgogne-Franche Comté;Accidents du travail;32628;729879;44.7;44.7;32628;729879
+2006;21;Bourgogne-Franche Comté;Maladies professionnelles;1996;729879;NC;;1996;729879
+2006;21;Bourgogne-Franche Comté;Tous risques confondus;37829;729879;NC;;37829;729879
+2006;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2006;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2006;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2006;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2006;31;Midi-Pyrénées;Accidents de trajet;3180;723323;4.4;4.4;3180;723323
+2006;31;Midi-Pyrénées;Accidents du travail;29664;723323;41.0;41.0;29664;723323
+2006;31;Midi-Pyrénées;Maladies professionnelles;791;723323;NC;;791;723323
+2006;31;Midi-Pyrénées;Tous risques confondus;33635;723323;NC;;33635;723323
+2006;33;Aquitaine;Accidents de trajet;3366;796499;4.2;4.2;3366;796499
+2006;33;Aquitaine;Accidents du travail;32543;796499;40.9;40.9;32543;796499
+2006;33;Aquitaine;Maladies professionnelles;1537;796499;NC;;1537;796499
+2006;33;Aquitaine;Tous risques confondus;37446;796499;NC;;37446;796499
+2006;34;Languedoc-Roussillon;Accidents de trajet;2369;572935;4.1;4.1;2369;572935
+2006;34;Languedoc-Roussillon;Accidents du travail;27230;572935;47.5;47.5;27230;572935
+2006;34;Languedoc-Roussillon;Maladies professionnelles;634;572935;NC;;634;572935
+2006;34;Languedoc-Roussillon;Tous risques confondus;30233;572935;NC;;30233;572935
+2006;35;Bretagne;Accidents de trajet;3126;813367;3.8;3.8;3126;813367
+2006;35;Bretagne;Accidents du travail;37320;813367;45.9;45.9;37320;813367
+2006;35;Bretagne;Maladies professionnelles;4036;813367;NC;;4036;813367
+2006;35;Bretagne;Tous risques confondus;44482;813367;NC;;44482;813367
+2006;44;Pays de la Loire;Accidents de trajet;4378;994779;4.4;4.4;4378;994779
+2006;44;Pays de la Loire;Accidents du travail;44142;994779;44.4;44.4;44142;994779
+2006;44;Pays de la Loire;Maladies professionnelles;4787;994779;NC;;4787;994779
+2006;44;Pays de la Loire;Tous risques confondus;53307;994779;NC;;53307;994779
+2006;45;Centre Val de Loire;Accidents de trajet;2909;657718;4.4;4.4;2909;657718
+2006;45;Centre Val de Loire;Accidents du travail;29350;657718;44.6;44.6;29350;657718
+2006;45;Centre Val de Loire;Maladies professionnelles;1461;657718;NC;;1461;657718
+2006;45;Centre Val de Loire;Tous risques confondus;33720;657718;NC;;33720;657718
+2006;54;Nord Est;Accidents de trajet;2190;656321;3.3;3.3;2190;656321
+2006;54;Nord Est;Accidents du travail;28962;656321;44.1;44.1;28962;656321
+2006;54;Nord Est;Maladies professionnelles;1860;656321;NC;;1860;656321
+2006;54;Nord Est;Tous risques confondus;33012;656321;NC;;33012;656321
+2006;59;Hauts de France;Accidents de trajet;5896;1530259;3.9;3.9;5896;1530259
+2006;59;Hauts de France;Accidents du travail;63126;1530259;41.3;41.3;63126;1530259
+2006;59;Hauts de France;Maladies professionnelles;5191;1530259;NC;;5191;1530259
+2006;59;Hauts de France;Tous risques confondus;74213;1530259;NC;;74213;1530259
+2006;63;Auvergne;Accidents de trajet;1256;337863;3.7;3.7;1256;337863
+2006;63;Auvergne;Accidents du travail;14442;337863;42.7;42.7;14442;337863
+2006;63;Auvergne;Maladies professionnelles;698;337863;NC;;698;337863
+2006;63;Auvergne;Tous risques confondus;16396;337863;NC;;16396;337863
+2006;67;Alsace-Moselle;Accidents de trajet;3808;804946;4.7;4.7;3808;804946
+2006;67;Alsace-Moselle;Accidents du travail;32338;804946;40.2;40.2;32338;804946
+2006;67;Alsace-Moselle;Maladies professionnelles;2941;804946;NC;;2941;804946
+2006;67;Alsace-Moselle;Tous risques confondus;39087;804946;NC;;39087;804946
+2006;69;Rhône-Alpes;Accidents de trajet;8292;1894457;4.4;4.4;8292;1894457
+2006;69;Rhône-Alpes;Accidents du travail;82823;1894457;43.7;43.7;82823;1894457
+2006;69;Rhône-Alpes;Maladies professionnelles;3787;1894457;NC;;3787;1894457
+2006;69;Rhône-Alpes;Tous risques confondus;94902;1894457;NC;;94902;1894457
+2006;71;Guadeloupe;Accidents de trajet;177;86984;2.0;2.0;177;86984
+2006;71;Guadeloupe;Accidents du travail;1196;86984;13.7;13.7;1196;86984
+2006;71;Guadeloupe;Maladies professionnelles;19;86984;NC;;19;86984
+2006;71;Guadeloupe;Tous risques confondus;1392;86984;NC;;1392;86984
+2006;72;Martinique;Accidents de trajet;281;92607;3.0;3.0;281;92607
+2006;72;Martinique;Accidents du travail;2208;92607;23.8;23.8;2208;92607
+2006;72;Martinique;Maladies professionnelles;6;92607;NC;;6;92607
+2006;72;Martinique;Tous risques confondus;2495;92607;NC;;2495;92607
+2006;73;Guyane;Accidents de trajet;48;29653;1.6;1.6;48;29653
+2006;73;Guyane;Accidents du travail;373;29653;12.6;12.6;373;29653
+2006;73;Guyane;Maladies professionnelles;10;29653;NC;;10;29653
+2006;73;Guyane;Tous risques confondus;431;29653;NC;;431;29653
+2006;74;La Réunion;Accidents de trajet;449;160939;2.8;2.8;449;160939
+2006;74;La Réunion;Accidents du travail;3850;160939;23.9;23.9;3850;160939
+2006;74;La Réunion;Maladies professionnelles;80;160939;NC;;80;160939
+2006;74;La Réunion;Tous risques confondus;4379;160939;NC;;4379;160939
+2006;75;Ile-de-France (CRAMIF);Accidents de trajet;22772;4528344;5.0;5.0;22772;4528344
+2006;75;Ile-de-France (CRAMIF);Accidents du travail;118623;4528344;26.2;26.2;118623;4528344
+2006;75;Ile-de-France (CRAMIF);Maladies professionnelles;4599;4528344;NC;;4599;4528344
+2006;75;Ile-de-France (CRAMIF);Tous risques confondus;145994;4528344;NC;;145994;4528344
+2006;76;Normandie;Accidents de trajet;3973;897582;4.4;4.4;3973;897582
+2006;76;Normandie;Accidents du travail;36829;897582;41.0;41.0;36829;897582
+2006;76;Normandie;Maladies professionnelles;3593;897582;NC;;3593;897582
+2006;76;Normandie;Tous risques confondus;44395;897582;NC;;44395;897582
+2006;87;Centre Ouest;Accidents de trajet;2587;594703;4.4;4.4;2587;594703
+2006;87;Centre Ouest;Accidents du travail;26327;594703;44.3;44.3;26327;594703
+2006;87;Centre Ouest;Maladies professionnelles;1747;594703;NC;;1747;594703
+2006;87;Centre Ouest;Tous risques confondus;30661;594703;NC;;30661;594703
+2006;99;FRANCE;Accidents de trajet;81416;18213241;4.5;4.5;81416;18213241
+2006;99;FRANCE;Accidents du travail;702373;18213241;38.6;38.6;702373;18213241
+2006;99;FRANCE;Maladies professionnelles;42105;18213241;NC;;42105;18213241
+2006;99;FRANCE;Tous risques confondus;825894;18213241;NC;;825894;18213241
+2007;13;Sud-Est;Accidents de trajet;7503;1365590;5.5;5.5;7503;1365590
+2007;13;Sud-Est;Accidents du travail;57553;1365590;42.1;42.1;57553;1365590
+2007;13;Sud-Est;Maladies professionnelles;2534;1365590;NC;;2534;1365590
+2007;13;Sud-Est;Tous risques confondus;67590;1365590;NC;;67590;1365590
+2007;21;Bourgogne-Franche Comté;Accidents de trajet;3166;742117;4.3;4.3;3166;742117
+2007;21;Bourgogne-Franche Comté;Accidents du travail;33065;742117;44.6;44.6;33065;742117
+2007;21;Bourgogne-Franche Comté;Maladies professionnelles;2221;742117;NC;;2221;742117
+2007;21;Bourgogne-Franche Comté;Tous risques confondus;38452;742117;NC;;38452;742117
+2007;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2007;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2007;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2007;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2007;31;Midi-Pyrénées;Accidents de trajet;3305;739808;4.5;4.5;3305;739808
+2007;31;Midi-Pyrénées;Accidents du travail;30648;739808;41.4;41.4;30648;739808
+2007;31;Midi-Pyrénées;Maladies professionnelles;780;739808;NC;;780;739808
+2007;31;Midi-Pyrénées;Tous risques confondus;34733;739808;NC;;34733;739808
+2007;33;Aquitaine;Accidents de trajet;3650;830008;4.4;4.4;3650;830008
+2007;33;Aquitaine;Accidents du travail;34715;830008;41.8;41.8;34715;830008
+2007;33;Aquitaine;Maladies professionnelles;1495;830008;NC;;1495;830008
+2007;33;Aquitaine;Tous risques confondus;39860;830008;NC;;39860;830008
+2007;34;Languedoc-Roussillon;Accidents de trajet;2618;588386;4.4;4.4;2618;588386
+2007;34;Languedoc-Roussillon;Accidents du travail;28252;588386;48.0;48.0;28252;588386
+2007;34;Languedoc-Roussillon;Maladies professionnelles;761;588386;NC;;761;588386
+2007;34;Languedoc-Roussillon;Tous risques confondus;31631;588386;NC;;31631;588386
+2007;35;Bretagne;Accidents de trajet;2922;816676;3.6;3.6;2922;816676
+2007;35;Bretagne;Accidents du travail;37602;816676;46.0;46.0;37602;816676
+2007;35;Bretagne;Maladies professionnelles;3959;816676;NC;;3959;816676
+2007;35;Bretagne;Tous risques confondus;44483;816676;NC;;44483;816676
+2007;44;Pays de la Loire;Accidents de trajet;4509;1016388;4.4;4.4;4509;1016388
+2007;44;Pays de la Loire;Accidents du travail;44007;1016388;43.3;43.3;44007;1016388
+2007;44;Pays de la Loire;Maladies professionnelles;4184;1016388;NC;;4184;1016388
+2007;44;Pays de la Loire;Tous risques confondus;52700;1016388;NC;;52700;1016388
+2007;45;Centre Val de Loire;Accidents de trajet;2825;674574;4.2;4.2;2825;674574
+2007;45;Centre Val de Loire;Accidents du travail;30612;674574;45.4;45.4;30612;674574
+2007;45;Centre Val de Loire;Maladies professionnelles;1565;674574;NC;;1565;674574
+2007;45;Centre Val de Loire;Tous risques confondus;35002;674574;NC;;35002;674574
+2007;54;Nord Est;Accidents de trajet;2352;670381;3.5;3.5;2352;670381
+2007;54;Nord Est;Accidents du travail;30107;670381;44.9;44.9;30107;670381
+2007;54;Nord Est;Maladies professionnelles;2175;670381;NC;;2175;670381
+2007;54;Nord Est;Tous risques confondus;34634;670381;NC;;34634;670381
+2007;59;Hauts de France;Accidents de trajet;6043;1590837;3.8;3.8;6043;1590837
+2007;59;Hauts de France;Accidents du travail;66480;1590837;41.8;41.8;66480;1590837
+2007;59;Hauts de France;Maladies professionnelles;5464;1590837;NC;;5464;1590837
+2007;59;Hauts de France;Tous risques confondus;77987;1590837;NC;;77987;1590837
+2007;63;Auvergne;Accidents de trajet;1334;342090;3.9;3.9;1334;342090
+2007;63;Auvergne;Accidents du travail;14378;342090;42.0;42.0;14378;342090
+2007;63;Auvergne;Maladies professionnelles;720;342090;NC;;720;342090
+2007;63;Auvergne;Tous risques confondus;16432;342090;NC;;16432;342090
+2007;67;Alsace-Moselle;Accidents de trajet;3597;830856;4.3;4.3;3597;830856
+2007;67;Alsace-Moselle;Accidents du travail;32907;830856;39.6;39.6;32907;830856
+2007;67;Alsace-Moselle;Maladies professionnelles;2979;830856;NC;;2979;830856
+2007;67;Alsace-Moselle;Tous risques confondus;39483;830856;NC;;39483;830856
+2007;69;Rhône-Alpes;Accidents de trajet;8492;1924334;4.4;4.4;8492;1924334
+2007;69;Rhône-Alpes;Accidents du travail;86412;1924334;44.9;44.9;86412;1924334
+2007;69;Rhône-Alpes;Maladies professionnelles;4189;1924334;NC;;4189;1924334
+2007;69;Rhône-Alpes;Tous risques confondus;99093;1924334;NC;;99093;1924334
+2007;71;Guadeloupe;Accidents de trajet;214;88321;2.4;2.4;214;88321
+2007;71;Guadeloupe;Accidents du travail;1501;88321;17.0;17.0;1501;88321
+2007;71;Guadeloupe;Maladies professionnelles;30;88321;NC;;30;88321
+2007;71;Guadeloupe;Tous risques confondus;1745;88321;NC;;1745;88321
+2007;72;Martinique;Accidents de trajet;224;88316;2.5;2.5;224;88316
+2007;72;Martinique;Accidents du travail;2218;88316;25.1;25.1;2218;88316
+2007;72;Martinique;Maladies professionnelles;1;88316;NC;;1;88316
+2007;72;Martinique;Tous risques confondus;2443;88316;NC;;2443;88316
+2007;73;Guyane;Accidents de trajet;25;28340;0.9;0.9;25;28340
+2007;73;Guyane;Accidents du travail;370;28340;13.1;13.1;370;28340
+2007;73;Guyane;Maladies professionnelles;8;28340;NC;;8;28340
+2007;73;Guyane;Tous risques confondus;403;28340;NC;;403;28340
+2007;74;La Réunion;Accidents de trajet;544;165841;3.3;3.3;544;165841
+2007;74;La Réunion;Accidents du travail;4037;165841;24.3;24.3;4037;165841
+2007;74;La Réunion;Maladies professionnelles;72;165841;NC;;72;165841
+2007;74;La Réunion;Tous risques confondus;4653;165841;NC;;4653;165841
+2007;75;Ile-de-France (CRAMIF);Accidents de trajet;23832;4641846;5.1;5.1;23832;4641846
+2007;75;Ile-de-France (CRAMIF);Accidents du travail;121730;4641846;26.2;26.2;121730;4641846
+2007;75;Ile-de-France (CRAMIF);Maladies professionnelles;5204;4641846;NC;;5204;4641846
+2007;75;Ile-de-France (CRAMIF);Tous risques confondus;150766;4641846;NC;;150766;4641846
+2007;76;Normandie;Accidents de trajet;4014;911969;4.4;4.4;4014;911969
+2007;76;Normandie;Accidents du travail;37660;911969;41.3;41.3;37660;911969
+2007;76;Normandie;Maladies professionnelles;3339;911969;NC;;3339;911969
+2007;76;Normandie;Tous risques confondus;45013;911969;NC;;45013;911969
+2007;87;Centre Ouest;Accidents de trajet;2717;627526;4.3;4.3;2717;627526
+2007;87;Centre Ouest;Accidents du travail;27672;627526;44.1;44.1;27672;627526
+2007;87;Centre Ouest;Maladies professionnelles;1882;627526;NC;;1882;627526
+2007;87;Centre Ouest;Tous risques confondus;32271;627526;NC;;32271;627526
+2007;99;FRANCE;Accidents de trajet;83886;18684204;4.5;4.5;83886;18684204
+2007;99;FRANCE;Accidents du travail;721926;18684204;38.6;38.6;721926;18684204
+2007;99;FRANCE;Maladies professionnelles;43562;18684204;NC;;43562;18684204
+2007;99;FRANCE;Tous risques confondus;849374;18684204;NC;;849374;18684204
+2008;13;Sud-Est;Accidents de trajet;8030;1380756;5.8;5.8;8030;1380756
+2008;13;Sud-Est;Accidents du travail;56381;1380756;40.8;40.8;56381;1380756
+2008;13;Sud-Est;Maladies professionnelles;2476;1380756;NC;;2476;1380756
+2008;13;Sud-Est;Tous risques confondus;66887;1380756;NC;;66887;1380756
+2008;21;Bourgogne-Franche Comté;Accidents de trajet;3164;748231;4.2;4.2;3164;748231
+2008;21;Bourgogne-Franche Comté;Accidents du travail;32177;748231;43.0;43.0;32177;748231
+2008;21;Bourgogne-Franche Comté;Maladies professionnelles;2446;748231;NC;;2446;748231
+2008;21;Bourgogne-Franche Comté;Tous risques confondus;37787;748231;NC;;37787;748231
+2008;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2008;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2008;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2008;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2008;31;Midi-Pyrénées;Accidents de trajet;3422;761917;4.5;4.5;3422;761917
+2008;31;Midi-Pyrénées;Accidents du travail;30715;761917;40.3;40.3;30715;761917
+2008;31;Midi-Pyrénées;Maladies professionnelles;912;761917;NC;;912;761917
+2008;31;Midi-Pyrénées;Tous risques confondus;35049;761917;NC;;35049;761917
+2008;33;Aquitaine;Accidents de trajet;3645;835309;4.4;4.4;3645;835309
+2008;33;Aquitaine;Accidents du travail;34962;835309;41.9;41.9;34962;835309
+2008;33;Aquitaine;Maladies professionnelles;1930;835309;NC;;1930;835309
+2008;33;Aquitaine;Tous risques confondus;40537;835309;NC;;40537;835309
+2008;34;Languedoc-Roussillon;Accidents de trajet;2613;602574;4.3;4.3;2613;602574
+2008;34;Languedoc-Roussillon;Accidents du travail;27559;602574;45.7;45.7;27559;602574
+2008;34;Languedoc-Roussillon;Maladies professionnelles;785;602574;NC;;785;602574
+2008;34;Languedoc-Roussillon;Tous risques confondus;30957;602574;NC;;30957;602574
+2008;35;Bretagne;Accidents de trajet;3041;832935;3.7;3.7;3041;832935
+2008;35;Bretagne;Accidents du travail;36836;832935;44.2;44.2;36836;832935
+2008;35;Bretagne;Maladies professionnelles;3763;832935;NC;;3763;832935
+2008;35;Bretagne;Tous risques confondus;43640;832935;NC;;43640;832935
+2008;44;Pays de la Loire;Accidents de trajet;4698;1029370;4.6;4.6;4698;1029370
+2008;44;Pays de la Loire;Accidents du travail;45404;1029370;44.1;44.1;45404;1029370
+2008;44;Pays de la Loire;Maladies professionnelles;4368;1029370;NC;;4368;1029370
+2008;44;Pays de la Loire;Tous risques confondus;54470;1029370;NC;;54470;1029370
+2008;45;Centre Val de Loire;Accidents de trajet;2926;675543;4.3;4.3;2926;675543
+2008;45;Centre Val de Loire;Accidents du travail;29249;675543;43.3;43.3;29249;675543
+2008;45;Centre Val de Loire;Maladies professionnelles;1734;675543;NC;;1734;675543
+2008;45;Centre Val de Loire;Tous risques confondus;33909;675543;NC;;33909;675543
+2008;54;Nord Est;Accidents de trajet;2519;679028;3.7;3.7;2519;679028
+2008;54;Nord Est;Accidents du travail;28956;679028;42.6;42.6;28956;679028
+2008;54;Nord Est;Maladies professionnelles;2222;679028;NC;;2222;679028
+2008;54;Nord Est;Tous risques confondus;33697;679028;NC;;33697;679028
+2008;59;Hauts de France;Accidents de trajet;6182;1607015;3.8;3.8;6182;1607015
+2008;59;Hauts de France;Accidents du travail;64048;1607015;39.9;39.9;64048;1607015
+2008;59;Hauts de France;Maladies professionnelles;5532;1607015;NC;;5532;1607015
+2008;59;Hauts de France;Tous risques confondus;75762;1607015;NC;;75762;1607015
+2008;63;Auvergne;Accidents de trajet;1181;342469;3.4;3.4;1181;342469
+2008;63;Auvergne;Accidents du travail;13566;342469;39.6;39.6;13566;342469
+2008;63;Auvergne;Maladies professionnelles;706;342469;NC;;706;342469
+2008;63;Auvergne;Tous risques confondus;15453;342469;NC;;15453;342469
+2008;67;Alsace-Moselle;Accidents de trajet;3451;833772;4.1;4.1;3451;833772
+2008;67;Alsace-Moselle;Accidents du travail;30881;833772;37.0;37.0;30881;833772
+2008;67;Alsace-Moselle;Maladies professionnelles;2969;833772;NC;;2969;833772
+2008;67;Alsace-Moselle;Tous risques confondus;37301;833772;NC;;37301;833772
+2008;69;Rhône-Alpes;Accidents de trajet;8659;1948235;4.4;4.4;8659;1948235
+2008;69;Rhône-Alpes;Accidents du travail;84265;1948235;43.3;43.3;84265;1948235
+2008;69;Rhône-Alpes;Maladies professionnelles;4237;1948235;NC;;4237;1948235
+2008;69;Rhône-Alpes;Tous risques confondus;97161;1948235;NC;;97161;1948235
+2008;71;Guadeloupe;Accidents de trajet;146;88469;1.7;1.7;146;88469
+2008;71;Guadeloupe;Accidents du travail;1248;88469;14.1;14.1;1248;88469
+2008;71;Guadeloupe;Maladies professionnelles;34;88469;NC;;34;88469
+2008;71;Guadeloupe;Tous risques confondus;1428;88469;NC;;1428;88469
+2008;72;Martinique;Accidents de trajet;244;92983;2.6;2.6;244;92983
+2008;72;Martinique;Accidents du travail;2136;92983;23.0;23.0;2136;92983
+2008;72;Martinique;Maladies professionnelles;32;92983;NC;;32;92983
+2008;72;Martinique;Tous risques confondus;2412;92983;NC;;2412;92983
+2008;73;Guyane;Accidents de trajet;38;29975;1.3;1.3;38;29975
+2008;73;Guyane;Accidents du travail;486;29975;16.2;16.2;486;29975
+2008;73;Guyane;Maladies professionnelles;12;29975;NC;;12;29975
+2008;73;Guyane;Tous risques confondus;536;29975;NC;;536;29975
+2008;74;La Réunion;Accidents de trajet;510;171005;3.0;3.0;510;171005
+2008;74;La Réunion;Accidents du travail;4310;171005;25.2;25.2;4310;171005
+2008;74;La Réunion;Maladies professionnelles;89;171005;NC;;89;171005
+2008;74;La Réunion;Tous risques confondus;4909;171005;NC;;4909;171005
+2008;75;Ile-de-France (CRAMIF);Accidents de trajet;25199;4709801;5.4;5.4;25199;4709801
+2008;75;Ile-de-France (CRAMIF);Accidents du travail;118694;4709801;25.2;25.2;118694;4709801
+2008;75;Ile-de-France (CRAMIF);Maladies professionnelles;5417;4709801;NC;;5417;4709801
+2008;75;Ile-de-France (CRAMIF);Tous risques confondus;149310;4709801;NC;;149310;4709801
+2008;76;Normandie;Accidents de trajet;4062;916976;4.4;4.4;4062;916976
+2008;76;Normandie;Accidents du travail;36852;916976;40.2;40.2;36852;916976
+2008;76;Normandie;Maladies professionnelles;3344;916976;NC;;3344;916976
+2008;76;Normandie;Tous risques confondus;44258;916976;NC;;44258;916976
+2008;87;Centre Ouest;Accidents de trajet;2658;628168;4.2;4.2;2658;628168
+2008;87;Centre Ouest;Accidents du travail;27024;628168;43.0;43.0;27024;628168
+2008;87;Centre Ouest;Maladies professionnelles;2019;628168;NC;;2019;628168
+2008;87;Centre Ouest;Tous risques confondus;31701;628168;NC;;31701;628168
+2008;99;FRANCE;Accidents de trajet;86388;18914531;4.6;4.6;86388;18914531
+2008;99;FRANCE;Accidents du travail;705749;18914531;37.3;37.3;705749;18914531
+2008;99;FRANCE;Maladies professionnelles;45027;18914531;NC;;45027;18914531
+2008;99;FRANCE;Tous risques confondus;837164;18914531;NC;;837164;18914531
+2009;13;Sud-Est;Accidents de trajet;8841;1353811;6.5;6.5;8841;1353811
+2009;13;Sud-Est;Accidents du travail;55047;1353811;40.7;40.7;55047;1353811
+2009;13;Sud-Est;Maladies professionnelles;2803;1353811;NC;;2803;1353811
+2009;13;Sud-Est;Tous risques confondus;66691;1353811;NC;;66691;1353811
+2009;21;Bourgogne-Franche Comté;Accidents de trajet;3185;718653;4.4;4.4;3185;718653
+2009;21;Bourgogne-Franche Comté;Accidents du travail;28327;718653;39.4;39.4;28327;718653
+2009;21;Bourgogne-Franche Comté;Maladies professionnelles;2522;718653;NC;;2522;718653
+2009;21;Bourgogne-Franche Comté;Tous risques confondus;34034;718653;NC;;34034;718653
+2009;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2009;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2009;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2009;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2009;31;Midi-Pyrénées;Accidents de trajet;3391;758358;4.5;4.5;3391;758358
+2009;31;Midi-Pyrénées;Accidents du travail;28472;758358;37.5;37.5;28472;758358
+2009;31;Midi-Pyrénées;Maladies professionnelles;1048;758358;NC;;1048;758358
+2009;31;Midi-Pyrénées;Tous risques confondus;32911;758358;NC;;32911;758358
+2009;33;Aquitaine;Accidents de trajet;3750;825540;4.5;4.5;3750;825540
+2009;33;Aquitaine;Accidents du travail;32241;825540;39.1;39.1;32241;825540
+2009;33;Aquitaine;Maladies professionnelles;2211;825540;NC;;2211;825540
+2009;33;Aquitaine;Tous risques confondus;38202;825540;NC;;38202;825540
+2009;34;Languedoc-Roussillon;Accidents de trajet;2735;596313;4.6;4.6;2735;596313
+2009;34;Languedoc-Roussillon;Accidents du travail;26488;596313;44.4;44.4;26488;596313
+2009;34;Languedoc-Roussillon;Maladies professionnelles;1001;596313;NC;;1001;596313
+2009;34;Languedoc-Roussillon;Tous risques confondus;30224;596313;NC;;30224;596313
+2009;35;Bretagne;Accidents de trajet;3498;830255;4.2;4.2;3498;830255
+2009;35;Bretagne;Accidents du travail;34732;830255;41.8;41.8;34732;830255
+2009;35;Bretagne;Maladies professionnelles;4524;830255;NC;;4524;830255
+2009;35;Bretagne;Tous risques confondus;42754;830255;NC;;42754;830255
+2009;44;Pays de la Loire;Accidents de trajet;4672;1007604;4.6;4.6;4672;1007604
+2009;44;Pays de la Loire;Accidents du travail;40721;1007604;40.4;40.4;40721;1007604
+2009;44;Pays de la Loire;Maladies professionnelles;4832;1007604;NC;;4832;1007604
+2009;44;Pays de la Loire;Tous risques confondus;50225;1007604;NC;;50225;1007604
+2009;45;Centre Val de Loire;Accidents de trajet;3065;659640;4.6;4.6;3065;659640
+2009;45;Centre Val de Loire;Accidents du travail;25488;659640;38.6;38.6;25488;659640
+2009;45;Centre Val de Loire;Maladies professionnelles;1774;659640;NC;;1774;659640
+2009;45;Centre Val de Loire;Tous risques confondus;30327;659640;NC;;30327;659640
+2009;54;Nord Est;Accidents de trajet;2633;657567;4.0;4.0;2633;657567
+2009;54;Nord Est;Accidents du travail;25799;657567;39.2;39.2;25799;657567
+2009;54;Nord Est;Maladies professionnelles;2117;657567;NC;;2117;657567
+2009;54;Nord Est;Tous risques confondus;30549;657567;NC;;30549;657567
+2009;59;Hauts de France;Accidents de trajet;6693;1555129;4.3;4.3;6693;1555129
+2009;59;Hauts de France;Accidents du travail;59672;1555129;38.4;38.4;59672;1555129
+2009;59;Hauts de France;Maladies professionnelles;5470;1555129;NC;;5470;1555129
+2009;59;Hauts de France;Tous risques confondus;71835;1555129;NC;;71835;1555129
+2009;63;Auvergne;Accidents de trajet;1353;334078;4.0;4.0;1353;334078
+2009;63;Auvergne;Accidents du travail;13064;334078;39.1;39.1;13064;334078
+2009;63;Auvergne;Maladies professionnelles;865;334078;NC;;865;334078
+2009;63;Auvergne;Tous risques confondus;15282;334078;NC;;15282;334078
+2009;67;Alsace-Moselle;Accidents de trajet;3657;797596;4.6;4.6;3657;797596
+2009;67;Alsace-Moselle;Accidents du travail;29059;797596;36.4;36.4;29059;797596
+2009;67;Alsace-Moselle;Maladies professionnelles;3260;797596;NC;;3260;797596
+2009;67;Alsace-Moselle;Tous risques confondus;35976;797596;NC;;35976;797596
+2009;69;Rhône-Alpes;Accidents de trajet;9543;1889607;5.1;5.1;9543;1889607
+2009;69;Rhône-Alpes;Accidents du travail;75542;1889607;40.0;40.0;75542;1889607
+2009;69;Rhône-Alpes;Maladies professionnelles;4707;1889607;NC;;4707;1889607
+2009;69;Rhône-Alpes;Tous risques confondus;89792;1889607;NC;;89792;1889607
+2009;71;Guadeloupe;Accidents de trajet;122;83981;1.5;1.5;122;83981
+2009;71;Guadeloupe;Accidents du travail;844;83981;10.0;10.0;844;83981
+2009;71;Guadeloupe;Maladies professionnelles;22;83981;NC;;22;83981
+2009;71;Guadeloupe;Tous risques confondus;988;83981;NC;;988;83981
+2009;72;Martinique;Accidents de trajet;220;91606;2.4;2.4;220;91606
+2009;72;Martinique;Accidents du travail;1912;91606;20.9;20.9;1912;91606
+2009;72;Martinique;Maladies professionnelles;42;91606;NC;;42;91606
+2009;72;Martinique;Tous risques confondus;2174;91606;NC;;2174;91606
+2009;73;Guyane;Accidents de trajet;40;31862;1.3;1.3;40;31862
+2009;73;Guyane;Accidents du travail;355;31862;11.1;11.1;355;31862
+2009;73;Guyane;Maladies professionnelles;11;31862;NC;;11;31862
+2009;73;Guyane;Tous risques confondus;406;31862;NC;;406;31862
+2009;74;La Réunion;Accidents de trajet;465;165831;2.8;2.8;465;165831
+2009;74;La Réunion;Accidents du travail;3854;165831;23.2;23.2;3854;165831
+2009;74;La Réunion;Maladies professionnelles;92;165831;NC;;92;165831
+2009;74;La Réunion;Tous risques confondus;4411;165831;NC;;4411;165831
+2009;75;Ile-de-France (CRAMIF);Accidents de trajet;27860;4639960;6.0;6.0;27860;4639960
+2009;75;Ile-de-France (CRAMIF);Accidents du travail;116412;4639960;25.1;25.1;116412;4639960
+2009;75;Ile-de-France (CRAMIF);Maladies professionnelles;5980;4639960;NC;;5980;4639960
+2009;75;Ile-de-France (CRAMIF);Tous risques confondus;150252;4639960;NC;;150252;4639960
+2009;76;Normandie;Accidents de trajet;3935;893881;4.4;4.4;3935;893881
+2009;76;Normandie;Accidents du travail;32408;893881;36.3;36.3;32408;893881
+2009;76;Normandie;Maladies professionnelles;3436;893881;NC;;3436;893881
+2009;76;Normandie;Tous risques confondus;39779;893881;NC;;39779;893881
+2009;87;Centre Ouest;Accidents de trajet;2581;613291;4.2;4.2;2581;613291
+2009;87;Centre Ouest;Accidents du travail;22656;613291;36.9;36.9;22656;613291
+2009;87;Centre Ouest;Maladies professionnelles;2138;613291;NC;;2138;613291
+2009;87;Centre Ouest;Tous risques confondus;27375;613291;NC;;27375;613291
+2009;99;FRANCE;Accidents de trajet;92239;18504563;5.0;5.0;92239;18504563
+2009;99;FRANCE;Accidents du travail;653093;18504563;35.3;35.3;653093;18504563
+2009;99;FRANCE;Maladies professionnelles;48855;18504563;NC;;48855;18504563
+2009;99;FRANCE;Tous risques confondus;794187;18504563;NC;;794187;18504563
+2010;13;Sud-Est;Accidents de trajet;8877;1365502;6.5;6.5;8877;1365502
+2010;13;Sud-Est;Accidents du travail;53820;1365502;39.4;39.4;53820;1365502
+2010;13;Sud-Est;Maladies professionnelles;2957;1365502;NC;;2957;1365502
+2010;13;Sud-Est;Tous risques confondus;65654;1365502;NC;;65654;1365502
+2010;21;Bourgogne-Franche Comté;Accidents de trajet;3488;723701;4.8;4.8;3488;723701
+2010;21;Bourgogne-Franche Comté;Accidents du travail;29200;723701;40.3;40.3;29200;723701
+2010;21;Bourgogne-Franche Comté;Maladies professionnelles;2442;723701;NC;;2442;723701
+2010;21;Bourgogne-Franche Comté;Tous risques confondus;35130;723701;NC;;35130;723701
+2010;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2010;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2010;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2010;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2010;31;Midi-Pyrénées;Accidents de trajet;3683;775909;4.7;4.7;3683;775909
+2010;31;Midi-Pyrénées;Accidents du travail;28724;775909;37.0;37.0;28724;775909
+2010;31;Midi-Pyrénées;Maladies professionnelles;1092;775909;NC;;1092;775909
+2010;31;Midi-Pyrénées;Tous risques confondus;33499;775909;NC;;33499;775909
+2010;33;Aquitaine;Accidents de trajet;3967;833058;4.8;4.8;3967;833058
+2010;33;Aquitaine;Accidents du travail;32916;833058;39.5;39.5;32916;833058
+2010;33;Aquitaine;Maladies professionnelles;2385;833058;NC;;2385;833058
+2010;33;Aquitaine;Tous risques confondus;39268;833058;NC;;39268;833058
+2010;34;Languedoc-Roussillon;Accidents de trajet;3049;599675;5.1;5.1;3049;599675
+2010;34;Languedoc-Roussillon;Accidents du travail;26756;599675;44.6;44.6;26756;599675
+2010;34;Languedoc-Roussillon;Maladies professionnelles;1012;599675;NC;;1012;599675
+2010;34;Languedoc-Roussillon;Tous risques confondus;30817;599675;NC;;30817;599675
+2010;35;Bretagne;Accidents de trajet;3674;845482;4.3;4.3;3674;845482
+2010;35;Bretagne;Accidents du travail;33560;845482;39.7;39.7;33560;845482
+2010;35;Bretagne;Maladies professionnelles;4276;845482;NC;;4276;845482
+2010;35;Bretagne;Tous risques confondus;41510;845482;NC;;41510;845482
+2010;44;Pays de la Loire;Accidents de trajet;4832;1021400;4.7;4.7;4832;1021400
+2010;44;Pays de la Loire;Accidents du travail;40033;1021400;39.2;39.2;40033;1021400
+2010;44;Pays de la Loire;Maladies professionnelles;5133;1021400;NC;;5133;1021400
+2010;44;Pays de la Loire;Tous risques confondus;49998;1021400;NC;;49998;1021400
+2010;45;Centre Val de Loire;Accidents de trajet;3515;661219;5.3;5.3;3515;661219
+2010;45;Centre Val de Loire;Accidents du travail;26642;661219;40.3;40.3;26642;661219
+2010;45;Centre Val de Loire;Maladies professionnelles;1730;661219;NC;;1730;661219
+2010;45;Centre Val de Loire;Tous risques confondus;31887;661219;NC;;31887;661219
+2010;54;Nord Est;Accidents de trajet;2775;655400;4.2;4.2;2775;655400
+2010;54;Nord Est;Accidents du travail;26114;655400;39.8;39.8;26114;655400
+2010;54;Nord Est;Maladies professionnelles;2228;655400;NC;;2228;655400
+2010;54;Nord Est;Tous risques confondus;31117;655400;NC;;31117;655400
+2010;59;Hauts de France;Accidents de trajet;6662;1568014;4.2;4.2;6662;1568014
+2010;59;Hauts de France;Accidents du travail;60412;1568014;38.5;38.5;60412;1568014
+2010;59;Hauts de France;Maladies professionnelles;5388;1568014;NC;;5388;1568014
+2010;59;Hauts de France;Tous risques confondus;72462;1568014;NC;;72462;1568014
+2010;63;Auvergne;Accidents de trajet;1434;336788;4.3;4.3;1434;336788
+2010;63;Auvergne;Accidents du travail;13496;336788;40.1;40.1;13496;336788
+2010;63;Auvergne;Maladies professionnelles;891;336788;NC;;891;336788
+2010;63;Auvergne;Tous risques confondus;15821;336788;NC;;15821;336788
+2010;67;Alsace-Moselle;Accidents de trajet;3557;803171;4.4;4.4;3557;803171
+2010;67;Alsace-Moselle;Accidents du travail;27187;803171;33.8;33.8;27187;803171
+2010;67;Alsace-Moselle;Maladies professionnelles;3212;803171;NC;;3212;803171
+2010;67;Alsace-Moselle;Tous risques confondus;33956;803171;NC;;33956;803171
+2010;69;Rhône-Alpes;Accidents de trajet;10273;1912657;5.4;5.4;10273;1912657
+2010;69;Rhône-Alpes;Accidents du travail;77088;1912657;40.3;40.3;77088;1912657
+2010;69;Rhône-Alpes;Maladies professionnelles;4774;1912657;NC;;4774;1912657
+2010;69;Rhône-Alpes;Tous risques confondus;92135;1912657;NC;;92135;1912657
+2010;71;Guadeloupe;Accidents de trajet;120;88920;1.3;1.3;120;88920
+2010;71;Guadeloupe;Accidents du travail;939;88920;10.6;10.6;939;88920
+2010;71;Guadeloupe;Maladies professionnelles;30;88920;NC;;30;88920
+2010;71;Guadeloupe;Tous risques confondus;1089;88920;NC;;1089;88920
+2010;72;Martinique;Accidents de trajet;275;93291;2.9;2.9;275;93291
+2010;72;Martinique;Accidents du travail;2557;93291;27.4;27.4;2557;93291
+2010;72;Martinique;Maladies professionnelles;58;93291;NC;;58;93291
+2010;72;Martinique;Tous risques confondus;2890;93291;NC;;2890;93291
+2010;73;Guyane;Accidents de trajet;63;33689;1.9;1.9;63;33689
+2010;73;Guyane;Accidents du travail;379;33689;11.2;11.2;379;33689
+2010;73;Guyane;Maladies professionnelles;13;33689;NC;;13;33689
+2010;73;Guyane;Tous risques confondus;455;33689;NC;;455;33689
+2010;74;La Réunion;Accidents de trajet;371;168270;2.2;2.2;371;168270
+2010;74;La Réunion;Accidents du travail;3551;168270;21.1;21.1;3551;168270
+2010;74;La Réunion;Maladies professionnelles;115;168270;NC;;115;168270
+2010;74;La Réunion;Tous risques confondus;4037;168270;NC;;4037;168270
+2010;75;Ile-de-France (CRAMIF);Accidents de trajet;28543;4691969;6.1;6.1;28543;4691969
+2010;75;Ile-de-France (CRAMIF);Accidents du travail;116807;4691969;24.9;24.9;116807;4691969
+2010;75;Ile-de-France (CRAMIF);Maladies professionnelles;6245;4691969;NC;;6245;4691969
+2010;75;Ile-de-France (CRAMIF);Tous risques confondus;151595;4691969;NC;;151595;4691969
+2010;76;Normandie;Accidents de trajet;4662;890686;5.2;5.2;4662;890686
+2010;76;Normandie;Accidents du travail;34803;890686;39.1;39.1;34803;890686
+2010;76;Normandie;Maladies professionnelles;3368;890686;NC;;3368;890686
+2010;76;Normandie;Tous risques confondus;42833;890686;NC;;42833;890686
+2010;87;Centre Ouest;Accidents de trajet;2794;616593;4.5;4.5;2794;616593
+2010;87;Centre Ouest;Accidents du travail;25457;616593;41.3;41.3;25457;616593
+2010;87;Centre Ouest;Maladies professionnelles;2750;616593;NC;;2750;616593
+2010;87;Centre Ouest;Tous risques confondus;31001;616593;NC;;31001;616593
+2010;99;FRANCE;Accidents de trajet;96614;18685394;5.2;5.2;96614;18685394
+2010;99;FRANCE;Accidents du travail;660441;18685394;35.3;35.3;660441;18685394
+2010;99;FRANCE;Maladies professionnelles;50099;18685394;NC;;50099;18685394
+2010;99;FRANCE;Tous risques confondus;807154;18685394;NC;;807154;18685394
+2011;13;Sud-Est;Accidents de trajet;8944;1407223;6.4;6.4;8944;1407223
+2011;13;Sud-Est;Accidents du travail;54271;1407223;38.6;38.6;54271;1407223
+2011;13;Sud-Est;Maladies professionnelles;3206;1407223;NC;;3206;1407223
+2011;13;Sud-Est;Tous risques confondus;66421;1407223;NC;;66421;1407223
+2011;21;Bourgogne-Franche Comté;Accidents de trajet;3307;731016;4.5;4.5;3307;731016
+2011;21;Bourgogne-Franche Comté;Accidents du travail;28642;731016;39.2;39.2;28642;731016
+2011;21;Bourgogne-Franche Comté;Maladies professionnelles;2658;731016;NC;;2658;731016
+2011;21;Bourgogne-Franche Comté;Tous risques confondus;34607;731016;NC;;34607;731016
+2011;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2011;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2011;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2011;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2011;31;Midi-Pyrénées;Accidents de trajet;3273;779355;4.2;4.2;3273;779355
+2011;31;Midi-Pyrénées;Accidents du travail;29034;779355;37.3;37.3;29034;779355
+2011;31;Midi-Pyrénées;Maladies professionnelles;1254;779355;NC;;1254;779355
+2011;31;Midi-Pyrénées;Tous risques confondus;33561;779355;NC;;33561;779355
+2011;33;Aquitaine;Accidents de trajet;3867;851337;4.5;4.5;3867;851337
+2011;33;Aquitaine;Accidents du travail;33858;851337;39.8;39.8;33858;851337
+2011;33;Aquitaine;Maladies professionnelles;2624;851337;NC;;2624;851337
+2011;33;Aquitaine;Tous risques confondus;40349;851337;NC;;40349;851337
+2011;34;Languedoc-Roussillon;Accidents de trajet;3038;602954;5.0;5.0;3038;602954
+2011;34;Languedoc-Roussillon;Accidents du travail;27827;602954;46.2;46.2;27827;602954
+2011;34;Languedoc-Roussillon;Maladies professionnelles;1124;602954;NC;;1124;602954
+2011;34;Languedoc-Roussillon;Tous risques confondus;31989;602954;NC;;31989;602954
+2011;35;Bretagne;Accidents de trajet;3208;851928;3.8;3.8;3208;851928
+2011;35;Bretagne;Accidents du travail;36679;851928;43.1;43.1;36679;851928
+2011;35;Bretagne;Maladies professionnelles;4882;851928;NC;;4882;851928
+2011;35;Bretagne;Tous risques confondus;44769;851928;NC;;44769;851928
+2011;44;Pays de la Loire;Accidents de trajet;4501;1038945;4.3;4.3;4501;1038945
+2011;44;Pays de la Loire;Accidents du travail;43199;1038945;41.6;41.6;43199;1038945
+2011;44;Pays de la Loire;Maladies professionnelles;5769;1038945;NC;;5769;1038945
+2011;44;Pays de la Loire;Tous risques confondus;53469;1038945;NC;;53469;1038945
+2011;45;Centre Val de Loire;Accidents de trajet;3615;667783;5.4;5.4;3615;667783
+2011;45;Centre Val de Loire;Accidents du travail;26828;667783;40.2;40.2;26828;667783
+2011;45;Centre Val de Loire;Maladies professionnelles;1834;667783;NC;;1834;667783
+2011;45;Centre Val de Loire;Tous risques confondus;32277;667783;NC;;32277;667783
+2011;54;Nord Est;Accidents de trajet;3171;650577;4.9;4.9;3171;650577
+2011;54;Nord Est;Accidents du travail;27295;650577;42.0;42.0;27295;650577
+2011;54;Nord Est;Maladies professionnelles;2409;650577;NC;;2409;650577
+2011;54;Nord Est;Tous risques confondus;32875;650577;NC;;32875;650577
+2011;59;Hauts de France;Accidents de trajet;6924;1565091;4.4;4.4;6924;1565091
+2011;59;Hauts de France;Accidents du travail;62940;1565091;40.2;40.2;62940;1565091
+2011;59;Hauts de France;Maladies professionnelles;6478;1565091;NC;;6478;1565091
+2011;59;Hauts de France;Tous risques confondus;76342;1565091;NC;;76342;1565091
+2011;63;Auvergne;Accidents de trajet;1271;339490;3.7;3.7;1271;339490
+2011;63;Auvergne;Accidents du travail;13490;339490;39.7;39.7;13490;339490
+2011;63;Auvergne;Maladies professionnelles;968;339490;NC;;968;339490
+2011;63;Auvergne;Tous risques confondus;15729;339490;NC;;15729;339490
+2011;67;Alsace-Moselle;Accidents de trajet;3624;813947;4.5;4.5;3624;813947
+2011;67;Alsace-Moselle;Accidents du travail;28603;813947;35.1;35.1;28603;813947
+2011;67;Alsace-Moselle;Maladies professionnelles;2971;813947;NC;;2971;813947
+2011;67;Alsace-Moselle;Tous risques confondus;35198;813947;NC;;35198;813947
+2011;69;Rhône-Alpes;Accidents de trajet;10059;1944284;5.2;5.2;10059;1944284
+2011;69;Rhône-Alpes;Accidents du travail;78231;1944284;40.2;40.2;78231;1944284
+2011;69;Rhône-Alpes;Maladies professionnelles;5403;1944284;NC;;5403;1944284
+2011;69;Rhône-Alpes;Tous risques confondus;93693;1944284;NC;;93693;1944284
+2011;71;Guadeloupe;Accidents de trajet;170;87886;1.9;1.9;170;87886
+2011;71;Guadeloupe;Accidents du travail;1314;87886;15.0;15.0;1314;87886
+2011;71;Guadeloupe;Maladies professionnelles;25;87886;NC;;25;87886
+2011;71;Guadeloupe;Tous risques confondus;1509;87886;NC;;1509;87886
+2011;72;Martinique;Accidents de trajet;265;91516;2.9;2.9;265;91516
+2011;72;Martinique;Accidents du travail;2536;91516;27.7;27.7;2536;91516
+2011;72;Martinique;Maladies professionnelles;105;91516;NC;;105;91516
+2011;72;Martinique;Tous risques confondus;2906;91516;NC;;2906;91516
+2011;73;Guyane;Accidents de trajet;42;35396;1.2;1.2;42;35396
+2011;73;Guyane;Accidents du travail;404;35396;11.4;11.4;404;35396
+2011;73;Guyane;Maladies professionnelles;21;35396;NC;;21;35396
+2011;73;Guyane;Tous risques confondus;467;35396;NC;;467;35396
+2011;74;La Réunion;Accidents de trajet;465;172952;2.7;2.7;465;172952
+2011;74;La Réunion;Accidents du travail;3852;172952;22.3;22.3;3852;172952
+2011;74;La Réunion;Maladies professionnelles;95;172952;NC;;95;172952
+2011;74;La Réunion;Tous risques confondus;4412;172952;NC;;4412;172952
+2011;75;Ile-de-France (CRAMIF);Accidents de trajet;31611;4727904;6.7;6.7;31611;4727904
+2011;75;Ile-de-France (CRAMIF);Accidents du travail;114870;4727904;24.3;24.3;114870;4727904
+2011;75;Ile-de-France (CRAMIF);Maladies professionnelles;6583;4727904;NC;;6583;4727904
+2011;75;Ile-de-France (CRAMIF);Tous risques confondus;153064;4727904;NC;;153064;4727904
+2011;76;Normandie;Accidents de trajet;4252;903782;4.7;4.7;4252;903782
+2011;76;Normandie;Accidents du travail;34955;903782;38.7;38.7;34955;903782
+2011;76;Normandie;Maladies professionnelles;3903;903782;NC;;3903;903782
+2011;76;Normandie;Tous risques confondus;43110;903782;NC;;43110;903782
+2011;87;Centre Ouest;Accidents de trajet;2571;615418;4.2;4.2;2571;615418
+2011;87;Centre Ouest;Accidents du travail;22608;615418;36.7;36.7;22608;615418
+2011;87;Centre Ouest;Maladies professionnelles;2136;615418;NC;;2136;615418
+2011;87;Centre Ouest;Tous risques confondus;27315;615418;NC;;27315;615418
+2011;99;FRANCE;Accidents de trajet;98178;18878784;5.2;5.2;98178;18878784
+2011;99;FRANCE;Accidents du travail;671436;18878784;35.6;35.6;671436;18878784
+2011;99;FRANCE;Maladies professionnelles;54448;18878784;NC;;54448;18878784
+2011;99;FRANCE;Tous risques confondus;824062;18878784;NC;;824062;18878784
+2012;13;Sud-Est;Accidents de trajet;8951;1385685;6.5;6.5;8951;1385685
+2012;13;Sud-Est;Accidents du travail;51565;1385685;37.2;37.2;51565;1385685
+2012;13;Sud-Est;Maladies professionnelles;2684;1385685;NC;;2684;1385685
+2012;13;Sud-Est;Tous risques confondus;63200;1385685;NC;;63200;1385685
+2012;21;Bourgogne-Franche Comté;Accidents de trajet;2994;716445;4.2;4.2;2994;716445
+2012;21;Bourgogne-Franche Comté;Accidents du travail;27257;716445;38.0;38.0;27257;716445
+2012;21;Bourgogne-Franche Comté;Maladies professionnelles;2573;716445;NC;;2573;716445
+2012;21;Bourgogne-Franche Comté;Tous risques confondus;32824;716445;NC;;32824;716445
+2012;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2012;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2012;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2012;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2012;31;Midi-Pyrénées;Accidents de trajet;3582;778504;4.6;4.6;3582;778504
+2012;31;Midi-Pyrénées;Accidents du travail;28114;778504;36.1;36.1;28114;778504
+2012;31;Midi-Pyrénées;Maladies professionnelles;1314;778504;NC;;1314;778504
+2012;31;Midi-Pyrénées;Tous risques confondus;33010;778504;NC;;33010;778504
+2012;33;Aquitaine;Accidents de trajet;3786;843923;4.5;4.5;3786;843923
+2012;33;Aquitaine;Accidents du travail;32557;843923;38.6;38.6;32557;843923
+2012;33;Aquitaine;Maladies professionnelles;2624;843923;NC;;2624;843923
+2012;33;Aquitaine;Tous risques confondus;38967;843923;NC;;38967;843923
+2012;34;Languedoc-Roussillon;Accidents de trajet;3018;594369;5.1;5.1;3018;594369
+2012;34;Languedoc-Roussillon;Accidents du travail;27181;594369;45.7;45.7;27181;594369
+2012;34;Languedoc-Roussillon;Maladies professionnelles;1086;594369;NC;;1086;594369
+2012;34;Languedoc-Roussillon;Tous risques confondus;31285;594369;NC;;31285;594369
+2012;35;Bretagne;Accidents de trajet;2869;843421;3.4;3.4;2869;843421
+2012;35;Bretagne;Accidents du travail;34233;843421;40.6;40.6;34233;843421
+2012;35;Bretagne;Maladies professionnelles;4340;843421;NC;;4340;843421
+2012;35;Bretagne;Tous risques confondus;41442;843421;NC;;41442;843421
+2012;44;Pays de la Loire;Accidents de trajet;4352;1040741;4.2;4.2;4352;1040741
+2012;44;Pays de la Loire;Accidents du travail;40525;1040741;38.9;38.9;40525;1040741
+2012;44;Pays de la Loire;Maladies professionnelles;5655;1040741;NC;;5655;1040741
+2012;44;Pays de la Loire;Tous risques confondus;50532;1040741;NC;;50532;1040741
+2012;45;Centre Val de Loire;Accidents de trajet;2949;656654;4.5;4.5;2949;656654
+2012;45;Centre Val de Loire;Accidents du travail;25479;656654;38.8;38.8;25479;656654
+2012;45;Centre Val de Loire;Maladies professionnelles;1794;656654;NC;;1794;656654
+2012;45;Centre Val de Loire;Tous risques confondus;30222;656654;NC;;30222;656654
+2012;54;Nord Est;Accidents de trajet;2471;626186;3.9;3.9;2471;626186
+2012;54;Nord Est;Accidents du travail;24493;626186;39.1;39.1;24493;626186
+2012;54;Nord Est;Maladies professionnelles;2459;626186;NC;;2459;626186
+2012;54;Nord Est;Tous risques confondus;29423;626186;NC;;29423;626186
+2012;59;Hauts de France;Accidents de trajet;5873;1529080;3.8;3.8;5873;1529080
+2012;59;Hauts de France;Accidents du travail;59151;1529080;38.7;38.7;59151;1529080
+2012;59;Hauts de France;Maladies professionnelles;6314;1529080;NC;;6314;1529080
+2012;59;Hauts de France;Tous risques confondus;71338;1529080;NC;;71338;1529080
+2012;63;Auvergne;Accidents de trajet;1248;337998;3.7;3.7;1248;337998
+2012;63;Auvergne;Accidents du travail;12990;337998;38.4;38.4;12990;337998
+2012;63;Auvergne;Maladies professionnelles;906;337998;NC;;906;337998
+2012;63;Auvergne;Tous risques confondus;15144;337998;NC;;15144;337998
+2012;67;Alsace-Moselle;Accidents de trajet;2974;798156;3.7;3.7;2974;798156
+2012;67;Alsace-Moselle;Accidents du travail;26743;798156;33.5;33.5;26743;798156
+2012;67;Alsace-Moselle;Maladies professionnelles;3546;798156;NC;;3546;798156
+2012;67;Alsace-Moselle;Tous risques confondus;33263;798156;NC;;33263;798156
+2012;69;Rhône-Alpes;Accidents de trajet;9739;1927102;5.1;5.1;9739;1927102
+2012;69;Rhône-Alpes;Accidents du travail;75745;1927102;39.3;39.3;75745;1927102
+2012;69;Rhône-Alpes;Maladies professionnelles;5050;1927102;NC;;5050;1927102
+2012;69;Rhône-Alpes;Tous risques confondus;90534;1927102;NC;;90534;1927102
+2012;71;Guadeloupe;Accidents de trajet;243;88373;2.7;2.7;243;88373
+2012;71;Guadeloupe;Accidents du travail;1649;88373;18.7;18.7;1649;88373
+2012;71;Guadeloupe;Maladies professionnelles;43;88373;NC;;43;88373
+2012;71;Guadeloupe;Tous risques confondus;1935;88373;NC;;1935;88373
+2012;72;Martinique;Accidents de trajet;298;90296;3.3;3.3;298;90296
+2012;72;Martinique;Accidents du travail;2399;90296;26.6;26.6;2399;90296
+2012;72;Martinique;Maladies professionnelles;103;90296;NC;;103;90296
+2012;72;Martinique;Tous risques confondus;2800;90296;NC;;2800;90296
+2012;73;Guyane;Accidents de trajet;57;35630;1.6;1.6;57;35630
+2012;73;Guyane;Accidents du travail;436;35630;12.2;12.2;436;35630
+2012;73;Guyane;Maladies professionnelles;33;35630;NC;;33;35630
+2012;73;Guyane;Tous risques confondus;526;35630;NC;;526;35630
+2012;74;La Réunion;Accidents de trajet;365;176976;2.1;2.1;365;176976
+2012;74;La Réunion;Accidents du travail;3236;176976;18.3;18.3;3236;176976
+2012;74;La Réunion;Maladies professionnelles;29;176976;NC;;29;176976
+2012;74;La Réunion;Tous risques confondus;3630;176976;NC;;3630;176976
+2012;75;Ile-de-France (CRAMIF);Accidents de trajet;26377;4710640;5.6;5.6;26377;4710640
+2012;75;Ile-de-France (CRAMIF);Accidents du travail;112235;4710640;23.8;23.8;112235;4710640
+2012;75;Ile-de-France (CRAMIF);Maladies professionnelles;6581;4710640;NC;;6581;4710640
+2012;75;Ile-de-France (CRAMIF);Tous risques confondus;145193;4710640;NC;;145193;4710640
+2012;76;Normandie;Accidents de trajet;3849;880713;4.4;4.4;3849;880713
+2012;76;Normandie;Accidents du travail;32850;880713;37.3;37.3;32850;880713
+2012;76;Normandie;Maladies professionnelles;3689;880713;NC;;3689;880713
+2012;76;Normandie;Tous risques confondus;40388;880713;NC;;40388;880713
+2012;87;Centre Ouest;Accidents de trajet;2514;614648;4.1;4.1;2514;614648
+2012;87;Centre Ouest;Accidents du travail;23484;614648;38.2;38.2;23484;614648
+2012;87;Centre Ouest;Maladies professionnelles;2549;614648;NC;;2549;614648
+2012;87;Centre Ouest;Tous risques confondus;28547;614648;NC;;28547;614648
+2012;99;FRANCE;Accidents de trajet;88509;18675540;4.7;4.7;88509;18675540
+2012;99;FRANCE;Accidents du travail;642322;18675540;34.4;34.4;642322;18675540
+2012;99;FRANCE;Maladies professionnelles;53372;18675540;NC;;53372;18675540
+2012;99;FRANCE;Tous risques confondus;784203;18675540;NC;;784203;18675540
+2013;13;Sud-Est;Accidents de trajet;8914;1399702;6.4;6.4;8914;1399702
+2013;13;Sud-Est;Accidents du travail;51855;1399702;37.0;37.0;51855;1399702
+2013;13;Sud-Est;Maladies professionnelles;2656;1399702;NC;;2656;1399702
+2013;13;Sud-Est;Tous risques confondus;63425;1399702;NC;;63425;1399702
+2013;21;Bourgogne-Franche Comté;Accidents de trajet;3050;710223;4.3;4.3;3050;710223
+2013;21;Bourgogne-Franche Comté;Accidents du travail;25667;710223;36.1;36.1;25667;710223
+2013;21;Bourgogne-Franche Comté;Maladies professionnelles;2243;710223;NC;;2243;710223
+2013;21;Bourgogne-Franche Comté;Tous risques confondus;30960;710223;NC;;30960;710223
+2013;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2013;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2013;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2013;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2013;31;Midi-Pyrénées;Accidents de trajet;3459;784262;4.4;4.4;3459;784262
+2013;31;Midi-Pyrénées;Accidents du travail;27358;784262;34.9;34.9;27358;784262
+2013;31;Midi-Pyrénées;Maladies professionnelles;1261;784262;NC;;1261;784262
+2013;31;Midi-Pyrénées;Tous risques confondus;32078;784262;NC;;32078;784262
+2013;33;Aquitaine;Accidents de trajet;3778;848416;4.5;4.5;3778;848416
+2013;33;Aquitaine;Accidents du travail;31297;848416;36.9;36.9;31297;848416
+2013;33;Aquitaine;Maladies professionnelles;2719;848416;NC;;2719;848416
+2013;33;Aquitaine;Tous risques confondus;37794;848416;NC;;37794;848416
+2013;34;Languedoc-Roussillon;Accidents de trajet;2902;597362;4.9;4.9;2902;597362
+2013;34;Languedoc-Roussillon;Accidents du travail;25520;597362;42.7;42.7;25520;597362
+2013;34;Languedoc-Roussillon;Maladies professionnelles;1070;597362;NC;;1070;597362
+2013;34;Languedoc-Roussillon;Tous risques confondus;29492;597362;NC;;29492;597362
+2013;35;Bretagne;Accidents de trajet;3038;849245;3.6;3.6;3038;849245
+2013;35;Bretagne;Accidents du travail;33504;849245;39.5;39.5;33504;849245
+2013;35;Bretagne;Maladies professionnelles;3922;849245;NC;;3922;849245
+2013;35;Bretagne;Tous risques confondus;40464;849245;NC;;40464;849245
+2013;44;Pays de la Loire;Accidents de trajet;4119;1035260;4.0;4.0;4119;1035260
+2013;44;Pays de la Loire;Accidents du travail;39025;1035260;37.7;37.7;39025;1035260
+2013;44;Pays de la Loire;Maladies professionnelles;5568;1035260;NC;;5568;1035260
+2013;44;Pays de la Loire;Tous risques confondus;48712;1035260;NC;;48712;1035260
+2013;45;Centre Val de Loire;Accidents de trajet;2897;651895;4.4;4.4;2897;651895
+2013;45;Centre Val de Loire;Accidents du travail;24319;651895;37.3;37.3;24319;651895
+2013;45;Centre Val de Loire;Maladies professionnelles;1635;651895;NC;;1635;651895
+2013;45;Centre Val de Loire;Tous risques confondus;28851;651895;NC;;28851;651895
+2013;54;Nord Est;Accidents de trajet;2564;622613;4.1;4.1;2564;622613
+2013;54;Nord Est;Accidents du travail;23268;622613;37.4;37.4;23268;622613
+2013;54;Nord Est;Maladies professionnelles;2257;622613;NC;;2257;622613
+2013;54;Nord Est;Tous risques confondus;28089;622613;NC;;28089;622613
+2013;59;Hauts de France;Accidents de trajet;7380;1515779;4.9;4.9;7380;1515779
+2013;59;Hauts de France;Accidents du travail;57817;1515779;38.1;38.1;57817;1515779
+2013;59;Hauts de France;Maladies professionnelles;6025;1515779;NC;;6025;1515779
+2013;59;Hauts de France;Tous risques confondus;71222;1515779;NC;;71222;1515779
+2013;63;Auvergne;Accidents de trajet;1314;338701;3.9;3.9;1314;338701
+2013;63;Auvergne;Accidents du travail;12600;338701;37.2;37.2;12600;338701
+2013;63;Auvergne;Maladies professionnelles;994;338701;NC;;994;338701
+2013;63;Auvergne;Tous risques confondus;14908;338701;NC;;14908;338701
+2013;67;Alsace-Moselle;Accidents de trajet;3219;795623;4.0;4.0;3219;795623
+2013;67;Alsace-Moselle;Accidents du travail;25623;795623;32.2;32.2;25623;795623
+2013;67;Alsace-Moselle;Maladies professionnelles;3143;795623;NC;;3143;795623
+2013;67;Alsace-Moselle;Tous risques confondus;31985;795623;NC;;31985;795623
+2013;69;Rhône-Alpes;Accidents de trajet;9770;1924922;5.1;5.1;9770;1924922
+2013;69;Rhône-Alpes;Accidents du travail;72294;1924922;37.6;37.6;72294;1924922
+2013;69;Rhône-Alpes;Maladies professionnelles;4588;1924922;NC;;4588;1924922
+2013;69;Rhône-Alpes;Tous risques confondus;86652;1924922;NC;;86652;1924922
+2013;71;Guadeloupe;Accidents de trajet;230;87229;2.6;2.6;230;87229
+2013;71;Guadeloupe;Accidents du travail;1809;87229;20.7;20.7;1809;87229
+2013;71;Guadeloupe;Maladies professionnelles;47;87229;NC;;47;87229
+2013;71;Guadeloupe;Tous risques confondus;2086;87229;NC;;2086;87229
+2013;72;Martinique;Accidents de trajet;269;90362;3.0;3.0;269;90362
+2013;72;Martinique;Accidents du travail;2063;90362;22.8;22.8;2063;90362
+2013;72;Martinique;Maladies professionnelles;98;90362;NC;;98;90362
+2013;72;Martinique;Tous risques confondus;2430;90362;NC;;2430;90362
+2013;73;Guyane;Accidents de trajet;35;37574;0.9;0.9;35;37574
+2013;73;Guyane;Accidents du travail;346;37574;9.2;9.2;346;37574
+2013;73;Guyane;Maladies professionnelles;8;37574;NC;;8;37574
+2013;73;Guyane;Tous risques confondus;389;37574;NC;;389;37574
+2013;74;La Réunion;Accidents de trajet;488;179618;2.7;2.7;488;179618
+2013;74;La Réunion;Accidents du travail;3637;179618;20.2;20.2;3637;179618
+2013;74;La Réunion;Maladies professionnelles;173;179618;NC;;173;179618
+2013;74;La Réunion;Tous risques confondus;4298;179618;NC;;4298;179618
+2013;75;Ile-de-France (CRAMIF);Accidents de trajet;27981;4685226;6.0;6.0;27981;4685226
+2013;75;Ile-de-France (CRAMIF);Accidents du travail;107156;4685226;22.9;22.9;107156;4685226
+2013;75;Ile-de-France (CRAMIF);Maladies professionnelles;6522;4685226;NC;;6522;4685226
+2013;75;Ile-de-France (CRAMIF);Tous risques confondus;141659;4685226;NC;;141659;4685226
+2013;76;Normandie;Accidents de trajet;3886;877997;4.4;4.4;3886;877997
+2013;76;Normandie;Accidents du travail;31103;877997;35.4;35.4;31103;877997
+2013;76;Normandie;Maladies professionnelles;3448;877997;NC;;3448;877997
+2013;76;Normandie;Tous risques confondus;38437;877997;NC;;38437;877997
+2013;87;Centre Ouest;Accidents de trajet;2398;617766;3.9;3.9;2398;617766
+2013;87;Centre Ouest;Accidents du travail;22589;617766;36.6;36.6;22589;617766
+2013;87;Centre Ouest;Maladies professionnelles;2380;617766;NC;;2380;617766
+2013;87;Centre Ouest;Tous risques confondus;27367;617766;NC;;27367;617766
+2013;99;FRANCE;Accidents de trajet;91691;18649775;4.9;4.9;91691;18649775
+2013;99;FRANCE;Accidents du travail;618850;18649775;33.2;33.2;618850;18649775
+2013;99;FRANCE;Maladies professionnelles;50757;18649775;NC;;50757;18649775
+2013;99;FRANCE;Tous risques confondus;761298;18649775;NC;;761298;18649775
+2014;13;Sud-Est;Accidents de trajet;9121;1402557;6.5;6.5;9121;1402557
+2014;13;Sud-Est;Accidents du travail;52012;1402557;37.1;37.1;52012;1402557
+2014;13;Sud-Est;Maladies professionnelles;2534;1402557;NC;;2534;1402557
+2014;13;Sud-Est;Tous risques confondus;63667;1402557;NC;;63667;1402557
+2014;21;Bourgogne-Franche Comté;Accidents de trajet;2732;701726;3.9;3.9;2732;701726
+2014;21;Bourgogne-Franche Comté;Accidents du travail;25649;701726;36.6;36.6;25649;701726
+2014;21;Bourgogne-Franche Comté;Maladies professionnelles;2383;701726;NC;;2383;701726
+2014;21;Bourgogne-Franche Comté;Tous risques confondus;30764;701726;NC;;30764;701726
+2014;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2014;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2014;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2014;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2014;31;Midi-Pyrénées;Accidents de trajet;3387;785854;4.3;4.3;3387;785854
+2014;31;Midi-Pyrénées;Accidents du travail;28014;785854;35.6;35.6;28014;785854
+2014;31;Midi-Pyrénées;Maladies professionnelles;1370;785854;NC;;1370;785854
+2014;31;Midi-Pyrénées;Tous risques confondus;32771;785854;NC;;32771;785854
+2014;33;Aquitaine;Accidents de trajet;3825;853878;4.5;4.5;3825;853878
+2014;33;Aquitaine;Accidents du travail;33614;853878;39.4;39.4;33614;853878
+2014;33;Aquitaine;Maladies professionnelles;2844;853878;NC;;2844;853878
+2014;33;Aquitaine;Tous risques confondus;40283;853878;NC;;40283;853878
+2014;34;Languedoc-Roussillon;Accidents de trajet;2978;594472;5.0;5.0;2978;594472
+2014;34;Languedoc-Roussillon;Accidents du travail;26174;594472;44.0;44.0;26174;594472
+2014;34;Languedoc-Roussillon;Maladies professionnelles;1047;594472;NC;;1047;594472
+2014;34;Languedoc-Roussillon;Tous risques confondus;30199;594472;NC;;30199;594472
+2014;35;Bretagne;Accidents de trajet;2917;832619;3.5;3.5;2917;832619
+2014;35;Bretagne;Accidents du travail;32633;832619;39.2;39.2;32633;832619
+2014;35;Bretagne;Maladies professionnelles;3611;832619;NC;;3611;832619
+2014;35;Bretagne;Tous risques confondus;39161;832619;NC;;39161;832619
+2014;44;Pays de la Loire;Accidents de trajet;4072;1038697;3.9;3.9;4072;1038697
+2014;44;Pays de la Loire;Accidents du travail;39089;1038697;37.6;37.6;39089;1038697
+2014;44;Pays de la Loire;Maladies professionnelles;5613;1038697;NC;;5613;1038697
+2014;44;Pays de la Loire;Tous risques confondus;48774;1038697;NC;;48774;1038697
+2014;45;Centre Val de Loire;Accidents de trajet;2801;647911;4.3;4.3;2801;647911
+2014;45;Centre Val de Loire;Accidents du travail;24801;647911;38.3;38.3;24801;647911
+2014;45;Centre Val de Loire;Maladies professionnelles;1730;647911;NC;;1730;647911
+2014;45;Centre Val de Loire;Tous risques confondus;29332;647911;NC;;29332;647911
+2014;54;Nord Est;Accidents de trajet;2087;614041;3.4;3.4;2087;614041
+2014;54;Nord Est;Accidents du travail;22267;614041;36.3;36.3;22267;614041
+2014;54;Nord Est;Maladies professionnelles;2106;614041;NC;;2106;614041
+2014;54;Nord Est;Tous risques confondus;26460;614041;NC;;26460;614041
+2014;59;Hauts de France;Accidents de trajet;5750;1525602;3.8;3.8;5750;1525602
+2014;59;Hauts de France;Accidents du travail;56872;1525602;37.3;37.3;56872;1525602
+2014;59;Hauts de France;Maladies professionnelles;5675;1525602;NC;;5675;1525602
+2014;59;Hauts de France;Tous risques confondus;68297;1525602;NC;;68297;1525602
+2014;63;Auvergne;Accidents de trajet;1227;335320;3.7;3.7;1227;335320
+2014;63;Auvergne;Accidents du travail;12686;335320;37.8;37.8;12686;335320
+2014;63;Auvergne;Maladies professionnelles;1018;335320;NC;;1018;335320
+2014;63;Auvergne;Tous risques confondus;14931;335320;NC;;14931;335320
+2014;67;Alsace-Moselle;Accidents de trajet;2913;791397;3.7;3.7;2913;791397
+2014;67;Alsace-Moselle;Accidents du travail;26191;791397;33.1;33.1;26191;791397
+2014;67;Alsace-Moselle;Maladies professionnelles;3390;791397;NC;;3390;791397
+2014;67;Alsace-Moselle;Tous risques confondus;32494;791397;NC;;32494;791397
+2014;69;Rhône-Alpes;Accidents de trajet;8933;1930790;4.6;4.6;8933;1930790
+2014;69;Rhône-Alpes;Accidents du travail;71361;1930790;37.0;37.0;71361;1930790
+2014;69;Rhône-Alpes;Maladies professionnelles;4863;1930790;NC;;4863;1930790
+2014;69;Rhône-Alpes;Tous risques confondus;85157;1930790;NC;;85157;1930790
+2014;71;Guadeloupe;Accidents de trajet;143;89768;1.6;1.6;143;89768
+2014;71;Guadeloupe;Accidents du travail;1207;89768;13.4;13.4;1207;89768
+2014;71;Guadeloupe;Maladies professionnelles;38;89768;NC;;38;89768
+2014;71;Guadeloupe;Tous risques confondus;1388;89768;NC;;1388;89768
+2014;72;Martinique;Accidents de trajet;227;90793;2.5;2.5;227;90793
+2014;72;Martinique;Accidents du travail;1852;90793;20.4;20.4;1852;90793
+2014;72;Martinique;Maladies professionnelles;81;90793;NC;;81;90793
+2014;72;Martinique;Tous risques confondus;2160;90793;NC;;2160;90793
+2014;73;Guyane;Accidents de trajet;63;38439;1.6;1.6;63;38439
+2014;73;Guyane;Accidents du travail;402;38439;10.5;10.5;402;38439
+2014;73;Guyane;Maladies professionnelles;25;38439;NC;;25;38439
+2014;73;Guyane;Tous risques confondus;490;38439;NC;;490;38439
+2014;74;La Réunion;Accidents de trajet;457;182764;2.5;2.5;457;182764
+2014;74;La Réunion;Accidents du travail;3619;182764;19.8;19.8;3619;182764
+2014;74;La Réunion;Maladies professionnelles;175;182764;NC;;175;182764
+2014;74;La Réunion;Tous risques confondus;4251;182764;NC;;4251;182764
+2014;75;Ile-de-France (CRAMIF);Accidents de trajet;25870;4692836;5.5;5.5;25870;4692836
+2014;75;Ile-de-France (CRAMIF);Accidents du travail;109260;4692836;23.3;23.3;109260;4692836
+2014;75;Ile-de-France (CRAMIF);Maladies professionnelles;6638;4692836;NC;;6638;4692836
+2014;75;Ile-de-France (CRAMIF);Tous risques confondus;141768;4692836;NC;;141768;4692836
+2014;76;Normandie;Accidents de trajet;3570;866691;4.1;4.1;3570;866691
+2014;76;Normandie;Accidents du travail;31624;866691;36.5;36.5;31624;866691
+2014;76;Normandie;Maladies professionnelles;3437;866691;NC;;3437;866691
+2014;76;Normandie;Tous risques confondus;38631;866691;NC;;38631;866691
+2014;87;Centre Ouest;Accidents de trajet;2315;599532;3.9;3.9;2315;599532
+2014;87;Centre Ouest;Accidents du travail;22378;599532;37.3;37.3;22378;599532
+2014;87;Centre Ouest;Maladies professionnelles;2333;599532;NC;;2333;599532
+2014;87;Centre Ouest;Tous risques confondus;27026;599532;NC;;27026;599532
+2014;99;FRANCE;Accidents de trajet;85388;18615687;4.6;4.6;85388;18615687
+2014;99;FRANCE;Accidents du travail;621705;18615687;33.4;33.4;621705;18615687
+2014;99;FRANCE;Maladies professionnelles;50911;18615687;NC;;50911;18615687
+2014;99;FRANCE;Tous risques confondus;758004;18615687;NC;;758004;18615687
+2015;13;Sud-Est;Accidents de trajet;9213;1413359;6.5;6.5;9213;1413359
+2015;13;Sud-Est;Accidents du travail;52173;1413359;36.9;36.9;52173;1413359
+2015;13;Sud-Est;Maladies professionnelles;2423;1413359;NC;;2423;1413359
+2015;13;Sud-Est;Tous risques confondus;63809;1413359;NC;;63809;1413359
+2015;21;Bourgogne-Franche Comté;Accidents de trajet;2683;699545;3.8;3.8;2683;699545
+2015;21;Bourgogne-Franche Comté;Accidents du travail;25656;699545;36.7;36.7;25656;699545
+2015;21;Bourgogne-Franche Comté;Maladies professionnelles;2367;699545;NC;;2367;699545
+2015;21;Bourgogne-Franche Comté;Tous risques confondus;30706;699545;NC;;30706;699545
+2015;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2015;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2015;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2015;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2015;31;Midi-Pyrénées;Accidents de trajet;3619;791273;4.6;4.6;3619;791273
+2015;31;Midi-Pyrénées;Accidents du travail;27946;791273;35.3;35.3;27946;791273
+2015;31;Midi-Pyrénées;Maladies professionnelles;1490;791273;NC;;1490;791273
+2015;31;Midi-Pyrénées;Tous risques confondus;33055;791273;NC;;33055;791273
+2015;33;Aquitaine;Accidents de trajet;3792;862064;4.4;4.4;3792;862064
+2015;33;Aquitaine;Accidents du travail;33377;862064;38.7;38.7;33377;862064
+2015;33;Aquitaine;Maladies professionnelles;2618;862064;NC;;2618;862064
+2015;33;Aquitaine;Tous risques confondus;39787;862064;NC;;39787;862064
+2015;34;Languedoc-Roussillon;Accidents de trajet;2939;605394;4.9;4.9;2939;605394
+2015;34;Languedoc-Roussillon;Accidents du travail;26179;605394;43.2;43.2;26179;605394
+2015;34;Languedoc-Roussillon;Maladies professionnelles;987;605394;NC;;987;605394
+2015;34;Languedoc-Roussillon;Tous risques confondus;30105;605394;NC;;30105;605394
+2015;35;Bretagne;Accidents de trajet;2853;836797;3.4;3.4;2853;836797
+2015;35;Bretagne;Accidents du travail;32445;836797;38.8;38.8;32445;836797
+2015;35;Bretagne;Maladies professionnelles;3667;836797;NC;;3667;836797
+2015;35;Bretagne;Tous risques confondus;38965;836797;NC;;38965;836797
+2015;44;Pays de la Loire;Accidents de trajet;4243;1045312;4.1;4.1;4243;1045312
+2015;44;Pays de la Loire;Accidents du travail;39932;1045312;38.2;38.2;39932;1045312
+2015;44;Pays de la Loire;Maladies professionnelles;5303;1045312;NC;;5303;1045312
+2015;44;Pays de la Loire;Tous risques confondus;49478;1045312;NC;;49478;1045312
+2015;45;Centre Val de Loire;Accidents de trajet;2659;646119;4.1;4.1;2659;646119
+2015;45;Centre Val de Loire;Accidents du travail;24759;646119;38.3;38.3;24759;646119
+2015;45;Centre Val de Loire;Maladies professionnelles;1667;646119;NC;;1667;646119
+2015;45;Centre Val de Loire;Tous risques confondus;29085;646119;NC;;29085;646119
+2015;54;Nord Est;Accidents de trajet;2258;609427;3.7;3.7;2258;609427
+2015;54;Nord Est;Accidents du travail;22786;609427;37.4;37.4;22786;609427
+2015;54;Nord Est;Maladies professionnelles;2146;609427;NC;;2146;609427
+2015;54;Nord Est;Tous risques confondus;27190;609427;NC;;27190;609427
+2015;59;Hauts de France;Accidents de trajet;6036;1528615;3.9;3.9;6036;1528615
+2015;59;Hauts de France;Accidents du travail;57001;1528615;37.3;37.3;57001;1528615
+2015;59;Hauts de France;Maladies professionnelles;5345;1528615;NC;;5345;1528615
+2015;59;Hauts de France;Tous risques confondus;68382;1528615;NC;;68382;1528615
+2015;63;Auvergne;Accidents de trajet;1189;335033;3.5;3.5;1189;335033
+2015;63;Auvergne;Accidents du travail;12553;335033;37.5;37.5;12553;335033
+2015;63;Auvergne;Maladies professionnelles;961;335033;NC;;961;335033
+2015;63;Auvergne;Tous risques confondus;14703;335033;NC;;14703;335033
+2015;67;Alsace-Moselle;Accidents de trajet;3140;791101;4.0;4.0;3140;791101
+2015;67;Alsace-Moselle;Accidents du travail;25392;791101;32.1;32.1;25392;791101
+2015;67;Alsace-Moselle;Maladies professionnelles;3429;791101;NC;;3429;791101
+2015;67;Alsace-Moselle;Tous risques confondus;31961;791101;NC;;31961;791101
+2015;69;Rhône-Alpes;Accidents de trajet;8963;1954633;4.6;4.6;8963;1954633
+2015;69;Rhône-Alpes;Accidents du travail;72257;1954633;37.0;37.0;72257;1954633
+2015;69;Rhône-Alpes;Maladies professionnelles;4899;1954633;NC;;4899;1954633
+2015;69;Rhône-Alpes;Tous risques confondus;86119;1954633;NC;;86119;1954633
+2015;71;Guadeloupe;Accidents de trajet;136;90669;1.5;1.5;136;90669
+2015;71;Guadeloupe;Accidents du travail;1302;90669;14.4;14.4;1302;90669
+2015;71;Guadeloupe;Maladies professionnelles;26;90669;NC;;26;90669
+2015;71;Guadeloupe;Tous risques confondus;1464;90669;NC;;1464;90669
+2015;72;Martinique;Accidents de trajet;293;90872;3.2;3.2;293;90872
+2015;72;Martinique;Accidents du travail;2352;90872;25.9;25.9;2352;90872
+2015;72;Martinique;Maladies professionnelles;114;90872;NC;;114;90872
+2015;72;Martinique;Tous risques confondus;2759;90872;NC;;2759;90872
+2015;73;Guyane;Accidents de trajet;42;39593;1.1;1.1;42;39593
+2015;73;Guyane;Accidents du travail;359;39593;9.1;9.1;359;39593
+2015;73;Guyane;Maladies professionnelles;27;39593;NC;;27;39593
+2015;73;Guyane;Tous risques confondus;428;39593;NC;;428;39593
+2015;74;La Réunion;Accidents de trajet;591;188945;3.1;3.1;591;188945
+2015;74;La Réunion;Accidents du travail;4249;188945;22.5;22.5;4249;188945
+2015;74;La Réunion;Maladies professionnelles;238;188945;NC;;238;188945
+2015;74;La Réunion;Tous risques confondus;5078;188945;NC;;5078;188945
+2015;75;Ile-de-France (CRAMIF);Accidents de trajet;26078;4783610;5.5;5.5;26078;4783610
+2015;75;Ile-de-France (CRAMIF);Accidents du travail;109818;4783610;23.0;23.0;109818;4783610
+2015;75;Ile-de-France (CRAMIF);Maladies professionnelles;6740;4783610;NC;;6740;4783610
+2015;75;Ile-de-France (CRAMIF);Tous risques confondus;142636;4783610;NC;;142636;4783610
+2015;76;Normandie;Accidents de trajet;3659;863253;4.2;4.2;3659;863253
+2015;76;Normandie;Accidents du travail;31736;863253;36.8;36.8;31736;863253
+2015;76;Normandie;Maladies professionnelles;3396;863253;NC;;3396;863253
+2015;76;Normandie;Tous risques confondus;38791;863253;NC;;38791;863253
+2015;87;Centre Ouest;Accidents de trajet;2325;599668;3.9;3.9;2325;599668
+2015;87;Centre Ouest;Accidents du travail;22808;599668;38.0;38.0;22808;599668
+2015;87;Centre Ouest;Maladies professionnelles;2309;599668;NC;;2309;599668
+2015;87;Centre Ouest;Tous risques confondus;27442;599668;NC;;27442;599668
+2015;99;FRANCE;Accidents de trajet;86711;18775282;4.6;4.6;86711;18775282
+2015;99;FRANCE;Accidents du travail;625080;18775282;33.3;33.3;625080;18775282
+2015;99;FRANCE;Maladies professionnelles;50152;18775282;NC;;50152;18775282
+2015;99;FRANCE;Tous risques confondus;761943;18775282;NC;;761943;18775282
+2016;13;Sud-Est;Accidents de trajet;9530;1425262;6.7;6.7;9530;1425262
+2016;13;Sud-Est;Accidents du travail;51794;1425262;36.3;36.3;51794;1425262
+2016;13;Sud-Est;Maladies professionnelles;2192;1425262;NC;;2192;1425262
+2016;13;Sud-Est;Tous risques confondus;63516;1425262;NC;;63516;1425262
+2016;21;Bourgogne-Franche Comté;Accidents de trajet;2696;698213;3.9;3.9;2696;698213
+2016;21;Bourgogne-Franche Comté;Accidents du travail;26816;698213;38.4;38.4;26816;698213
+2016;21;Bourgogne-Franche Comté;Maladies professionnelles;2261;698213;NC;;2261;698213
+2016;21;Bourgogne-Franche Comté;Tous risques confondus;31773;698213;NC;;31773;698213
+2016;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2016;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2016;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2016;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2016;31;Midi-Pyrénées;Accidents de trajet;3642;796830;4.6;4.6;3642;796830
+2016;31;Midi-Pyrénées;Accidents du travail;28136;796830;35.3;35.3;28136;796830
+2016;31;Midi-Pyrénées;Maladies professionnelles;1456;796830;NC;;1456;796830
+2016;31;Midi-Pyrénées;Tous risques confondus;33234;796830;NC;;33234;796830
+2016;33;Aquitaine;Accidents de trajet;4076;868495;4.7;4.7;4076;868495
+2016;33;Aquitaine;Accidents du travail;34024;868495;39.2;39.2;34024;868495
+2016;33;Aquitaine;Maladies professionnelles;2687;868495;NC;;2687;868495
+2016;33;Aquitaine;Tous risques confondus;40787;868495;NC;;40787;868495
+2016;34;Languedoc-Roussillon;Accidents de trajet;3096;610349;5.1;5.1;3096;610349
+2016;34;Languedoc-Roussillon;Accidents du travail;26581;610349;43.6;43.6;26581;610349
+2016;34;Languedoc-Roussillon;Maladies professionnelles;979;610349;NC;;979;610349
+2016;34;Languedoc-Roussillon;Tous risques confondus;30656;610349;NC;;30656;610349
+2016;35;Bretagne;Accidents de trajet;3027;842588;3.6;3.6;3027;842588
+2016;35;Bretagne;Accidents du travail;32707;842588;38.8;38.8;32707;842588
+2016;35;Bretagne;Maladies professionnelles;3559;842588;NC;;3559;842588
+2016;35;Bretagne;Tous risques confondus;39293;842588;NC;;39293;842588
+2016;44;Pays de la Loire;Accidents de trajet;4144;1056602;3.9;3.9;4144;1056602
+2016;44;Pays de la Loire;Accidents du travail;40528;1056602;38.4;38.4;40528;1056602
+2016;44;Pays de la Loire;Maladies professionnelles;5208;1056602;NC;;5208;1056602
+2016;44;Pays de la Loire;Tous risques confondus;49880;1056602;NC;;49880;1056602
+2016;45;Centre Val de Loire;Accidents de trajet;2794;643937;4.3;4.3;2794;643937
+2016;45;Centre Val de Loire;Accidents du travail;23952;643937;37.2;37.2;23952;643937
+2016;45;Centre Val de Loire;Maladies professionnelles;1411;643937;NC;;1411;643937
+2016;45;Centre Val de Loire;Tous risques confondus;28157;643937;NC;;28157;643937
+2016;54;Nord Est;Accidents de trajet;2103;608773;3.5;3.5;2103;608773
+2016;54;Nord Est;Accidents du travail;22535;608773;37.0;37.0;22535;608773
+2016;54;Nord Est;Maladies professionnelles;2073;608773;NC;;2073;608773
+2016;54;Nord Est;Tous risques confondus;26711;608773;NC;;26711;608773
+2016;59;Hauts de France;Accidents de trajet;6125;1528217;4.0;4.0;6125;1528217
+2016;59;Hauts de France;Accidents du travail;57127;1528217;37.4;37.4;57127;1528217
+2016;59;Hauts de France;Maladies professionnelles;5047;1528217;NC;;5047;1528217
+2016;59;Hauts de France;Tous risques confondus;68299;1528217;NC;;68299;1528217
+2016;63;Auvergne;Accidents de trajet;1230;333862;3.7;3.7;1230;333862
+2016;63;Auvergne;Accidents du travail;12545;333862;37.6;37.6;12545;333862
+2016;63;Auvergne;Maladies professionnelles;1015;333862;NC;;1015;333862
+2016;63;Auvergne;Tous risques confondus;14790;333862;NC;;14790;333862
+2016;67;Alsace-Moselle;Accidents de trajet;2966;790929;3.8;3.8;2966;790929
+2016;67;Alsace-Moselle;Accidents du travail;24621;790929;31.1;31.1;24621;790929
+2016;67;Alsace-Moselle;Maladies professionnelles;3115;790929;NC;;3115;790929
+2016;67;Alsace-Moselle;Tous risques confondus;30702;790929;NC;;30702;790929
+2016;69;Rhône-Alpes;Accidents de trajet;9301;1965543;4.7;4.7;9301;1965543
+2016;69;Rhône-Alpes;Accidents du travail;71794;1965543;36.5;36.5;71794;1965543
+2016;69;Rhône-Alpes;Maladies professionnelles;4892;1965543;NC;;4892;1965543
+2016;69;Rhône-Alpes;Tous risques confondus;85987;1965543;NC;;85987;1965543
+2016;71;Guadeloupe;Accidents de trajet;169;91216;1.9;1.9;169;91216
+2016;71;Guadeloupe;Accidents du travail;1394;91216;15.3;15.3;1394;91216
+2016;71;Guadeloupe;Maladies professionnelles;45;91216;NC;;45;91216
+2016;71;Guadeloupe;Tous risques confondus;1608;91216;NC;;1608;91216
+2016;72;Martinique;Accidents de trajet;313;91626;3.4;3.4;313;91626
+2016;72;Martinique;Accidents du travail;2496;91626;27.2;27.2;2496;91626
+2016;72;Martinique;Maladies professionnelles;100;91626;NC;;100;91626
+2016;72;Martinique;Tous risques confondus;2909;91626;NC;;2909;91626
+2016;73;Guyane;Accidents de trajet;86;39870;2.2;2.2;86;39870
+2016;73;Guyane;Accidents du travail;549;39870;13.8;13.8;549;39870
+2016;73;Guyane;Maladies professionnelles;19;39870;NC;;19;39870
+2016;73;Guyane;Tous risques confondus;654;39870;NC;;654;39870
+2016;74;La Réunion;Accidents de trajet;621;193090;3.2;3.2;621;193090
+2016;74;La Réunion;Accidents du travail;4940;193090;25.6;25.6;4940;193090
+2016;74;La Réunion;Maladies professionnelles;265;193090;NC;;265;193090
+2016;74;La Réunion;Tous risques confondus;5826;193090;NC;;5826;193090
+2016;75;Ile-de-France (CRAMIF);Accidents de trajet;25971;4812688;5.4;5.4;25971;4812688
+2016;75;Ile-de-France (CRAMIF);Accidents du travail;109211;4812688;22.7;22.7;109211;4812688
+2016;75;Ile-de-France (CRAMIF);Maladies professionnelles;6405;4812688;NC;;6405;4812688
+2016;75;Ile-de-France (CRAMIF);Tous risques confondus;141587;4812688;NC;;141587;4812688
+2016;76;Normandie;Accidents de trajet;3575;855286;4.2;4.2;3575;855286
+2016;76;Normandie;Accidents du travail;32035;855286;37.5;37.5;32035;855286
+2016;76;Normandie;Maladies professionnelles;3085;855286;NC;;3085;855286
+2016;76;Normandie;Tous risques confondus;38695;855286;NC;;38695;855286
+2016;87;Centre Ouest;Accidents de trajet;2405;601785;4.0;4.0;2405;601785
+2016;87;Centre Ouest;Accidents du travail;23027;601785;38.3;38.3;23027;601785
+2016;87;Centre Ouest;Maladies professionnelles;2183;601785;NC;;2183;601785
+2016;87;Centre Ouest;Tous risques confondus;27615;601785;NC;;27615;601785
+2016;99;FRANCE;Accidents de trajet;87870;18855161;4.7;4.7;87870;18855161
+2016;99;FRANCE;Accidents du travail;626812;18855161;33.2;33.2;626812;18855161
+2016;99;FRANCE;Maladies professionnelles;47997;18855161;NC;;47997;18855161
+2016;99;FRANCE;Tous risques confondus;762679;18855161;NC;;762679;18855161
+2017;13;Sud-Est;Accidents de trajet;9477;1460505;6.5;6.5;9477;1460505
+2017;13;Sud-Est;Accidents du travail;52621;1460505;36.0;36.0;52621;1460505
+2017;13;Sud-Est;Maladies professionnelles;2325;1460505;NC;;2325;1460505
+2017;13;Sud-Est;Tous risques confondus;64423;1460505;NC;;64423;1460505
+2017;21;Bourgogne-Franche Comté;Accidents de trajet;2761;712553;3.9;3.9;2761;712553
+2017;21;Bourgogne-Franche Comté;Accidents du travail;26763;712553;37.6;37.6;26763;712553
+2017;21;Bourgogne-Franche Comté;Maladies professionnelles;2287;712553;NC;;2287;712553
+2017;21;Bourgogne-Franche Comté;Tous risques confondus;31811;712553;NC;;31811;712553
+2017;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2017;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2017;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2017;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2017;31;Midi-Pyrénées;Accidents de trajet;3818;821143;4.6;4.6;3818;821143
+2017;31;Midi-Pyrénées;Accidents du travail;28141;821143;34.3;34.3;28141;821143
+2017;31;Midi-Pyrénées;Maladies professionnelles;1407;821143;NC;;1407;821143
+2017;31;Midi-Pyrénées;Tous risques confondus;33366;821143;NC;;33366;821143
+2017;33;Aquitaine;Accidents de trajet;4249;898679;4.7;4.7;4249;898679
+2017;33;Aquitaine;Accidents du travail;35266;898679;39.2;39.2;35266;898679
+2017;33;Aquitaine;Maladies professionnelles;2806;898679;NC;;2806;898679
+2017;33;Aquitaine;Tous risques confondus;42321;898679;NC;;42321;898679
+2017;34;Languedoc-Roussillon;Accidents de trajet;3121;627912;5.0;5.0;3121;627912
+2017;34;Languedoc-Roussillon;Accidents du travail;26336;627912;41.9;41.9;26336;627912
+2017;34;Languedoc-Roussillon;Maladies professionnelles;970;627912;NC;;970;627912
+2017;34;Languedoc-Roussillon;Tous risques confondus;30427;627912;NC;;30427;627912
+2017;35;Bretagne;Accidents de trajet;3381;869323;3.9;3.9;3381;869323
+2017;35;Bretagne;Accidents du travail;34158;869323;39.3;39.3;34158;869323
+2017;35;Bretagne;Maladies professionnelles;3529;869323;NC;;3529;869323
+2017;35;Bretagne;Tous risques confondus;41068;869323;NC;;41068;869323
+2017;44;Pays de la Loire;Accidents de trajet;4415;1102579;4.0;4.0;4415;1102579
+2017;44;Pays de la Loire;Accidents du travail;40973;1102579;37.2;37.2;40973;1102579
+2017;44;Pays de la Loire;Maladies professionnelles;5140;1102579;NC;;5140;1102579
+2017;44;Pays de la Loire;Tous risques confondus;50528;1102579;NC;;50528;1102579
+2017;45;Centre Val de Loire;Accidents de trajet;2817;661547;4.3;4.3;2817;661547
+2017;45;Centre Val de Loire;Accidents du travail;24488;661547;37.0;37.0;24488;661547
+2017;45;Centre Val de Loire;Maladies professionnelles;1545;661547;NC;;1545;661547
+2017;45;Centre Val de Loire;Tous risques confondus;28850;661547;NC;;28850;661547
+2017;54;Nord Est;Accidents de trajet;2277;622476;3.7;3.7;2277;622476
+2017;54;Nord Est;Accidents du travail;22783;622476;36.6;36.6;22783;622476
+2017;54;Nord Est;Maladies professionnelles;1960;622476;NC;;1960;622476
+2017;54;Nord Est;Tous risques confondus;27020;622476;NC;;27020;622476
+2017;59;Hauts de France;Accidents de trajet;6413;1549279;4.1;4.1;6413;1549279
+2017;59;Hauts de France;Accidents du travail;58377;1549279;37.7;37.7;58377;1549279
+2017;59;Hauts de France;Maladies professionnelles;5019;1549279;NC;;5019;1549279
+2017;59;Hauts de France;Tous risques confondus;69809;1549279;NC;;69809;1549279
+2017;63;Auvergne;Accidents de trajet;1426;340221;4.2;4.2;1426;340221
+2017;63;Auvergne;Accidents du travail;12825;340221;37.7;37.7;12825;340221
+2017;63;Auvergne;Maladies professionnelles;1227;340221;NC;;1227;340221
+2017;63;Auvergne;Tous risques confondus;15478;340221;NC;;15478;340221
+2017;67;Alsace-Moselle;Accidents de trajet;3222;817047;3.9;3.9;3222;817047
+2017;67;Alsace-Moselle;Accidents du travail;25134;817047;30.8;30.8;25134;817047
+2017;67;Alsace-Moselle;Maladies professionnelles;3255;817047;NC;;3255;817047
+2017;67;Alsace-Moselle;Tous risques confondus;31611;817047;NC;;31611;817047
+2017;69;Rhône-Alpes;Accidents de trajet;9868;2001605;4.9;4.9;9868;2001605
+2017;69;Rhône-Alpes;Accidents du travail;73156;2001605;36.5;36.5;73156;2001605
+2017;69;Rhône-Alpes;Maladies professionnelles;4700;2001605;NC;;4700;2001605
+2017;69;Rhône-Alpes;Tous risques confondus;87724;2001605;NC;;87724;2001605
+2017;71;Guadeloupe;Accidents de trajet;252;90041;2.8;2.8;252;90041
+2017;71;Guadeloupe;Accidents du travail;2232;90041;24.8;24.8;2232;90041
+2017;71;Guadeloupe;Maladies professionnelles;40;90041;NC;;40;90041
+2017;71;Guadeloupe;Tous risques confondus;2524;90041;NC;;2524;90041
+2017;72;Martinique;Accidents de trajet;276;89921;3.1;3.1;276;89921
+2017;72;Martinique;Accidents du travail;2332;89921;25.9;25.9;2332;89921
+2017;72;Martinique;Maladies professionnelles;83;89921;NC;;83;89921
+2017;72;Martinique;Tous risques confondus;2691;89921;NC;;2691;89921
+2017;73;Guyane;Accidents de trajet;55;39717;1.4;1.4;55;39717
+2017;73;Guyane;Accidents du travail;450;39717;11.3;11.3;450;39717
+2017;73;Guyane;Maladies professionnelles;23;39717;NC;;23;39717
+2017;73;Guyane;Tous risques confondus;528;39717;NC;;528;39717
+2017;74;La Réunion;Accidents de trajet;601;192383;3.1;3.1;601;192383
+2017;74;La Réunion;Accidents du travail;4962;192383;25.8;25.8;4962;192383
+2017;74;La Réunion;Maladies professionnelles;274;192383;NC;;274;192383
+2017;74;La Réunion;Tous risques confondus;5837;192383;NC;;5837;192383
+2017;75;Ile-de-France (CRAMIF);Accidents de trajet;27169;4875389;5.6;5.6;27169;4875389
+2017;75;Ile-de-France (CRAMIF);Accidents du travail;107093;4875389;22.0;22.0;107093;4875389
+2017;75;Ile-de-France (CRAMIF);Maladies professionnelles;5943;4875389;NC;;5943;4875389
+2017;75;Ile-de-France (CRAMIF);Tous risques confondus;140205;4875389;NC;;140205;4875389
+2017;76;Normandie;Accidents de trajet;3708;867559;4.3;4.3;3708;867559
+2017;76;Normandie;Accidents du travail;31996;867559;36.9;36.9;31996;867559
+2017;76;Normandie;Maladies professionnelles;3123;867559;NC;;3123;867559
+2017;76;Normandie;Tous risques confondus;38827;867559;NC;;38827;867559
+2017;87;Centre Ouest;Accidents de trajet;2303;610455;3.8;3.8;2303;610455
+2017;87;Centre Ouest;Accidents du travail;23410;610455;38.3;38.3;23410;610455
+2017;87;Centre Ouest;Maladies professionnelles;2082;610455;NC;;2082;610455
+2017;87;Centre Ouest;Tous risques confondus;27795;610455;NC;;27795;610455
+2017;99;FRANCE;Accidents de trajet;91609;19250334;4.8;4.8;91609;19250334
+2017;99;FRANCE;Accidents du travail;633496;19250334;32.9;32.9;633496;19250334
+2017;99;FRANCE;Maladies professionnelles;47738;19250334;NC;;47738;19250334
+2017;99;FRANCE;Tous risques confondus;772843;19250334;NC;;772843;19250334
+2018;13;Sud-Est;Accidents de trajet;10048;1456146;6.9;6.9;10048;1456146
+2018;13;Sud-Est;Accidents du travail;54878;1456146;37.7;37.7;54878;1456146
+2018;13;Sud-Est;Maladies professionnelles;2463;1456146;NC;;2463;1456146
+2018;13;Sud-Est;Tous risques confondus;67389;1456146;NC;;67389;1456146
+2018;21;Bourgogne-Franche Comté;Accidents de trajet;2897;703280;4.1;4.1;2897;703280
+2018;21;Bourgogne-Franche Comté;Accidents du travail;26974;703280;38.4;38.4;26974;703280
+2018;21;Bourgogne-Franche Comté;Maladies professionnelles;2291;703280;NC;;2291;703280
+2018;21;Bourgogne-Franche Comté;Tous risques confondus;32162;703280;NC;;32162;703280
+2018;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2018;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2018;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2018;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2018;31;Midi-Pyrénées;Accidents de trajet;4034;821888;4.9;4.9;4034;821888
+2018;31;Midi-Pyrénées;Accidents du travail;29357;821888;35.7;35.7;29357;821888
+2018;31;Midi-Pyrénées;Maladies professionnelles;1598;821888;NC;;1598;821888
+2018;31;Midi-Pyrénées;Tous risques confondus;34989;821888;NC;;34989;821888
+2018;33;Aquitaine;Accidents de trajet;4516;903243;5.0;5.0;4516;903243
+2018;33;Aquitaine;Accidents du travail;36813;903243;40.8;40.8;36813;903243
+2018;33;Aquitaine;Maladies professionnelles;2930;903243;NC;;2930;903243
+2018;33;Aquitaine;Tous risques confondus;44259;903243;NC;;44259;903243
+2018;34;Languedoc-Roussillon;Accidents de trajet;3319;625609;5.3;5.3;3319;625609
+2018;34;Languedoc-Roussillon;Accidents du travail;27288;625609;43.6;43.6;27288;625609
+2018;34;Languedoc-Roussillon;Maladies professionnelles;909;625609;NC;;909;625609
+2018;34;Languedoc-Roussillon;Tous risques confondus;31516;625609;NC;;31516;625609
+2018;35;Bretagne;Accidents de trajet;3351;860895;3.9;3.9;3351;860895
+2018;35;Bretagne;Accidents du travail;34745;860895;40.4;40.4;34745;860895
+2018;35;Bretagne;Maladies professionnelles;3601;860895;NC;;3601;860895
+2018;35;Bretagne;Tous risques confondus;41697;860895;NC;;41697;860895
+2018;44;Pays de la Loire;Accidents de trajet;5135;1095342;4.7;4.7;5135;1095342
+2018;44;Pays de la Loire;Accidents du travail;44840;1095342;40.9;40.9;44840;1095342
+2018;44;Pays de la Loire;Maladies professionnelles;5655;1095342;NC;;5655;1095342
+2018;44;Pays de la Loire;Tous risques confondus;55630;1095342;NC;;55630;1095342
+2018;45;Centre Val de Loire;Accidents de trajet;3115;651167;4.8;4.8;3115;651167
+2018;45;Centre Val de Loire;Accidents du travail;25264;651167;38.8;38.8;25264;651167
+2018;45;Centre Val de Loire;Maladies professionnelles;1476;651167;NC;;1476;651167
+2018;45;Centre Val de Loire;Tous risques confondus;29855;651167;NC;;29855;651167
+2018;54;Nord Est;Accidents de trajet;2354;614322;3.8;3.8;2354;614322
+2018;54;Nord Est;Accidents du travail;23160;614322;37.7;37.7;23160;614322
+2018;54;Nord Est;Maladies professionnelles;1824;614322;NC;;1824;614322
+2018;54;Nord Est;Tous risques confondus;27338;614322;NC;;27338;614322
+2018;59;Hauts de France;Accidents de trajet;6764;1526634;4.4;4.4;6764;1526634
+2018;59;Hauts de France;Accidents du travail;60216;1526634;39.4;39.4;60216;1526634
+2018;59;Hauts de France;Maladies professionnelles;4944;1526634;NC;;4944;1526634
+2018;59;Hauts de France;Tous risques confondus;71924;1526634;NC;;71924;1526634
+2018;63;Auvergne;Accidents de trajet;1201;334927;3.6;3.6;1201;334927
+2018;63;Auvergne;Accidents du travail;12825;334927;38.3;38.3;12825;334927
+2018;63;Auvergne;Maladies professionnelles;1136;334927;NC;;1136;334927
+2018;63;Auvergne;Tous risques confondus;15162;334927;NC;;15162;334927
+2018;67;Alsace-Moselle;Accidents de trajet;3245;810689;4.0;4.0;3245;810689
+2018;67;Alsace-Moselle;Accidents du travail;26007;810689;32.1;32.1;26007;810689
+2018;67;Alsace-Moselle;Maladies professionnelles;3369;810689;NC;;3369;810689
+2018;67;Alsace-Moselle;Tous risques confondus;32621;810689;NC;;32621;810689
+2018;69;Rhône-Alpes;Accidents de trajet;10119;2006633;5.0;5.0;10119;2006633
+2018;69;Rhône-Alpes;Accidents du travail;76006;2006633;37.9;37.9;76006;2006633
+2018;69;Rhône-Alpes;Maladies professionnelles;4609;2006633;NC;;4609;2006633
+2018;69;Rhône-Alpes;Tous risques confondus;90734;2006633;NC;;90734;2006633
+2018;71;Guadeloupe;Accidents de trajet;179;84496;2.1;2.1;179;84496
+2018;71;Guadeloupe;Accidents du travail;1612;84496;19.1;19.1;1612;84496
+2018;71;Guadeloupe;Maladies professionnelles;52;84496;NC;;52;84496
+2018;71;Guadeloupe;Tous risques confondus;1843;84496;NC;;1843;84496
+2018;72;Martinique;Accidents de trajet;285;87170;3.3;3.3;285;87170
+2018;72;Martinique;Accidents du travail;2329;87170;26.7;26.7;2329;87170
+2018;72;Martinique;Maladies professionnelles;87;87170;NC;;87;87170
+2018;72;Martinique;Tous risques confondus;2701;87170;NC;;2701;87170
+2018;73;Guyane;Accidents de trajet;50;40765;1.2;1.2;50;40765
+2018;73;Guyane;Accidents du travail;366;40765;9.0;9.0;366;40765
+2018;73;Guyane;Maladies professionnelles;12;40765;NC;;12;40765
+2018;73;Guyane;Tous risques confondus;428;40765;NC;;428;40765
+2018;74;La Réunion;Accidents de trajet;671;186519;3.6;3.6;671;186519
+2018;74;La Réunion;Accidents du travail;5109;186519;27.4;27.4;5109;186519
+2018;74;La Réunion;Maladies professionnelles;285;186519;NC;;285;186519
+2018;74;La Réunion;Tous risques confondus;6065;186519;NC;;6065;186519
+2018;75;Ile-de-France (CRAMIF);Accidents de trajet;30119;4869073;6.2;6.2;30119;4869073
+2018;75;Ile-de-France (CRAMIF);Accidents du travail;106064;4869073;21.8;21.8;106064;4869073
+2018;75;Ile-de-France (CRAMIF);Maladies professionnelles;5966;4869073;NC;;5966;4869073
+2018;75;Ile-de-France (CRAMIF);Tous risques confondus;142149;4869073;NC;;142149;4869073
+2018;76;Normandie;Accidents de trajet;4148;879088;4.7;4.7;4148;879088
+2018;76;Normandie;Accidents du travail;33227;879088;37.8;37.8;33227;879088
+2018;76;Normandie;Maladies professionnelles;3425;879088;NC;;3425;879088
+2018;76;Normandie;Tous risques confondus;40800;879088;NC;;40800;879088
+2018;87;Centre Ouest;Accidents de trajet;2472;614576;4.0;4.0;2472;614576
+2018;87;Centre Ouest;Accidents du travail;24555;614576;40.0;40.0;24555;614576
+2018;87;Centre Ouest;Maladies professionnelles;2042;614576;NC;;2042;614576
+2018;87;Centre Ouest;Tous risques confondus;29069;614576;NC;;29069;614576
+2018;99;FRANCE;Accidents de trajet;98022;19172462;5.1;5.1;98022;19172462
+2018;99;FRANCE;Accidents du travail;651635;19172462;34.0;34.0;651635;19172462
+2018;99;FRANCE;Maladies professionnelles;48674;19172462;NC;;48674;19172462
+2018;99;FRANCE;Tous risques confondus;798331;19172462;NC;;798331;19172462
+2019;13;Sud-Est;Accidents de trajet;10598;1489149;7.1;7.1;10598;1489149
+2019;13;Sud-Est;Accidents du travail;55212;1489149;37.1;37.1;55212;1489149
+2019;13;Sud-Est;Maladies professionnelles;2524;1489149;NC;;2524;1489149
+2019;13;Sud-Est;Tous risques confondus;68334;1489149;NC;;68334;1489149
+2019;21;Bourgogne-Franche Comté;Accidents de trajet;2905;709403;4.1;4.1;2905;709403
+2019;21;Bourgogne-Franche Comté;Accidents du travail;26312;709403;37.1;37.1;26312;709403
+2019;21;Bourgogne-Franche Comté;Maladies professionnelles;2486;709403;NC;;2486;709403
+2019;21;Bourgogne-Franche Comté;Tous risques confondus;31703;709403;NC;;31703;709403
+2019;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2019;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2019;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2019;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2019;31;Midi-Pyrénées;Accidents de trajet;4027;843092;4.8;4.8;4027;843092
+2019;31;Midi-Pyrénées;Accidents du travail;28938;843092;34.3;34.3;28938;843092
+2019;31;Midi-Pyrénées;Maladies professionnelles;1609;843092;NC;;1609;843092
+2019;31;Midi-Pyrénées;Tous risques confondus;34574;843092;NC;;34574;843092
+2019;33;Aquitaine;Accidents de trajet;4610;925668;5.0;5.0;4610;925668
+2019;33;Aquitaine;Accidents du travail;36321;925668;39.2;39.2;36321;925668
+2019;33;Aquitaine;Maladies professionnelles;3057;925668;NC;;3057;925668
+2019;33;Aquitaine;Tous risques confondus;43988;925668;NC;;43988;925668
+2019;34;Languedoc-Roussillon;Accidents de trajet;3327;643997;5.2;5.2;3327;643997
+2019;34;Languedoc-Roussillon;Accidents du travail;27990;643997;43.5;43.5;27990;643997
+2019;34;Languedoc-Roussillon;Maladies professionnelles;910;643997;NC;;910;643997
+2019;34;Languedoc-Roussillon;Tous risques confondus;32227;643997;NC;;32227;643997
+2019;35;Bretagne;Accidents de trajet;3394;884357;3.8;3.8;3394;884357
+2019;35;Bretagne;Accidents du travail;36668;884357;41.5;41.5;36668;884357
+2019;35;Bretagne;Maladies professionnelles;3364;884357;NC;;3364;884357
+2019;35;Bretagne;Tous risques confondus;43426;884357;NC;;43426;884357
+2019;44;Pays de la Loire;Accidents de trajet;5158;1121919;4.6;4.6;5158;1121919
+2019;44;Pays de la Loire;Accidents du travail;45765;1121919;40.8;40.8;45765;1121919
+2019;44;Pays de la Loire;Maladies professionnelles;5722;1121919;NC;;5722;1121919
+2019;44;Pays de la Loire;Tous risques confondus;56645;1121919;NC;;56645;1121919
+2019;45;Centre Val de Loire;Accidents de trajet;3111;657641;4.7;4.7;3111;657641
+2019;45;Centre Val de Loire;Accidents du travail;25874;657641;39.3;39.3;25874;657641
+2019;45;Centre Val de Loire;Maladies professionnelles;1518;657641;NC;;1518;657641
+2019;45;Centre Val de Loire;Tous risques confondus;30503;657641;NC;;30503;657641
+2019;54;Nord Est;Accidents de trajet;2474;617501;4.0;4.0;2474;617501
+2019;54;Nord Est;Accidents du travail;23226;617501;37.6;37.6;23226;617501
+2019;54;Nord Est;Maladies professionnelles;1906;617501;NC;;1906;617501
+2019;54;Nord Est;Tous risques confondus;27606;617501;NC;;27606;617501
+2019;59;Hauts de France;Accidents de trajet;7111;1547679;4.6;4.6;7111;1547679
+2019;59;Hauts de France;Accidents du travail;60043;1547679;38.8;38.8;60043;1547679
+2019;59;Hauts de France;Maladies professionnelles;5078;1547679;NC;;5078;1547679
+2019;59;Hauts de France;Tous risques confondus;72232;1547679;NC;;72232;1547679
+2019;63;Auvergne;Accidents de trajet;1370;340370;4.0;4.0;1370;340370
+2019;63;Auvergne;Accidents du travail;13032;340370;38.3;38.3;13032;340370
+2019;63;Auvergne;Maladies professionnelles;1076;340370;NC;;1076;340370
+2019;63;Auvergne;Tous risques confondus;15478;340370;NC;;15478;340370
+2019;67;Alsace-Moselle;Accidents de trajet;3622;815102;4.4;4.4;3622;815102
+2019;67;Alsace-Moselle;Accidents du travail;26700;815102;32.8;32.8;26700;815102
+2019;67;Alsace-Moselle;Maladies professionnelles;3219;815102;NC;;3219;815102
+2019;67;Alsace-Moselle;Tous risques confondus;33541;815102;NC;;33541;815102
+2019;69;Rhône-Alpes;Accidents de trajet;11046;2054245;5.4;5.4;11046;2054245
+2019;69;Rhône-Alpes;Accidents du travail;75163;2054245;36.6;36.6;75163;2054245
+2019;69;Rhône-Alpes;Maladies professionnelles;5182;2054245;NC;;5182;2054245
+2019;69;Rhône-Alpes;Tous risques confondus;91391;2054245;NC;;91391;2054245
+2019;71;Guadeloupe;Accidents de trajet;191;89174;2.1;2.1;191;89174
+2019;71;Guadeloupe;Accidents du travail;1660;89174;18.6;18.6;1660;89174
+2019;71;Guadeloupe;Maladies professionnelles;58;89174;NC;;58;89174
+2019;71;Guadeloupe;Tous risques confondus;1909;89174;NC;;1909;89174
+2019;72;Martinique;Accidents de trajet;296;88765;3.3;3.3;296;88765
+2019;72;Martinique;Accidents du travail;2298;88765;25.9;25.9;2298;88765
+2019;72;Martinique;Maladies professionnelles;80;88765;NC;;80;88765
+2019;72;Martinique;Tous risques confondus;2674;88765;NC;;2674;88765
+2019;73;Guyane;Accidents de trajet;40;42847;0.9;0.9;40;42847
+2019;73;Guyane;Accidents du travail;334;42847;7.8;7.8;334;42847
+2019;73;Guyane;Maladies professionnelles;7;42847;NC;;7;42847
+2019;73;Guyane;Tous risques confondus;381;42847;NC;;381;42847
+2019;74;La Réunion;Accidents de trajet;735;192949;3.8;3.8;735;192949
+2019;74;La Réunion;Accidents du travail;5643;192949;29.2;29.2;5643;192949
+2019;74;La Réunion;Maladies professionnelles;297;192949;NC;;297;192949
+2019;74;La Réunion;Tous risques confondus;6675;192949;NC;;6675;192949
+2019;75;Ile-de-France (CRAMIF);Accidents de trajet;28306;4981525;5.7;5.7;28306;4981525
+2019;75;Ile-de-France (CRAMIF);Accidents du travail;107138;4981525;21.5;21.5;107138;4981525
+2019;75;Ile-de-France (CRAMIF);Maladies professionnelles;6105;4981525;NC;;6105;4981525
+2019;75;Ile-de-France (CRAMIF);Tous risques confondus;141549;4981525;NC;;141549;4981525
+2019;76;Normandie;Accidents de trajet;4058;896106;4.5;4.5;4058;896106
+2019;76;Normandie;Accidents du travail;33297;896106;37.2;37.2;33297;896106
+2019;76;Normandie;Maladies professionnelles;3141;896106;NC;;3141;896106
+2019;76;Normandie;Tous risques confondus;40496;896106;NC;;40496;896106
+2019;87;Centre Ouest;Accidents de trajet;2520;615842;4.1;4.1;2520;615842
+2019;87;Centre Ouest;Accidents du travail;24101;615842;39.1;39.1;24101;615842
+2019;87;Centre Ouest;Maladies professionnelles;2166;615842;NC;;2166;615842
+2019;87;Centre Ouest;Tous risques confondus;28787;615842;NC;;28787;615842
+2019;99;FRANCE;Accidents de trajet;98899;19557331;5.1;5.1;98899;19557331
+2019;99;FRANCE;Accidents du travail;655715;19557331;33.5;33.5;655715;19557331
+2019;99;FRANCE;Maladies professionnelles;49505;19557331;NC;;49505;19557331
+2019;99;FRANCE;Tous risques confondus;804119;19557331;NC;;804119;19557331
+2020;13;Sud-Est;Accidents de trajet;8562;1468979;NC;;8562;1468979
+2020;13;Sud-Est;Accidents du travail;46362;1468979;NC;;46362;1468979
+2020;13;Sud-Est;Maladies professionnelles;2063;1468979;NC;;2063;1468979
+2020;13;Sud-Est;Tous risques confondus;56987;1468979;NC;;56987;1468979
+2020;21;Bourgogne-Franche Comté;Accidents de trajet;2369;695815;NC;;2369;695815
+2020;21;Bourgogne-Franche Comté;Accidents du travail;21929;695815;NC;;21929;695815
+2020;21;Bourgogne-Franche Comté;Maladies professionnelles;2001;695815;NC;;2001;695815
+2020;21;Bourgogne-Franche Comté;Tous risques confondus;26299;695815;NC;;26299;695815
+2020;25;Mayotte;Accidents de trajet;NC;NC;NC;;;
+2020;25;Mayotte;Accidents du travail;NC;NC;NC;;;
+2020;25;Mayotte;Maladies professionnelles;NC;NC;NC;;;
+2020;25;Mayotte;Tous risques confondus;NC;NC;NC;;;
+2020;31;Midi-Pyrénées;Accidents de trajet;3159;834899;NC;;3159;834899
+2020;31;Midi-Pyrénées;Accidents du travail;24499;834899;NC;;24499;834899
+2020;31;Midi-Pyrénées;Maladies professionnelles;1297;834899;NC;;1297;834899
+2020;31;Midi-Pyrénées;Tous risques confondus;28955;834899;NC;;28955;834899
+2020;33;Aquitaine;Accidents de trajet;4066;921297;NC;;4066;921297
+2020;33;Aquitaine;Accidents du travail;32423;921297;NC;;32423;921297
+2020;33;Aquitaine;Maladies professionnelles;2438;921297;NC;;2438;921297
+2020;33;Aquitaine;Tous risques confondus;38927;921297;NC;;38927;921297
+2020;34;Languedoc-Roussillon;Accidents de trajet;2755;651949;NC;;2755;651949
+2020;34;Languedoc-Roussillon;Accidents du travail;23125;651949;NC;;23125;651949
+2020;34;Languedoc-Roussillon;Maladies professionnelles;684;651949;NC;;684;651949
+2020;34;Languedoc-Roussillon;Tous risques confondus;26564;651949;NC;;26564;651949
+2020;35;Bretagne;Accidents de trajet;2771;881569;NC;;2771;881569
+2020;35;Bretagne;Accidents du travail;31301;881569;NC;;31301;881569
+2020;35;Bretagne;Maladies professionnelles;2838;881569;NC;;2838;881569
+2020;35;Bretagne;Tous risques confondus;36910;881569;NC;;36910;881569
+2020;44;Pays de la Loire;Accidents de trajet;4147;1117642;NC;;4147;1117642
+2020;44;Pays de la Loire;Accidents du travail;37124;1117642;NC;;37124;1117642
+2020;44;Pays de la Loire;Maladies professionnelles;4155;1117642;NC;;4155;1117642
+2020;44;Pays de la Loire;Tous risques confondus;45426;1117642;NC;;45426;1117642
+2020;45;Centre Val de Loire;Accidents de trajet;2489;649791;NC;;2489;649791
+2020;45;Centre Val de Loire;Accidents du travail;21021;649791;NC;;21021;649791
+2020;45;Centre Val de Loire;Maladies professionnelles;1335;649791;NC;;1335;649791
+2020;45;Centre Val de Loire;Tous risques confondus;24845;649791;NC;;24845;649791
+2020;54;Nord Est;Accidents de trajet;1967;607247;NC;;1967;607247
+2020;54;Nord Est;Accidents du travail;19350;607247;NC;;19350;607247
+2020;54;Nord Est;Maladies professionnelles;1457;607247;NC;;1457;607247
+2020;54;Nord Est;Tous risques confondus;22774;607247;NC;;22774;607247
+2020;59;Hauts de France;Accidents de trajet;5456;1523040;NC;;5456;1523040
+2020;59;Hauts de France;Accidents du travail;50427;1523040;NC;;50427;1523040
+2020;59;Hauts de France;Maladies professionnelles;4166;1523040;NC;;4166;1523040
+2020;59;Hauts de France;Tous risques confondus;60049;1523040;NC;;60049;1523040
+2020;63;Auvergne;Accidents de trajet;1086;333598;NC;;1086;333598
+2020;63;Auvergne;Accidents du travail;10539;333598;NC;;10539;333598
+2020;63;Auvergne;Maladies professionnelles;904;333598;NC;;904;333598
+2020;63;Auvergne;Tous risques confondus;12529;333598;NC;;12529;333598
+2020;67;Alsace-Moselle;Accidents de trajet;2707;799434;NC;;2707;799434
+2020;67;Alsace-Moselle;Accidents du travail;21015;799434;NC;;21015;799434
+2020;67;Alsace-Moselle;Maladies professionnelles;2346;799434;NC;;2346;799434
+2020;67;Alsace-Moselle;Tous risques confondus;26068;799434;NC;;26068;799434
+2020;69;Rhône-Alpes;Accidents de trajet;8190;2041070;NC;;8190;2041070
+2020;69;Rhône-Alpes;Accidents du travail;60473;2041070;NC;;60473;2041070
+2020;69;Rhône-Alpes;Maladies professionnelles;4220;2041070;NC;;4220;2041070
+2020;69;Rhône-Alpes;Tous risques confondus;72883;2041070;NC;;72883;2041070
+2020;71;Guadeloupe;Accidents de trajet;189;87252;NC;;189;87252
+2020;71;Guadeloupe;Accidents du travail;1708;87252;NC;;1708;87252
+2020;71;Guadeloupe;Maladies professionnelles;49;87252;NC;;49;87252
+2020;71;Guadeloupe;Tous risques confondus;1946;87252;NC;;1946;87252
+2020;72;Martinique;Accidents de trajet;210;88238;NC;;210;88238
+2020;72;Martinique;Accidents du travail;1708;88238;NC;;1708;88238
+2020;72;Martinique;Maladies professionnelles;102;88238;NC;;102;88238
+2020;72;Martinique;Tous risques confondus;2020;88238;NC;;2020;88238
+2020;73;Guyane;Accidents de trajet;45;43309;NC;;45;43309
+2020;73;Guyane;Accidents du travail;293;43309;NC;;293;43309
+2020;73;Guyane;Maladies professionnelles;6;43309;NC;;6;43309
+2020;73;Guyane;Tous risques confondus;344;43309;NC;;344;43309
+2020;74;La Réunion;Accidents de trajet;610;195904;NC;;610;195904
+2020;74;La Réunion;Accidents du travail;5237;195904;NC;;5237;195904
+2020;74;La Réunion;Maladies professionnelles;260;195904;NC;;260;195904
+2020;74;La Réunion;Tous risques confondus;6107;195904;NC;;6107;195904
+2020;75;Ile-de-France (CRAMIF);Accidents de trajet;23481;4917018;NC;;23481;4917018
+2020;75;Ile-de-France (CRAMIF);Accidents du travail;82726;4917018;NC;;82726;4917018
+2020;75;Ile-de-France (CRAMIF);Maladies professionnelles;5434;4917018;NC;;5434;4917018
+2020;75;Ile-de-France (CRAMIF);Tous risques confondus;111641;4917018;NC;;111641;4917018
+2020;76;Normandie;Accidents de trajet;3161;872786;NC;;3161;872786
+2020;76;Normandie;Accidents du travail;27660;872786;NC;;27660;872786
+2020;76;Normandie;Maladies professionnelles;2629;872786;NC;;2629;872786
+2020;76;Normandie;Tous risques confondus;33450;872786;NC;;33450;872786
+2020;87;Centre Ouest;Accidents de trajet;2008;613636;NC;;2008;613636
+2020;87;Centre Ouest;Accidents du travail;20913;613636;NC;;20913;613636
+2020;87;Centre Ouest;Maladies professionnelles;1835;613636;NC;;1835;613636
+2020;87;Centre Ouest;Tous risques confondus;24756;613636;NC;;24756;613636
+2020;99;FRANCE;Accidents de trajet;79428;19344473;NC;;79428;19344473
+2020;99;FRANCE;Accidents du travail;539833;19344473;NC;;539833;19344473
+2020;99;FRANCE;Maladies professionnelles;40219;19344473;NC;;40219;19344473
+2020;99;FRANCE;Tous risques confondus;659480;19344473;NC;;659480;19344473
+2021;13;Sud-Est;Accidents de trajet;10085;1540487;6.5;6.5;10085;1540487
+2021;13;Sud-Est;Accidents du travail;52325;1540487;34.0;34.0;52325;1540487
+2021;13;Sud-Est;Maladies professionnelles;2478;1540487;NC;;2478;1540487
+2021;13;Sud-Est;Tous risques confondus;64888;1540487;NC;;64888;1540487
+2021;21;Bourgogne-Franche Comté;Accidents de trajet;2857;714793;4.0;4.0;2857;714793
+2021;21;Bourgogne-Franche Comté;Accidents du travail;24764;714793;34.6;34.6;24764;714793
+2021;21;Bourgogne-Franche Comté;Maladies professionnelles;2185;714793;NC;;2185;714793
+2021;21;Bourgogne-Franche Comté;Tous risques confondus;29806;714793;NC;;29806;714793
+2021;25;Mayotte;Accidents de trajet;4;42309;0.1;0.1;4;42309
+2021;25;Mayotte;Accidents du travail;4;42309;0.1;0.1;4;42309
+2021;25;Mayotte;Maladies professionnelles;0;42309;NC;;0;42309
+2021;25;Mayotte;Tous risques confondus;8;42309;NC;;8;42309
+2021;31;Midi-Pyrénées;Accidents de trajet;3509;872281;4.0;4.0;3509;872281
+2021;31;Midi-Pyrénées;Accidents du travail;27431;872281;31.4;31.4;27431;872281
+2021;31;Midi-Pyrénées;Maladies professionnelles;1450;872281;NC;;1450;872281
+2021;31;Midi-Pyrénées;Tous risques confondus;32390;872281;NC;;32390;872281
+2021;33;Aquitaine;Accidents de trajet;4424;961172;4.6;4.6;4424;961172
+2021;33;Aquitaine;Accidents du travail;35225;961172;36.6;36.6;35225;961172
+2021;33;Aquitaine;Maladies professionnelles;2996;961172;NC;;2996;961172
+2021;33;Aquitaine;Tous risques confondus;42645;961172;NC;;42645;961172
+2021;34;Languedoc-Roussillon;Accidents de trajet;3498;685998;5.1;5.1;3498;685998
+2021;34;Languedoc-Roussillon;Accidents du travail;26900;685998;39.2;39.2;26900;685998
+2021;34;Languedoc-Roussillon;Maladies professionnelles;999;685998;NC;;999;685998
+2021;34;Languedoc-Roussillon;Tous risques confondus;31397;685998;NC;;31397;685998
+2021;35;Bretagne;Accidents de trajet;3595;918605;3.9;3.9;3595;918605
+2021;35;Bretagne;Accidents du travail;35606;918605;38.8;38.8;35606;918605
+2021;35;Bretagne;Maladies professionnelles;3195;918605;NC;;3195;918605
+2021;35;Bretagne;Tous risques confondus;42396;918605;NC;;42396;918605
+2021;44;Pays de la Loire;Accidents de trajet;5188;1162381;4.5;4.5;5188;1162381
+2021;44;Pays de la Loire;Accidents du travail;43814;1162381;37.7;37.7;43814;1162381
+2021;44;Pays de la Loire;Maladies professionnelles;4986;1162381;NC;;4986;1162381
+2021;44;Pays de la Loire;Tous risques confondus;53988;1162381;NC;;53988;1162381
+2021;45;Centre Val de Loire;Accidents de trajet;2733;671510;4.1;4.1;2733;671510
+2021;45;Centre Val de Loire;Accidents du travail;21736;671510;32.4;32.4;21736;671510
+2021;45;Centre Val de Loire;Maladies professionnelles;1306;671510;NC;;1306;671510
+2021;45;Centre Val de Loire;Tous risques confondus;25775;671510;NC;;25775;671510
+2021;54;Nord Est;Accidents de trajet;2366;630975;3.7;3.7;2366;630975
+2021;54;Nord Est;Accidents du travail;21167;630975;33.5;33.5;21167;630975
+2021;54;Nord Est;Maladies professionnelles;1702;630975;NC;;1702;630975
+2021;54;Nord Est;Tous risques confondus;25235;630975;NC;;25235;630975
+2021;59;Hauts de France;Accidents de trajet;6477;1578431;4.1;4.1;6477;1578431
+2021;59;Hauts de France;Accidents du travail;56751;1578431;36.0;36.0;56751;1578431
+2021;59;Hauts de France;Maladies professionnelles;4763;1578431;NC;;4763;1578431
+2021;59;Hauts de France;Tous risques confondus;67991;1578431;NC;;67991;1578431
+2021;63;Auvergne;Accidents de trajet;1338;344432;3.9;3.9;1338;344432
+2021;63;Auvergne;Accidents du travail;12352;344432;35.9;35.9;12352;344432
+2021;63;Auvergne;Maladies professionnelles;1123;344432;NC;;1123;344432
+2021;63;Auvergne;Tous risques confondus;14813;344432;NC;;14813;344432
+2021;67;Alsace-Moselle;Accidents de trajet;3462;824432;4.2;4.2;3462;824432
+2021;67;Alsace-Moselle;Accidents du travail;23937;824432;29.0;29.0;23937;824432
+2021;67;Alsace-Moselle;Maladies professionnelles;3360;824432;NC;;3360;824432
+2021;67;Alsace-Moselle;Tous risques confondus;30759;824432;NC;;30759;824432
+2021;69;Rhône-Alpes;Accidents de trajet;9829;2095118;4.7;4.7;9829;2095118
+2021;69;Rhône-Alpes;Accidents du travail;67528;2095118;32.2;32.2;67528;2095118
+2021;69;Rhône-Alpes;Maladies professionnelles;4814;2095118;NC;;4814;2095118
+2021;69;Rhône-Alpes;Tous risques confondus;82171;2095118;NC;;82171;2095118
+2021;71;Guadeloupe;Accidents de trajet;223;89638;2.5;2.5;223;89638
+2021;71;Guadeloupe;Accidents du travail;1909;89638;21.3;21.3;1909;89638
+2021;71;Guadeloupe;Maladies professionnelles;54;89638;NC;;54;89638
+2021;71;Guadeloupe;Tous risques confondus;2186;89638;NC;;2186;89638
+2021;72;Martinique;Accidents de trajet;247;91933;2.7;2.7;247;91933
+2021;72;Martinique;Accidents du travail;2344;91933;25.5;25.5;2344;91933
+2021;72;Martinique;Maladies professionnelles;73;91933;NC;;73;91933
+2021;72;Martinique;Tous risques confondus;2664;91933;NC;;2664;91933
+2021;73;Guyane;Accidents de trajet;36;45385;0.8;0.8;36;45385
+2021;73;Guyane;Accidents du travail;340;45385;7.5;7.5;340;45385
+2021;73;Guyane;Maladies professionnelles;5;45385;NC;;5;45385
+2021;73;Guyane;Tous risques confondus;381;45385;NC;;381;45385
+2021;74;La Réunion;Accidents de trajet;799;210168;3.8;3.8;799;210168
+2021;74;La Réunion;Accidents du travail;6439;210168;30.6;30.6;6439;210168
+2021;74;La Réunion;Maladies professionnelles;350;210168;NC;;350;210168
+2021;74;La Réunion;Tous risques confondus;7588;210168;NC;;7588;210168
+2021;75;Ile-de-France (CRAMIF);Accidents de trajet;22447;5051925;4.4;4.4;22447;5051925
+2021;75;Ile-de-France (CRAMIF);Accidents du travail;89360;5051925;17.7;17.7;89360;5051925
+2021;75;Ile-de-France (CRAMIF);Maladies professionnelles;6291;5051925;NC;;6291;5051925
+2021;75;Ile-de-France (CRAMIF);Tous risques confondus;118098;5051925;NC;;118098;5051925
+2021;76;Normandie;Accidents de trajet;3657;903247;4.0;4.0;3657;903247
+2021;76;Normandie;Accidents du travail;30895;903247;34.2;34.2;30895;903247
+2021;76;Normandie;Maladies professionnelles;3108;903247;NC;;3108;903247
+2021;76;Normandie;Tous risques confondus;37660;903247;NC;;37660;903247
+2021;87;Centre Ouest;Accidents de trajet;2504;628477;4.0;4.0;2504;628477
+2021;87;Centre Ouest;Accidents du travail;23738;628477;37.8;37.8;23738;628477
+2021;87;Centre Ouest;Maladies professionnelles;2160;628477;NC;;2160;628477
+2021;87;Centre Ouest;Tous risques confondus;28402;628477;NC;;28402;628477
+2021;99;FRANCE;Accidents de trajet;89278;20063697;4.4;4.4;89278;20063697
+2021;99;FRANCE;Accidents du travail;604565;20063697;30.1;30.1;604565;20063697
+2021;99;FRANCE;Maladies professionnelles;47398;20063697;NC;;47398;20063697
+2021;99;FRANCE;Tous risques confondus;741241;20063697;NC;;741241;20063697
+2022;13;Sud-Est;Accidents de trajet;10654;1595594;6.7;6.7;10654;1595594
+2022;13;Sud-Est;Accidents du travail;51034;1595594;32.0;32.0;51034;1595594
+2022;13;Sud-Est;Maladies professionnelles;2543;1595594;NC;;2543;1595594
+2022;13;Sud-Est;Tous risques confondus;64231;1595594;NC;;64231;1595594
+2022;21;Bourgogne-Franche Comté;Accidents de trajet;2807;729433;3.8;3.8;2807;729433
+2022;21;Bourgogne-Franche Comté;Accidents du travail;22296;729433;30.6;30.6;22296;729433
+2022;21;Bourgogne-Franche Comté;Maladies professionnelles;2129;729433;NC;;2129;729433
+2022;21;Bourgogne-Franche Comté;Tous risques confondus;27232;729433;NC;;27232;729433
+2022;25;Mayotte;Accidents de trajet;0;37308;0.0;0.0;0;37308
+2022;25;Mayotte;Accidents du travail;3;37308;0.1;0.1;3;37308
+2022;25;Mayotte;Maladies professionnelles;1;37308;NC;;1;37308
+2022;25;Mayotte;Tous risques confondus;4;37308;NC;;4;37308
+2022;31;Midi-Pyrénées;Accidents de trajet;3908;905236;4.3;4.3;3908;905236
+2022;31;Midi-Pyrénées;Accidents du travail;25188;905236;27.8;27.8;25188;905236
+2022;31;Midi-Pyrénées;Maladies professionnelles;1398;905236;NC;;1398;905236
+2022;31;Midi-Pyrénées;Tous risques confondus;30494;905236;NC;;30494;905236
+2022;33;Aquitaine;Accidents de trajet;4688;1015572;4.6;4.6;4688;1015572
+2022;33;Aquitaine;Accidents du travail;33444;1015572;32.9;32.9;33444;1015572
+2022;33;Aquitaine;Maladies professionnelles;2726;1015572;NC;;2726;1015572
+2022;33;Aquitaine;Tous risques confondus;40858;1015572;NC;;40858;1015572
+2022;34;Languedoc-Roussillon;Accidents de trajet;3763;719127;5.2;5.2;3763;719127
+2022;34;Languedoc-Roussillon;Accidents du travail;26754;719127;37.2;37.2;26754;719127
+2022;34;Languedoc-Roussillon;Maladies professionnelles;1056;719127;NC;;1056;719127
+2022;34;Languedoc-Roussillon;Tous risques confondus;31573;719127;NC;;31573;719127
+2022;35;Bretagne;Accidents de trajet;3264;937960;3.5;3.5;3264;937960
+2022;35;Bretagne;Accidents du travail;31763;937960;33.9;33.9;31763;937960
+2022;35;Bretagne;Maladies professionnelles;2957;937960;NC;;2957;937960
+2022;35;Bretagne;Tous risques confondus;37984;937960;NC;;37984;937960
+2022;44;Pays de la Loire;Accidents de trajet;4738;1195316;4.0;4.0;4738;1195316
+2022;44;Pays de la Loire;Accidents du travail;36779;1195316;30.8;30.8;36779;1195316
+2022;44;Pays de la Loire;Maladies professionnelles;4239;1195316;NC;;4239;1195316
+2022;44;Pays de la Loire;Tous risques confondus;45756;1195316;NC;;45756;1195316
+2022;45;Centre Val de Loire;Accidents de trajet;2890;679856;4.3;4.3;2890;679856
+2022;45;Centre Val de Loire;Accidents du travail;21445;679856;31.5;31.5;21445;679856
+2022;45;Centre Val de Loire;Maladies professionnelles;1392;679856;NC;;1392;679856
+2022;45;Centre Val de Loire;Tous risques confondus;25727;679856;NC;;25727;679856
+2022;54;Nord Est;Accidents de trajet;2309;653277;3.5;3.5;2309;653277
+2022;54;Nord Est;Accidents du travail;19922;653277;30.5;30.5;19922;653277
+2022;54;Nord Est;Maladies professionnelles;1604;653277;NC;;1604;653277
+2022;54;Nord Est;Tous risques confondus;23835;653277;NC;;23835;653277
+2022;59;Hauts de France;Accidents de trajet;6580;1615199;4.1;4.1;6580;1615199
+2022;59;Hauts de France;Accidents du travail;53706;1615199;33.3;33.3;53706;1615199
+2022;59;Hauts de France;Maladies professionnelles;4479;1615199;NC;;4479;1615199
+2022;59;Hauts de France;Tous risques confondus;64765;1615199;NC;;64765;1615199
+2022;63;Auvergne;Accidents de trajet;1390;352127;3.9;3.9;1390;352127
+2022;63;Auvergne;Accidents du travail;11440;352127;32.5;32.5;11440;352127
+2022;63;Auvergne;Maladies professionnelles;1069;352127;NC;;1069;352127
+2022;63;Auvergne;Tous risques confondus;13899;352127;NC;;13899;352127
+2022;67;Alsace-Moselle;Accidents de trajet;2997;847509;3.5;3.5;2997;847509
+2022;67;Alsace-Moselle;Accidents du travail;20562;847509;24.3;24.3;20562;847509
+2022;67;Alsace-Moselle;Maladies professionnelles;2823;847509;NC;;2823;847509
+2022;67;Alsace-Moselle;Tous risques confondus;26382;847509;NC;;26382;847509
+2022;69;Rhône-Alpes;Accidents de trajet;10443;2174599;4.8;4.8;10443;2174599
+2022;69;Rhône-Alpes;Accidents du travail;66270;2174599;30.5;30.5;66270;2174599
+2022;69;Rhône-Alpes;Maladies professionnelles;4731;2174599;NC;;4731;2174599
+2022;69;Rhône-Alpes;Tous risques confondus;81444;2174599;NC;;81444;2174599
+2022;71;Guadeloupe;Accidents de trajet;204;99777;2.0;2.0;204;99777
+2022;71;Guadeloupe;Accidents du travail;1494;99777;15.0;15.0;1494;99777
+2022;71;Guadeloupe;Maladies professionnelles;75;99777;NC;;75;99777
+2022;71;Guadeloupe;Tous risques confondus;1773;99777;NC;;1773;99777
+2022;72;Martinique;Accidents de trajet;263;98956;2.7;2.7;263;98956
+2022;72;Martinique;Accidents du travail;1962;98956;19.8;19.8;1962;98956
+2022;72;Martinique;Maladies professionnelles;71;98956;NC;;71;98956
+2022;72;Martinique;Tous risques confondus;2296;98956;NC;;2296;98956
+2022;73;Guyane;Accidents de trajet;38;48451;0.8;0.8;38;48451
+2022;73;Guyane;Accidents du travail;314;48451;6.5;6.5;314;48451
+2022;73;Guyane;Maladies professionnelles;13;48451;NC;;13;48451
+2022;73;Guyane;Tous risques confondus;365;48451;NC;;365;48451
+2022;74;La Réunion;Accidents de trajet;775;223740;3.5;3.5;775;223740
+2022;74;La Réunion;Accidents du travail;5676;223740;25.4;25.4;5676;223740
+2022;74;La Réunion;Maladies professionnelles;307;223740;NC;;307;223740
+2022;74;La Réunion;Tous risques confondus;6758;223740;NC;;6758;223740
+2022;75;Ile-de-France (CRAMIF);Accidents de trajet;21502;5167442;4.2;4.2;21502;5167442
+2022;75;Ile-de-France (CRAMIF);Accidents du travail;84101;5167442;16.3;16.3;84101;5167442
+2022;75;Ile-de-France (CRAMIF);Maladies professionnelles;5834;5167442;NC;;5834;5167442
+2022;75;Ile-de-France (CRAMIF);Tous risques confondus;111437;5167442;NC;;111437;5167442
+2022;76;Normandie;Accidents de trajet;3723;925077;4.0;4.0;3723;925077
+2022;76;Normandie;Accidents du travail;28826;925077;31.2;31.2;28826;925077
+2022;76;Normandie;Maladies professionnelles;2809;925077;NC;;2809;925077
+2022;76;Normandie;Tous risques confondus;35358;925077;NC;;35358;925077
+2022;87;Centre Ouest;Accidents de trajet;2547;650712;3.9;3.9;2547;650712
+2022;87;Centre Ouest;Accidents du travail;21210;650712;32.6;32.6;21210;650712
+2022;87;Centre Ouest;Maladies professionnelles;1961;650712;NC;;1961;650712
+2022;87;Centre Ouest;Tous risques confondus;25718;650712;NC;;25718;650712
+2022;99;FRANCE;Accidents de trajet;89483;20672268;4.3;4.3;89483;20672268
+2022;99;FRANCE;Accidents du travail;564189;20672268;27.3;27.3;564189;20672268
+2022;99;FRANCE;Maladies professionnelles;44217;20672268;NC;;44217;20672268
+2022;99;FRANCE;Tous risques confondus;697889;20672268;NC;;697889;20672268
+2023;13;Sud-Est;Accidents de trajet;10445;1598718;6.5;6.5;10445;1598718
+2023;13;Sud-Est;Accidents du travail;48934;1598718;30.6;30.6;48934;1598718
+2023;13;Sud-Est;Maladies professionnelles;2541;1598718;NC;;2541;1598718
+2023;13;Sud-Est;Tous risques confondus;61920;1598718;NC;;61920;1598718
+2023;21;Bourgogne-Franche Comté;Accidents de trajet;2873;727406;3.9;3.9;2873;727406
+2023;21;Bourgogne-Franche Comté;Accidents du travail;21763;727406;29.9;29.9;21763;727406
+2023;21;Bourgogne-Franche Comté;Maladies professionnelles;2031;727406;NC;;2031;727406
+2023;21;Bourgogne-Franche Comté;Tous risques confondus;26667;727406;NC;;26667;727406
+2023;25;Mayotte;Accidents de trajet;3;38460;0.1;0.1;3;38460
+2023;25;Mayotte;Accidents du travail;7;38460;0.2;0.2;7;38460
+2023;25;Mayotte;Maladies professionnelles;0;38460;NC;;0;38460
+2023;25;Mayotte;Tous risques confondus;10;38460;NC;;10;38460
+2023;31;Midi-Pyrénées;Accidents de trajet;3916;915685;4.3;4.3;3916;915685
+2023;31;Midi-Pyrénées;Accidents du travail;25720;915685;28.1;28.1;25720;915685
+2023;31;Midi-Pyrénées;Maladies professionnelles;1737;915685;NC;;1737;915685
+2023;31;Midi-Pyrénées;Tous risques confondus;31373;915685;NC;;31373;915685
+2023;33;Aquitaine;Accidents de trajet;4942;1002927;4.9;4.9;4942;1002927
+2023;33;Aquitaine;Accidents du travail;33188;1002927;33.1;33.1;33188;1002927
+2023;33;Aquitaine;Maladies professionnelles;2973;1002927;NC;;2973;1002927
+2023;33;Aquitaine;Tous risques confondus;41103;1002927;NC;;41103;1002927
+2023;34;Languedoc-Roussillon;Accidents de trajet;3710;716311;5.2;5.2;3710;716311
+2023;34;Languedoc-Roussillon;Accidents du travail;25087;716311;35.0;35.0;25087;716311
+2023;34;Languedoc-Roussillon;Maladies professionnelles;1178;716311;NC;;1178;716311
+2023;34;Languedoc-Roussillon;Tous risques confondus;29975;716311;NC;;29975;716311
+2023;35;Bretagne;Accidents de trajet;3712;944521;3.9;3.9;3712;944521
+2023;35;Bretagne;Accidents du travail;32560;944521;34.5;34.5;32560;944521
+2023;35;Bretagne;Maladies professionnelles;3319;944521;NC;;3319;944521
+2023;35;Bretagne;Tous risques confondus;39591;944521;NC;;39591;944521
+2023;44;Pays de la Loire;Accidents de trajet;5534;1200587;4.6;4.6;5534;1200587
+2023;44;Pays de la Loire;Accidents du travail;39924;1200587;33.3;33.3;39924;1200587
+2023;44;Pays de la Loire;Maladies professionnelles;4746;1200587;NC;;4746;1200587
+2023;44;Pays de la Loire;Tous risques confondus;50204;1200587;NC;;50204;1200587
+2023;45;Centre Val de Loire;Accidents de trajet;3067;680290;4.5;4.5;3067;680290
+2023;45;Centre Val de Loire;Accidents du travail;20884;680290;30.7;30.7;20884;680290
+2023;45;Centre Val de Loire;Maladies professionnelles;1460;680290;NC;;1460;680290
+2023;45;Centre Val de Loire;Tous risques confondus;25411;680290;NC;;25411;680290
+2023;54;Nord Est;Accidents de trajet;2529;641401;3.9;3.9;2529;641401
+2023;54;Nord Est;Accidents du travail;19890;641401;31.0;31.0;19890;641401
+2023;54;Nord Est;Maladies professionnelles;1762;641401;NC;;1762;641401
+2023;54;Nord Est;Tous risques confondus;24181;641401;NC;;24181;641401
+2023;59;Hauts de France;Accidents de trajet;7002;1593984;4.4;4.4;7002;1593984
+2023;59;Hauts de France;Accidents du travail;52031;1593984;32.6;32.6;52031;1593984
+2023;59;Hauts de France;Maladies professionnelles;4936;1593984;NC;;4936;1593984
+2023;59;Hauts de France;Tous risques confondus;63969;1593984;NC;;63969;1593984
+2023;63;Auvergne;Accidents de trajet;1332;354102;3.8;3.8;1332;354102
+2023;63;Auvergne;Accidents du travail;11429;354102;32.3;32.3;11429;354102
+2023;63;Auvergne;Maladies professionnelles;1113;354102;NC;;1113;354102
+2023;63;Auvergne;Tous risques confondus;13874;354102;NC;;13874;354102
+2023;67;Alsace-Moselle;Accidents de trajet;3549;849771;4.2;4.2;3549;849771
+2023;67;Alsace-Moselle;Accidents du travail;21052;849771;24.8;24.8;21052;849771
+2023;67;Alsace-Moselle;Maladies professionnelles;3070;849771;NC;;3070;849771
+2023;67;Alsace-Moselle;Tous risques confondus;27671;849771;NC;;27671;849771
+2023;69;Rhône-Alpes;Accidents de trajet;10683;2182694;4.9;4.9;10683;2182694
+2023;69;Rhône-Alpes;Accidents du travail;62701;2182694;28.7;28.7;62701;2182694
+2023;69;Rhône-Alpes;Maladies professionnelles;5135;2182694;NC;;5135;2182694
+2023;69;Rhône-Alpes;Tous risques confondus;78519;2182694;NC;;78519;2182694
+2023;71;Guadeloupe;Accidents de trajet;234;98791;2.4;2.4;234;98791
+2023;71;Guadeloupe;Accidents du travail;1501;98791;15.2;15.2;1501;98791
+2023;71;Guadeloupe;Maladies professionnelles;91;98791;NC;;91;98791
+2023;71;Guadeloupe;Tous risques confondus;1826;98791;NC;;1826;98791
+2023;72;Martinique;Accidents de trajet;274;97945;2.8;2.8;274;97945
+2023;72;Martinique;Accidents du travail;2237;97945;22.8;22.8;2237;97945
+2023;72;Martinique;Maladies professionnelles;95;97945;NC;;95;97945
+2023;72;Martinique;Tous risques confondus;2606;97945;NC;;2606;97945
+2023;73;Guyane;Accidents de trajet;41;50944;0.8;0.8;41;50944
+2023;73;Guyane;Accidents du travail;321;50944;6.3;6.3;321;50944
+2023;73;Guyane;Maladies professionnelles;12;50944;NC;;12;50944
+2023;73;Guyane;Tous risques confondus;374;50944;NC;;374;50944
+2023;74;La Réunion;Accidents de trajet;867;222493;3.9;3.9;867;222493
+2023;74;La Réunion;Accidents du travail;6150;222493;27.6;27.6;6150;222493
+2023;74;La Réunion;Maladies professionnelles;322;222493;NC;;322;222493
+2023;74;La Réunion;Tous risques confondus;7339;222493;NC;;7339;222493
+2023;75;Ile-de-France (CRAMIF);Accidents de trajet;22676;5249102;4.3;4.3;22676;5249102
+2023;75;Ile-de-France (CRAMIF);Accidents du travail;81519;5249102;15.5;15.5;81519;5249102
+2023;75;Ile-de-France (CRAMIF);Maladies professionnelles;5907;5249102;NC;;5907;5249102
+2023;75;Ile-de-France (CRAMIF);Tous risques confondus;110102;5249102;NC;;110102;5249102
+2023;76;Normandie;Accidents de trajet;3967;923444;4.3;4.3;3967;923444
+2023;76;Normandie;Accidents du travail;27761;923444;30.1;30.1;27761;923444
+2023;76;Normandie;Maladies professionnelles;2873;923444;NC;;2873;923444
+2023;76;Normandie;Tous risques confondus;34601;923444;NC;;34601;923444
+2023;87;Centre Ouest;Accidents de trajet;2667;648228;4.1;4.1;2667;648228
+2023;87;Centre Ouest;Accidents du travail;21144;648228;32.6;32.6;21144;648228
+2023;87;Centre Ouest;Maladies professionnelles;2133;648228;NC;;2133;648228
+2023;87;Centre Ouest;Tous risques confondus;25944;648228;NC;;25944;648228
+2023;99;FRANCE;Accidents de trajet;94023;20737804;4.5;4.5;94023;20737804
+2023;99;FRANCE;Accidents du travail;555803;20737804;26.8;26.8;555803;20737804
+2023;99;FRANCE;Maladies professionnelles;47434;20737804;NC;;47434;20737804
+2023;99;FRANCE;Tous risques confondus;697260;20737804;NC;;697260;20737804
+2024;13;Sud-Est;Accidents de trajet;10661;1608847;6.6;6.6;10661;1608847
+2024;13;Sud-Est;Accidents du travail;48797;1608847;30.3;30.3;48797;1608847
+2024;13;Sud-Est;Maladies professionnelles;2923;1608847;NC;;2923;1608847
+2024;13;Sud-Est;Tous risques confondus;62381;1608847;NC;;62381;1608847
+2024;21;Bourgogne-Franche Comté;Accidents de trajet;2944;722063;4.1;4.1;2944;722063
+2024;21;Bourgogne-Franche Comté;Accidents du travail;21117;722063;29.2;29.2;21117;722063
+2024;21;Bourgogne-Franche Comté;Maladies professionnelles;2257;722063;NC;;2257;722063
+2024;21;Bourgogne-Franche Comté;Tous risques confondus;26318;722063;NC;;26318;722063
+2024;25;Mayotte;Accidents de trajet;2;38204;0.1;0.1;2;38204
+2024;25;Mayotte;Accidents du travail;3;38204;0.1;0.1;3;38204
+2024;25;Mayotte;Maladies professionnelles;1;38204;NC;;1;38204
+2024;25;Mayotte;Tous risques confondus;6;38204;NC;;6;38204
+2024;31;Midi-Pyrénées;Accidents de trajet;3661;918417;4.0;4.0;3661;918417
+2024;31;Midi-Pyrénées;Accidents du travail;24474;918417;26.6;26.6;24474;918417
+2024;31;Midi-Pyrénées;Maladies professionnelles;1722;918417;NC;;1722;918417
+2024;31;Midi-Pyrénées;Tous risques confondus;29857;918417;NC;;29857;918417
+2024;33;Aquitaine;Accidents de trajet;4733;1005074;4.7;4.7;4733;1005074
+2024;33;Aquitaine;Accidents du travail;33002;1005074;32.8;32.8;33002;1005074
+2024;33;Aquitaine;Maladies professionnelles;3213;1005074;NC;;3213;1005074
+2024;33;Aquitaine;Tous risques confondus;40948;1005074;NC;;40948;1005074
+2024;34;Languedoc-Roussillon;Accidents de trajet;3719;714133;5.2;5.2;3719;714133
+2024;34;Languedoc-Roussillon;Accidents du travail;24371;714133;34.1;34.1;24371;714133
+2024;34;Languedoc-Roussillon;Maladies professionnelles;1327;714133;NC;;1327;714133
+2024;34;Languedoc-Roussillon;Tous risques confondus;29417;714133;NC;;29417;714133
+2024;35;Bretagne;Accidents de trajet;3656;951518;3.8;3.8;3656;951518
+2024;35;Bretagne;Accidents du travail;33019;951518;34.7;34.7;33019;951518
+2024;35;Bretagne;Maladies professionnelles;3519;951518;NC;;3519;951518
+2024;35;Bretagne;Tous risques confondus;40194;951518;NC;;40194;951518
+2024;44;Pays de la Loire;Accidents de trajet;5209;1204909;4.3;4.3;5209;1204909
+2024;44;Pays de la Loire;Accidents du travail;38900;1204909;32.3;32.3;38900;1204909
+2024;44;Pays de la Loire;Maladies professionnelles;4489;1204909;NC;;4489;1204909
+2024;44;Pays de la Loire;Tous risques confondus;48598;1204909;NC;;48598;1204909
+2024;45;Centre Val de Loire;Accidents de trajet;3117;681501;4.6;4.6;3117;681501
+2024;45;Centre Val de Loire;Accidents du travail;21205;681501;31.1;31.1;21205;681501
+2024;45;Centre Val de Loire;Maladies professionnelles;1623;681501;NC;;1623;681501
+2024;45;Centre Val de Loire;Tous risques confondus;25945;681501;NC;;25945;681501
+2024;54;Nord Est;Accidents de trajet;2654;637158;4.2;4.2;2654;637158
+2024;54;Nord Est;Accidents du travail;19871;637158;31.2;31.2;19871;637158
+2024;54;Nord Est;Maladies professionnelles;1791;637158;NC;;1791;637158
+2024;54;Nord Est;Tous risques confondus;24316;637158;NC;;24316;637158
+2024;59;Hauts de France;Accidents de trajet;7115;1595435;4.5;4.5;7115;1595435
+2024;59;Hauts de France;Accidents du travail;50617;1595435;31.7;31.7;50617;1595435
+2024;59;Hauts de France;Maladies professionnelles;5138;1595435;NC;;5138;1595435
+2024;59;Hauts de France;Tous risques confondus;62870;1595435;NC;;62870;1595435
+2024;63;Auvergne;Accidents de trajet;1378;353274;3.9;3.9;1378;353274
+2024;63;Auvergne;Accidents du travail;11406;353274;32.3;32.3;11406;353274
+2024;63;Auvergne;Maladies professionnelles;1220;353274;NC;;1220;353274
+2024;63;Auvergne;Tous risques confondus;14004;353274;NC;;14004;353274
+2024;67;Alsace-Moselle;Accidents de trajet;3672;844932;4.3;4.3;3672;844932
+2024;67;Alsace-Moselle;Accidents du travail;21771;844932;25.8;25.8;21771;844932
+2024;67;Alsace-Moselle;Maladies professionnelles;3370;844932;NC;;3370;844932
+2024;67;Alsace-Moselle;Tous risques confondus;28813;844932;NC;;28813;844932
+2024;69;Rhône-Alpes;Accidents de trajet;10501;2198428;4.8;4.8;10501;2198428
+2024;69;Rhône-Alpes;Accidents du travail;61018;2198428;27.8;27.8;61018;2198428
+2024;69;Rhône-Alpes;Maladies professionnelles;5409;2198428;NC;;5409;2198428
+2024;69;Rhône-Alpes;Tous risques confondus;76928;2198428;NC;;76928;2198428
+2024;71;Guadeloupe;Accidents de trajet;257;99102;2.6;2.6;257;99102
+2024;71;Guadeloupe;Accidents du travail;1671;99102;16.9;16.9;1671;99102
+2024;71;Guadeloupe;Maladies professionnelles;110;99102;NC;;110;99102
+2024;71;Guadeloupe;Tous risques confondus;2038;99102;NC;;2038;99102
+2024;72;Martinique;Accidents de trajet;302;97935;3.1;3.1;302;97935
+2024;72;Martinique;Accidents du travail;2221;97935;22.7;22.7;2221;97935
+2024;72;Martinique;Maladies professionnelles;130;97935;NC;;130;97935
+2024;72;Martinique;Tous risques confondus;2653;97935;NC;;2653;97935
+2024;73;Guyane;Accidents de trajet;63;51992;1.2;1.2;63;51992
+2024;73;Guyane;Accidents du travail;282;51992;5.4;5.4;282;51992
+2024;73;Guyane;Maladies professionnelles;19;51992;NC;;19;51992
+2024;73;Guyane;Tous risques confondus;364;51992;NC;;364;51992
+2024;74;La Réunion;Accidents de trajet;958;222888;4.3;4.3;958;222888
+2024;74;La Réunion;Accidents du travail;6538;222888;29.3;29.3;6538;222888
+2024;74;La Réunion;Maladies professionnelles;389;222888;NC;;389;222888
+2024;74;La Réunion;Tous risques confondus;7885;222888;NC;;7885;222888
+2024;75;Ile-de-France (CRAMIF);Accidents de trajet;23479;5285545;4.4;4.4;23479;5285545
+2024;75;Ile-de-France (CRAMIF);Accidents du travail;81130;5285545;15.3;15.3;81130;5285545
+2024;75;Ile-de-France (CRAMIF);Maladies professionnelles;6561;5285545;NC;;6561;5285545
+2024;75;Ile-de-France (CRAMIF);Tous risques confondus;111170;5285545;NC;;111170;5285545
+2024;76;Normandie;Accidents de trajet;3992;922346;4.3;4.3;3992;922346
+2024;76;Normandie;Accidents du travail;27768;922346;30.1;30.1;27768;922346
+2024;76;Normandie;Maladies professionnelles;3253;922346;NC;;3253;922346
+2024;76;Normandie;Tous risques confondus;35013;922346;NC;;35013;922346
+2024;87;Centre Ouest;Accidents de trajet;2581;645867;4.0;4.0;2581;645867
+2024;87;Centre Ouest;Accidents du travail;20433;645867;31.6;31.6;20433;645867
+2024;87;Centre Ouest;Maladies professionnelles;2134;645867;NC;;2134;645867
+2024;87;Centre Ouest;Tous risques confondus;25148;645867;NC;;25148;645867
+2024;99;FRANCE;Accidents de trajet;94654;20799568;4.6;4.6;94654;20799568
+2024;99;FRANCE;Accidents du travail;549614;20799568;26.4;26.4;549614;20799568
+2024;99;FRANCE;Maladies professionnelles;50598;20799568;NC;;50598;20799568
+2024;99;FRANCE;Tous risques confondus;694866;20799568;NC;;694866;20799568
+2025;13;Sud-Est;Accidents de trajet;11100;1613178;6.9;6.9;11100;1613178
+2025;13;Sud-Est;Accidents du travail;49623;1613178;30.8;30.8;49623;1613178
+2025;13;Sud-Est;Maladies professionnelles;2932;1613178;1.8;1.8;2932;1613178
+2025;13;Sud-Est;Tous risques confondus;63655;1613178;39.5;39.5;63655;1613178
+2025;21;Bourgogne-Franche Comté;Accidents de trajet;2904;723051;4;4.0;2904;723051
+2025;21;Bourgogne-Franche Comté;Accidents du travail;21404;723051;29.6;29.6;21404;723051
+2025;21;Bourgogne-Franche Comté;Maladies professionnelles;2465;723051;3.4;3.4;2465;723051
+2025;21;Bourgogne-Franche Comté;Tous risques confondus;26773;723051;37;37.0;26773;723051
+2025;25;Mayotte;Accidents de trajet;1;38424;0;0.0;1;38424
+2025;25;Mayotte;Accidents du travail;2;38424;0.1;0.1;2;38424
+2025;25;Mayotte;Maladies professionnelles;0;38424;0;0.0;0;38424
+2025;25;Mayotte;Tous risques confondus;3;38424;0.1;0.1;3;38424
+2025;31;Midi-Pyrénées;Accidents de trajet;4201;920876;4.6;4.6;4201;920876
+2025;31;Midi-Pyrénées;Accidents du travail;25473;920876;27.7;27.7;25473;920876
+2025;31;Midi-Pyrénées;Maladies professionnelles;1730;920876;1.9;1.9;1730;920876
+2025;31;Midi-Pyrénées;Tous risques confondus;31404;920876;34.1;34.1;31404;920876
+2025;33;Aquitaine;Accidents de trajet;4986;1003340;5;5.0;4986;1003340
+2025;33;Aquitaine;Accidents du travail;33662;1003340;33.5;33.5;33662;1003340
+2025;33;Aquitaine;Maladies professionnelles;3376;1003340;3.4;3.4;3376;1003340
+2025;33;Aquitaine;Tous risques confondus;42024;1003340;41.9;41.9;42024;1003340
+2025;34;Languedoc-Roussillon;Accidents de trajet;4103;719698;5.7;5.7;4103;719698
+2025;34;Languedoc-Roussillon;Accidents du travail;24533;719698;34.1;34.1;24533;719698
+2025;34;Languedoc-Roussillon;Maladies professionnelles;1315;719698;1.8;1.8;1315;719698
+2025;34;Languedoc-Roussillon;Tous risques confondus;29951;719698;41.6;41.6;29951;719698
+2025;35;Bretagne;Accidents de trajet;3767;953481;4;4.0;3767;953481
+2025;35;Bretagne;Accidents du travail;31713;953481;33.3;33.3;31713;953481
+2025;35;Bretagne;Maladies professionnelles;3628;953481;3.8;3.8;3628;953481
+2025;35;Bretagne;Tous risques confondus;39108;953481;41;41.0;39108;953481
+2025;44;Pays de la Loire;Accidents de trajet;5367;1205966;4.5;4.5;5367;1205966
+2025;44;Pays de la Loire;Accidents du travail;38251;1205966;31.7;31.7;38251;1205966
+2025;44;Pays de la Loire;Maladies professionnelles;4411;1205966;3.7;3.7;4411;1205966
+2025;44;Pays de la Loire;Tous risques confondus;48029;1205966;39.8;39.8;48029;1205966
+2025;45;Centre Val de Loire;Accidents de trajet;3248;682128;4.8;4.8;3248;682128
+2025;45;Centre Val de Loire;Accidents du travail;21428;682128;31.4;31.4;21428;682128
+2025;45;Centre Val de Loire;Maladies professionnelles;1696;682128;2.5;2.5;1696;682128
+2025;45;Centre Val de Loire;Tous risques confondus;26372;682128;38.7;38.7;26372;682128
+2025;54;Nord Est;Accidents de trajet;2717;634347;4.3;4.3;2717;634347
+2025;54;Nord Est;Accidents du travail;20016;634347;31.6;31.6;20016;634347
+2025;54;Nord Est;Maladies professionnelles;1872;634347;3;3.0;1872;634347
+2025;54;Nord Est;Tous risques confondus;24605;634347;38.8;38.8;24605;634347
+2025;59;Hauts de France;Accidents de trajet;7207;1616779;4.5;4.5;7207;1616779
+2025;59;Hauts de France;Accidents du travail;50251;1616779;31.1;31.1;50251;1616779
+2025;59;Hauts de France;Maladies professionnelles;5601;1616779;3.5;3.5;5601;1616779
+2025;59;Hauts de France;Tous risques confondus;63059;1616779;39;39.0;63059;1616779
+2025;63;Auvergne;Accidents de trajet;1392;355448;3.9;3.9;1392;355448
+2025;63;Auvergne;Accidents du travail;11323;355448;31.9;31.9;11323;355448
+2025;63;Auvergne;Maladies professionnelles;1252;355448;3.5;3.5;1252;355448
+2025;63;Auvergne;Tous risques confondus;13967;355448;39.3;39.3;13967;355448
+2025;67;Alsace-Moselle;Accidents de trajet;3569;840892;4.2;4.2;3569;840892
+2025;67;Alsace-Moselle;Accidents du travail;21257;840892;25.3;25.3;21257;840892
+2025;67;Alsace-Moselle;Maladies professionnelles;3505;840892;4.2;4.2;3505;840892
+2025;67;Alsace-Moselle;Tous risques confondus;28331;840892;33.7;33.7;28331;840892
+2025;69;Rhône-Alpes;Accidents de trajet;10793;2221500;4.9;4.9;10793;2221500
+2025;69;Rhône-Alpes;Accidents du travail;60880;2221500;27.4;27.4;60880;2221500
+2025;69;Rhône-Alpes;Maladies professionnelles;5609;2221500;2.5;2.5;5609;2221500
+2025;69;Rhône-Alpes;Tous risques confondus;77282;2221500;34.8;34.8;77282;2221500
+2025;71;Guadeloupe;Accidents de trajet;242;100664;2.4;2.4;242;100664
+2025;71;Guadeloupe;Accidents du travail;1606;100664;16;16.0;1606;100664
+2025;71;Guadeloupe;Maladies professionnelles;113;100664;1.1;1.1;113;100664
+2025;71;Guadeloupe;Tous risques confondus;1961;100664;19.5;19.5;1961;100664
+2025;72;Martinique;Accidents de trajet;297;97858;3;3.0;297;97858
+2025;72;Martinique;Accidents du travail;2443;97858;25;25.0;2443;97858
+2025;72;Martinique;Maladies professionnelles;131;97858;1.3;1.3;131;97858
+2025;72;Martinique;Tous risques confondus;2871;97858;29.3;29.3;2871;97858
+2025;73;Guyane;Accidents de trajet;84;53212;1.6;1.6;84;53212
+2025;73;Guyane;Accidents du travail;334;53212;6.3;6.3;334;53212
+2025;73;Guyane;Maladies professionnelles;17;53212;0.3;0.3;17;53212
+2025;73;Guyane;Tous risques confondus;435;53212;8.2;8.2;435;53212
+2025;74;La Réunion;Accidents de trajet;999;221770;4.5;4.5;999;221770
+2025;74;La Réunion;Accidents du travail;6476;221770;29.2;29.2;6476;221770
+2025;74;La Réunion;Maladies professionnelles;429;221770;1.9;1.9;429;221770
+2025;74;La Réunion;Tous risques confondus;7904;221770;35.6;35.6;7904;221770
+2025;75;Ile-de-France (CRAMIF);Accidents de trajet;22653;5321733;4.3;4.3;22653;5321733
+2025;75;Ile-de-France (CRAMIF);Accidents du travail;81993;5321733;15.4;15.4;81993;5321733
+2025;75;Ile-de-France (CRAMIF);Maladies professionnelles;6372;5321733;1.2;1.2;6372;5321733
+2025;75;Ile-de-France (CRAMIF);Tous risques confondus;111018;5321733;20.9;20.9;111018;5321733
+2025;76;Normandie;Accidents de trajet;4081;920772;4.4;4.4;4081;920772
+2025;76;Normandie;Accidents du travail;28235;920772;30.7;30.7;28235;920772
+2025;76;Normandie;Maladies professionnelles;3345;920772;3.6;3.6;3345;920772
+2025;76;Normandie;Tous risques confondus;35661;920772;38.7;38.7;35661;920772
+2025;87;Centre Ouest;Accidents de trajet;2595;643181;4;4.0;2595;643181
+2025;87;Centre Ouest;Accidents du travail;20322;643181;31.6;31.6;20322;643181
+2025;87;Centre Ouest;Maladies professionnelles;2388;643181;3.7;3.7;2388;643181
+2025;87;Centre Ouest;Tous risques confondus;25305;643181;39.3;39.3;25305;643181
+2025;99;FRANCE;Accidents de trajet;96306;20888298;4.6;4.6;96306;20888298
+2025;99;FRANCE;Accidents du travail;551225;20888298;26.4;26.4;551225;20888298
+2025;99;FRANCE;Maladies professionnelles;52187;20888298;2.5;2.5;52187;20888298
+2025;99;FRANCE;Tous risques confondus;699718;20888298;33.5;33.5;699718;20888298

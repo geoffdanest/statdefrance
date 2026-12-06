@@ -1,0 +1,27 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "6569b2c4f1937611d4c8b1a3",
+  "title": "Données changement climatique - LSH (Longues Séries Homogénéisées)",
+  "page": "https://www.data.gouv.fr/datasets/donnees-changement-climatique-lsh-longues-series-homogeneisees",
+  "organization": "Météo-France",
+  "description": "### Présentation\n\nSéries mensuelles corrigées par homogénéisation statistique pour les paramètres températures minimales (TN), maximales (TX), insolations (IN) ou précipitations (RR).\nElles sont disponibles pour un ensemble de stations météorologiques.\n\n### Informations techniques\n\n* Les données sont proposées en téléchargement, par paramètre, pour la métropole et l'outer-mer, au format csv compressé\n\n* L'information sur l'état du poste météorologique (ouvert ou fermé) à la date de constitution de ce jeu de fichiers de données est indiquée dans les fichiers\n\nVous trouverez de plus amples informations au sujet de ces données directement depuis notre portail documentaire de référence [via le lien suivant](https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/621510657/Donn+es+climatologiques#%E2%8C%9B%EF%B8%8F-Longues-S%C3%A9ries-Homog%C3%A9n%C3%A9is%C3%A9es-\\(LSH\\)).\n",
+  "resource_title": "Liste_SH_TX_metro.csv",
+  "resource_url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_CC/LSH/Liste_SH_TX_metro.csv",
+  "last_modified": "2026-06-26T08:37:31+00:00",
+  "license": "lov2",
+  "origin": "actu",
+  "label": "climatique",
+  "query": "climatique",
+  "news": [
+    {
+      "title": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"On a ouvert le frigo de la Terre\" : Jean-Louis Etienne raconte ses quarante ans d'exploration et son inquiétude face au réchauffement climatique",
+      "link": "https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ]
+}

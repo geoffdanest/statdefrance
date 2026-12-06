@@ -1,0 +1,33 @@
+{
+  "source": "education",
+  "dataset_id": "education:challenge-cyber-passe-ton-hack-d-abord",
+  "title": "Challenge Cyber \"Passe ton hack d'abord\"",
+  "page": "https://data.education.gouv.fr/explore/dataset/challenge-cyber-passe-ton-hack-d-abord/",
+  "organization": "Ministère de l'Éducation nationale",
+  "description": "Chaque ligne représente la participation d'un lycée au challenge cyber \"Passe ton hack d'abord\", avec les informations associées (nombre d'élèves et groupes inscrits, répartition par sexe). Source des données : Grist . Organisé par le Commandement de la cyberdéfense (COMCYBER) et le ministère de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche, \"Passe Ton Hack d’Abord\" s’adresse à tous les lycéens ainsi qu’aux étudiants de BTS et de classes préparatoires. Pendant trois semaines, les lycéens et étudiants, répartis en équipe de 2 à 6 élèves, devront réaliser une quinzaine de challenges autour de la cybersécurité. Leur mission ? Prendre la place d’un groupe d’intervention cyber (GIC) français pour analyser une cyberattaque menée contre une station pétrolière d’un pays allié . Pour mener à bien cette mission, les équipes devront relever plusieurs épreuves telles que : détecter des attaques cyber de l’ennemi, les contenir, retrouver les prélèvements informatiques, déchiffrer des documents… Sur une plateforme spécialement conçue et immersive, les différents challenges présenteront des cas concrets de cyberattaques dans le domaine militaire. Les élèves et étudiants participants sont invités à se mettre dans la peau d’un cybercombattant ou d’une cybercombattante. La réalisation de chaque défi proposé leur permettra d’acquérir des points supplémentaires pour se hisser en haut du classement. Cette première approche de la cybersécurité est une opportunité pour les é",
+  "resource_title": "Challenge Cyber \"Passe ton hack d'abord\"",
+  "resource_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/challenge-cyber-passe-ton-hack-d-abord/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-05T23:05:09.785000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "attaque",
+  "query": "attaque",
+  "news": [
+    {
+      "title": "En Arabie saoudite, l’emblématique tour Al-Faisaliah de Riyad endommagée par une attaque de drone houthie",
+      "link": "https://www.franceinfo.fr/monde/moyen-orient/en-arabie-saoudite-l-emblematique-tour-al-faisaliah-de-riyad-endommagee-par-une-attaque-de-drone-houthie_8317431.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
+      "link": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Australie : « Des restes humains » retrouvés… Un surfeur porté disparu après une « possible attaque de requin »",
+      "link": "https://www.20minutes.fr/monde/4268153-20261206-australie-restes-humains-retrouves-surfeur-porte-disparu-apres-possible-attaque-requin?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

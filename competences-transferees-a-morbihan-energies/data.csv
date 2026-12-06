@@ -1,0 +1,853 @@
+﻿type_coll;code_insee;code_siren;libelle_coll;code_competence;libelle_competence;type_competence
+commune;56001;;Allaire;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56001;;Allaire;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56001;;Allaire;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56002;;Ambon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56002;;Ambon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56002;;Ambon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56003;;Arradon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56003;;Arradon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56003;;Arradon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56003;;Arradon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56004;;Arzal;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56004;;Arzal;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56004;;Arzal;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56005;;Arzon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56005;;Arzon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56005;;Arzon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56006;;Augan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56006;;Augan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56006;;Augan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56006;;Augan;GAZ;Gaz;optionnelle
+commune;56006;;Augan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56007;;Auray;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56007;;Auray;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56007;;Auray;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56007;;Auray;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56008;;Baden;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56008;;Baden;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56008;;Baden;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56008;;Baden;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56009;;Bangor;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56009;;Bangor;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56009;;Bangor;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56009;;Bangor;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56010;;Baud;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56010;;Baud;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56011;;Béganne;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56011;;Béganne;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56011;;Béganne;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56012;;Beignon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56012;;Beignon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56012;;Beignon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56013;;Belz;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56013;;Belz;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56013;;Belz;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56013;;Belz;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56014;;Berné;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56014;;Berné;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56014;;Berné;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56014;;Berné;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56015;;Berric;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56015;;Berric;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56017;;Bignan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56017;;Bignan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56017;;Bignan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56017;;Bignan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56018;;Billiers;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56018;;Billiers;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56018;;Billiers;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56019;;Billio;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56019;;Billio;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56020;;Bohal;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56020;;Bohal;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56020;;Bohal;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56262;;Bono;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56262;;Bono;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56262;;Bono;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56262;;Bono;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56021;;Brandérion;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56021;;Brandérion;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56021;;Brandérion;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56022;;Brandivy;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56022;;Brandivy;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56022;;Brandivy;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56023;;Brech;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56023;;Brech;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56023;;Brech;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56023;;Brech;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56024;;Bréhan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56024;;Bréhan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56024;;Bréhan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56025;;Brignac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56025;;Brignac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56026;;Bubry;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56026;;Bubry;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56026;;Bubry;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56026;;Bubry;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56027;;Buléon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56027;;Buléon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56027;;Buléon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56028;;Caden;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56028;;Caden;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56028;;Caden;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56028;;Caden;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56029;;Calan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56029;;Calan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56029;;Calan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56029;;Calan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56030;;Camoël;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56030;;Camoël;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56030;;Camoël;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56031;;Camors;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56031;;Camors;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56031;;Camors;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56032;;Campénéac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56032;;Campénéac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56032;;Campénéac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56033;;Carentoir;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56033;;Carentoir;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56033;;Carentoir;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56033;;Carentoir;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56034;;Carnac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56034;;Carnac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56034;;Carnac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56035;;Caro;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56035;;Caro;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56035;;Caro;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56036;;Caudan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56036;;Caudan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56036;;Caudan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56040;;Cléguer;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56040;;Cléguer;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56040;;Cléguer;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56041;;Cléguérec;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56041;;Cléguérec;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56041;;Cléguérec;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56042;;Colpo;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56042;;Colpo;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56042;;Colpo;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56042;;Colpo;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56043;;Concoret;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56043;;Concoret;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56043;;Concoret;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56043;;Concoret;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56044;;Cournon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56044;;Cournon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56044;;Cournon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56046;;Crach;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56046;;Crach;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56046;;Crach;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56047;;Crédin;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56047;;Crédin;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56047;;Crédin;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56051;;Cruguel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56051;;Cruguel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56051;;Cruguel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56052;;Damgan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56052;;Damgan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56052;;Damgan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56053;;Elven;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56053;;Elven;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56053;;Elven;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56053;;Elven;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56054;;Erdeven;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56054;;Erdeven;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56054;;Erdeven;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56054;;Erdeven;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56055;;Étel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56055;;Étel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56055;;Étel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56055;;Étel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56144;;Évellys;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56144;;Évellys;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56144;;Évellys;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56144;;Évellys;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56056;;Évriguet;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56056;;Évriguet;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56056;;Évriguet;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56058;;Férel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56058;;Férel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56058;;Férel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56102;;Forges de Lanouée;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56102;;Forges de Lanouée;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56102;;Forges de Lanouée;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56102;;Forges de Lanouée;GAZ;Gaz;optionnelle
+commune;56062;;Gâvres;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56062;;Gâvres;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56062;;Gâvres;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56063;;Gestel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56063;;Gestel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56065;;Gourhel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56065;;Gourhel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56065;;Gourhel;GAZ;Gaz;optionnelle
+commune;56066;;Gourin;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56066;;Gourin;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56066;;Gourin;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56066;;Gourin;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56067;;Grand-Champ;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56067;;Grand-Champ;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56067;;Grand-Champ;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56067;;Grand-Champ;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56069;;Groix;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56069;;Groix;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56069;;Groix;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56070;;Guégon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56070;;Guégon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56070;;Guégon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56070;;Guégon;GAZ;Gaz;optionnelle
+commune;56070;;Guégon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56071;;Guéhenno;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56071;;Guéhenno;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56071;;Guéhenno;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56071;;Guéhenno;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56072;;Gueltas;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56072;;Gueltas;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56073;;Guémené-sur-Scorff;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56073;;Guémené-sur-Scorff;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56073;;Guémené-sur-Scorff;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56073;;Guémené-sur-Scorff;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56074;;Guénin;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56074;;Guénin;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56074;;Guénin;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56075;;Guer;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56075;;Guer;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56075;;Guer;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56075;;Guer;GAZ;Gaz;optionnelle
+commune;56075;;Guer;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56076;;Guern;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56076;;Guern;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56076;;Guern;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56078;;Guidel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56078;;Guidel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56078;;Guidel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56078;;Guidel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56079;;Guillac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56079;;Guillac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56079;;Guillac;GAZ;Gaz;optionnelle
+commune;56080;;Guilliers;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56080;;Guilliers;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56080;;Guilliers;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56081;;Guiscriff;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56081;;Guiscriff;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56081;;Guiscriff;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56082;;Helléan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56082;;Helléan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56083;;Hennebont;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56083;;Hennebont;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56083;;Hennebont;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56085;;Hoedic;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56085;;Hoedic;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56085;;Hoedic;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56087;;Île-aux-Moines;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56087;;Île-aux-Moines;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56087;;Île-aux-Moines;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56087;;Île-aux-Moines;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56088;;Île-d'Arz;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56088;;Île-d'Arz;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56088;;Île-d'Arz;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56086;;Île-d'Houat;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56086;;Île-d'Houat;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56089;;Inguiniel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56089;;Inguiniel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56089;;Inguiniel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56089;;Inguiniel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56090;;Inzinzac-Lochrist;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56090;;Inzinzac-Lochrist;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56090;;Inzinzac-Lochrist;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56091;;Josselin;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56091;;Josselin;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56091;;Josselin;GAZ;Gaz;optionnelle
+commune;56091;;Josselin;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56092;;Kerfourn;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56092;;Kerfourn;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56093;;Kergrist;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56093;;Kergrist;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56264;;Kernascléden;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56264;;Kernascléden;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56264;;Kernascléden;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56264;;Kernascléden;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56094;;Kervignac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56094;;Kervignac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56094;;Kervignac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56039;;La Chapelle-Neuve;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56039;;La Chapelle-Neuve;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56039;;La Chapelle-Neuve;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56050;;La Croix-Helléan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56050;;La Croix-Helléan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56050;;La Croix-Helléan;GAZ;Gaz;optionnelle
+commune;56061;;La Gacilly;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56061;;La Gacilly;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56061;;La Gacilly;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56061;;La Gacilly;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56068;;La Grée-Saint-Laurent;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56068;;La Grée-Saint-Laurent;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56096;;Landaul;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56096;;Landaul;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56096;;Landaul;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56096;;Landaul;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56097;;Landévant;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56097;;Landévant;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56097;;Landévant;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56097;;Landévant;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56098;;Lanester;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56098;;Lanester;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56098;;Lanester;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56098;;Lanester;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56099;;Langoëlan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56099;;Langoëlan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56100;;Langonnet;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56100;;Langonnet;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56100;;Langonnet;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56100;;Langonnet;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56101;;Languidic;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56101;;Languidic;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56101;;Languidic;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56103;;Lantillac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56103;;Lantillac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56103;;Lantillac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56104;;Lanvaudan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56104;;Lanvaudan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56104;;Lanvaudan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56104;;Lanvaudan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56105;;Lanvénégen;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56105;;Lanvénégen;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56105;;Lanvénégen;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56106;;Larmor-Baden;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56106;;Larmor-Baden;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56106;;Larmor-Baden;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56106;;Larmor-Baden;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56107;;Larmor-Plage;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56107;;Larmor-Plage;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56107;;Larmor-Plage;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56195;;La Roche-Bernard;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56195;;La Roche-Bernard;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56195;;La Roche-Bernard;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56195;;La Roche-Bernard;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56108;;Larré;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56108;;Larré;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56257;;La Trinité-Porhoët;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56257;;La Trinité-Porhoët;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56257;;La Trinité-Porhoët;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56257;;La Trinité-Porhoët;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56258;;La Trinité-sur-Mer;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56258;;La Trinité-sur-Mer;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56258;;La Trinité-sur-Mer;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56258;;La Trinité-sur-Mer;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56259;;La Trinité-Surzur;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56259;;La Trinité-Surzur;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56259;;La Trinité-Surzur;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56109;;Lauzach;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56109;;Lauzach;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56109;;Lauzach;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56261;;La Vraie-Croix;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56261;;La Vraie-Croix;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56261;;La Vraie-Croix;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56261;;La Vraie-Croix;GAZ;Gaz;optionnelle
+commune;56261;;La Vraie-Croix;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56045;;Le Cours;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56045;;Le Cours;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56048;;Le Croisty;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56048;;Le Croisty;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56057;;Le Faouët;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56057;;Le Faouët;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56057;;Le Faouët;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56077;;Le Guerno;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56077;;Le Guerno;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56077;;Le Guerno;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56084;;Le Hézo;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56084;;Le Hézo;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56152;;Le Palais;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56152;;Le Palais;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56152;;Le Palais;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56152;;Le Palais;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56201;;Le Saint;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56201;;Le Saint;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56060;;Les Fougerêts;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56060;;Les Fougerêts;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56060;;Les Fougerêts;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56060;;Les Fougerêts;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56246;;Le Sourn;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56246;;Le Sourn;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56252;;Le Tour-du-Parc;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56252;;Le Tour-du-Parc;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56252;;Le Tour-du-Parc;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56110;;Lignol;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56110;;Lignol;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56110;;Lignol;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56110;;Lignol;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56111;;Limerzel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56111;;Limerzel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56111;;Limerzel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56111;;Limerzel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56112;;Lizio;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56112;;Lizio;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56112;;Lizio;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56113;;Locmalo;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56113;;Locmalo;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56113;;Locmalo;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56113;;Locmalo;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56114;;Locmaria;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56114;;Locmaria;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56114;;Locmaria;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56115;;Locmaria-Grand-Champ;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56115;;Locmaria-Grand-Champ;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56115;;Locmaria-Grand-Champ;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56116;;Locmariaquer;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56116;;Locmariaquer;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56116;;Locmariaquer;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56116;;Locmariaquer;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56117;;Locminé;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56117;;Locminé;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56117;;Locminé;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56117;;Locminé;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56118;;Locmiquélic;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56118;;Locmiquélic;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56118;;Locmiquélic;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56118;;Locmiquélic;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56119;;Locoal-Mendon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56119;;Locoal-Mendon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56119;;Locoal-Mendon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56119;;Locoal-Mendon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56120;;Locqueltas;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56120;;Locqueltas;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56120;;Locqueltas;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56121;;Lorient;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56121;;Lorient;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56122;;Loyat;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56122;;Loyat;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56122;;Loyat;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56123;;Malansac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56123;;Malansac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56123;;Malansac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56124;;Malestroit;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56124;;Malestroit;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56124;;Malestroit;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56124;;Malestroit;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56125;;Malguénac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56125;;Malguénac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56125;;Malguénac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56126;;Marzan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56126;;Marzan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56126;;Marzan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56127;;Mauron;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56127;;Mauron;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56127;;Mauron;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56127;;Mauron;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56128;;Melrand;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56128;;Melrand;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56128;;Melrand;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56129;;Ménéac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56129;;Ménéac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56129;;Ménéac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56130;;Merlevenez;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56130;;Merlevenez;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56130;;Merlevenez;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56131;;Meslan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56131;;Meslan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56131;;Meslan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56131;;Meslan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56132;;Meucon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56132;;Meucon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56132;;Meucon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56133;;Missiriac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56133;;Missiriac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56133;;Missiriac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56134;;Mohon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56134;;Mohon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56134;;Mohon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56134;;Mohon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56135;;Molac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56135;;Molac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56135;;Molac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56136;;Monteneuf;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56136;;Monteneuf;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56136;;Monteneuf;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56137;;Monterblanc;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56137;;Monterblanc;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56137;;Monterblanc;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56137;;Monterblanc;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56139;;Montertelot;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56139;;Montertelot;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56139;;Montertelot;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56140;;Moréac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56140;;Moréac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56140;;Moréac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56140;;Moréac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56141;;Moustoir-Ac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56141;;Moustoir-Ac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56141;;Moustoir-Ac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56141;;Moustoir-Ac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56143;;Muzillac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56143;;Muzillac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56143;;Muzillac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56143;;Muzillac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56145;;Néant-sur-Yvel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56145;;Néant-sur-Yvel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56145;;Néant-sur-Yvel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56146;;Neulliac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56146;;Neulliac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56147;;Nivillac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56147;;Nivillac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56147;;Nivillac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56147;;Nivillac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56148;;Nostang;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56148;;Nostang;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56148;;Nostang;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56149;;Noyal-Muzillac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56149;;Noyal-Muzillac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56149;;Noyal-Muzillac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56151;;Noyal-Pontivy;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56151;;Noyal-Pontivy;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56151;;Noyal-Pontivy;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56151;;Noyal-Pontivy;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56153;;Péaule;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56153;;Péaule;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56153;;Péaule;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56154;;Peillac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56154;;Peillac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56154;;Peillac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56154;;Peillac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56155;;Pénestin;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56155;;Pénestin;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56155;;Pénestin;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56155;;Pénestin;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56156;;Persquen;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56156;;Persquen;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56157;;Plaudren;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56157;;Plaudren;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56157;;Plaudren;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56157;;Plaudren;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56158;;Plescop;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56158;;Plescop;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56158;;Plescop;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56159;;Pleucadeuc;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56159;;Pleucadeuc;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56159;;Pleucadeuc;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56159;;Pleucadeuc;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56160;;Pleugriffet;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56160;;Pleugriffet;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56160;;Pleugriffet;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56161;;Ploemel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56161;;Ploemel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56161;;Ploemel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56161;;Ploemel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56162;;Ploemeur;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56162;;Ploemeur;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56162;;Ploemeur;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56163;;Ploërdut;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56163;;Ploërdut;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56163;;Ploërdut;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56164;;Ploeren;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56164;;Ploeren;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56164;;Ploeren;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56164;;Ploeren;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56165;;Ploërmel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56165;;Ploërmel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56165;;Ploërmel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56166;;Plouay;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56166;;Plouay;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56166;;Plouay;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56166;;Plouay;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56167;;Plougoumelen;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56167;;Plougoumelen;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56167;;Plougoumelen;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56167;;Plougoumelen;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56168;;Plouharnel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56168;;Plouharnel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56168;;Plouharnel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56168;;Plouharnel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56169;;Plouhinec;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56169;;Plouhinec;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56169;;Plouhinec;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56170;;Plouray;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56170;;Plouray;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56170;;Plouray;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56170;;Plouray;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56171;;Pluherlin;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56171;;Pluherlin;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56172;;Plumelec;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56172;;Plumelec;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56172;;Plumelec;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56172;;Plumelec;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56173;;Pluméliau-Bieuzy;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56173;;Pluméliau-Bieuzy;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56173;;Pluméliau-Bieuzy;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56173;;Pluméliau-Bieuzy;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56174;;Plumelin;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56174;;Plumelin;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56174;;Plumelin;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56174;;Plumelin;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56175;;Plumergat;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56175;;Plumergat;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56175;;Plumergat;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56176;;Pluneret;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56176;;Pluneret;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56176;;Pluneret;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56176;;Pluneret;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56177;;Pluvigner;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56177;;Pluvigner;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56177;;Pluvigner;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56178;;Pontivy;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56178;;Pontivy;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56178;;Pontivy;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56178;;Pontivy;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56179;;Pont-Scorff;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56179;;Pont-Scorff;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56179;;Pont-Scorff;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56180;;Porcaro;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56180;;Porcaro;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56180;;Porcaro;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56181;;Port-Louis;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56181;;Port-Louis;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56181;;Port-Louis;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56181;;Port-Louis;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56182;;Priziac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56182;;Priziac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56182;;Priziac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56182;;Priziac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56184;;Questembert;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56184;;Questembert;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56184;;Questembert;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56184;;Questembert;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56185;;Quéven;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56185;;Quéven;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56186;;Quiberon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56186;;Quiberon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56186;;Quiberon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56186;;Quiberon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56188;;Quistinic;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56188;;Quistinic;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56188;;Quistinic;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56189;;Radenac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56189;;Radenac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56189;;Radenac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56189;;Radenac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56190;;Réguiny;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56190;;Réguiny;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56190;;Réguiny;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56191;;Réminiac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56191;;Réminiac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56191;;Réminiac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56193;;Riantec;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56193;;Riantec;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56193;;Riantec;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56193;;Riantec;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56194;;Rieux;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56194;;Rieux;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56194;;Rieux;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56194;;Rieux;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56196;;Rochefort-en-Terre;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56196;;Rochefort-en-Terre;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56196;;Rochefort-en-Terre;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56196;;Rochefort-en-Terre;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56198;;Rohan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56198;;Rohan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56198;;Rohan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56198;;Rohan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56199;;Roudouallec;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56199;;Roudouallec;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56199;;Roudouallec;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56199;;Roudouallec;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56200;;Ruffiac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56200;;Ruffiac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56200;;Ruffiac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56200;;Ruffiac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56202;;Saint-Abraham;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56202;;Saint-Abraham;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56202;;Saint-Abraham;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56203;;Saint-Aignan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56203;;Saint-Aignan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56203;;Saint-Aignan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56204;;Saint-Allouestre;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56204;;Saint-Allouestre;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56204;;Saint-Allouestre;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56205;;Saint-Armel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56205;;Saint-Armel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56205;;Saint-Armel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56206;;Saint-Avé;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56206;;Saint-Avé;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56206;;Saint-Avé;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56207;;Saint-Barthélemy;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56207;;Saint-Barthélemy;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56207;;Saint-Barthélemy;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56208;;Saint-Brieuc-de-Mauron;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56208;;Saint-Brieuc-de-Mauron;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56208;;Saint-Brieuc-de-Mauron;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56210;;Saint-Caradec-Trégomel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56210;;Saint-Caradec-Trégomel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56211;;Saint-Congard;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56211;;Saint-Congard;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56211;;Saint-Congard;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56211;;Saint-Congard;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56212;;Saint-Dolay;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56212;;Saint-Dolay;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56212;;Saint-Dolay;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56212;;Saint-Dolay;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56263;;Sainte-Anne-d'Auray;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56263;;Sainte-Anne-d'Auray;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56263;;Sainte-Anne-d'Auray;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56263;;Sainte-Anne-d'Auray;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56209;;Sainte-Brigitte;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56209;;Sainte-Brigitte;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56209;;Sainte-Brigitte;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56220;;Sainte-Hélène;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56220;;Sainte-Hélène;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56220;;Sainte-Hélène;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56213;;Saint-Gérand-Croixanvec;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56213;;Saint-Gérand-Croixanvec;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56213;;Saint-Gérand-Croixanvec;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56213;;Saint-Gérand-Croixanvec;GAZ;Gaz;optionnelle
+commune;56213;;Saint-Gérand-Croixanvec;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56214;;Saint-Gildas-de-Rhuys;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56214;;Saint-Gildas-de-Rhuys;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56214;;Saint-Gildas-de-Rhuys;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56215;;Saint-Gonnery;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56215;;Saint-Gonnery;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56215;;Saint-Gonnery;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56215;;Saint-Gonnery;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56216;;Saint-Gorgon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56216;;Saint-Gorgon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56218;;Saint-Gravé;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56218;;Saint-Gravé;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56218;;Saint-Gravé;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56218;;Saint-Gravé;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56219;;Saint-Guyomard;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56219;;Saint-Guyomard;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56219;;Saint-Guyomard;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56221;;Saint-Jacut-les-Pins;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56221;;Saint-Jacut-les-Pins;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56221;;Saint-Jacut-les-Pins;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56222;;Saint-Jean-Brévelay;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56222;;Saint-Jean-Brévelay;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56222;;Saint-Jean-Brévelay;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56222;;Saint-Jean-Brévelay;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56223;;Saint-Jean-la-Poterie;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56223;;Saint-Jean-la-Poterie;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56224;;Saint-Laurent-sur-Oust;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56224;;Saint-Laurent-sur-Oust;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56224;;Saint-Laurent-sur-Oust;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56225;;Saint-Léry;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56225;;Saint-Léry;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56225;;Saint-Léry;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56226;;Saint-Malo-de-Beignon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56226;;Saint-Malo-de-Beignon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56226;;Saint-Malo-de-Beignon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56227;;Saint-Malo-des-Trois-Fontaines;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56227;;Saint-Malo-des-Trois-Fontaines;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56227;;Saint-Malo-des-Trois-Fontaines;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56228;;Saint-Marcel;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56228;;Saint-Marcel;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56228;;Saint-Marcel;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56228;;Saint-Marcel;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56229;;Saint-Martin-sur-Oust;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56229;;Saint-Martin-sur-Oust;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56229;;Saint-Martin-sur-Oust;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56230;;Saint-Nicolas-du-Tertre;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56230;;Saint-Nicolas-du-Tertre;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56231;;Saint-Nolff;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56231;;Saint-Nolff;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56231;;Saint-Nolff;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56231;;Saint-Nolff;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56232;;Saint-Perreux;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56232;;Saint-Perreux;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56232;;Saint-Perreux;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56232;;Saint-Perreux;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56233;;Saint-Philibert;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56233;;Saint-Philibert;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56233;;Saint-Philibert;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56233;;Saint-Philibert;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56234;;Saint-Pierre-Quiberon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56234;;Saint-Pierre-Quiberon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56234;;Saint-Pierre-Quiberon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56234;;Saint-Pierre-Quiberon;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56236;;Saint-Servant;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56236;;Saint-Servant;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56236;;Saint-Servant;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56237;;Saint-Thuriau;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56237;;Saint-Thuriau;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56238;;Saint-Tugdual;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56238;;Saint-Tugdual;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56238;;Saint-Tugdual;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56238;;Saint-Tugdual;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56239;;Saint-Vincent-sur-Oust;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56239;;Saint-Vincent-sur-Oust;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56239;;Saint-Vincent-sur-Oust;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56240;;Sarzeau;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56240;;Sarzeau;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56240;;Sarzeau;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56240;;Sarzeau;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56241;;Sauzon;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56241;;Sauzon;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56241;;Sauzon;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56242;;Séglien;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56242;;Séglien;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56243;;Séné;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56243;;Séné;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56243;;Séné;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56244;;Sérent;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56244;;Sérent;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56244;;Sérent;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56244;;Sérent;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56245;;Silfiac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56245;;Silfiac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56247;;Sulniac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56247;;Sulniac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56247;;Sulniac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56247;;Sulniac;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56248;;Surzur;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56248;;Surzur;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56248;;Surzur;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56248;;Surzur;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56249;;Taupont;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56249;;Taupont;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56250;;Théhillac;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56250;;Théhillac;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56250;;Théhillac;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56251;;Theix-Noyalo;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56251;;Theix-Noyalo;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56251;;Theix-Noyalo;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56251;;Theix-Noyalo;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56253;;Tréal;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56253;;Tréal;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56253;;Tréal;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56254;;Trédion;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56254;;Trédion;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56254;;Trédion;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56254;;Trédion;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56255;;Treffléan;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56255;;Treffléan;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56255;;Treffléan;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56255;;Treffléan;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+commune;56256;;Tréhorenteuc;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56256;;Tréhorenteuc;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56197;;Val-d'Oust;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56197;;Val-d'Oust;EP_MAINT;Maintenance éclairage public;optionnelle
+commune;56197;;Val-d'Oust;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+commune;56260;;Vannes;AODE;Autorité organisatrice de la distribution publique d’électricité (AODE);obligatoire
+commune;56260;;Vannes;IRVE;Infrastructures de charge pour les véhicules électriques et hybrides;optionnelle
+intercommunalité;;200027027;Arc Sud Bretagne;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200027027;Arc Sud Bretagne;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;200043123;Auray Quiberon Terre Atlantique;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200043123;Auray Quiberon Terre Atlantique;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;200096675;Baud Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200096675;Baud Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;245600465;Belle-Île-en-Mer Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;245600440;Blavet Bellevue Océan Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;245600440;Blavet Bellevue Océan Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;200096683;Centre Morbihan Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200096683;Centre Morbihan Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;200066785;De l’Oust à Brocéliande Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200066785;De l’Oust à Brocéliande Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;200067932;Golfe du Morbihan Vannes Agglomération;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200067932;Golfe du Morbihan Vannes Agglomération;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;200042174;Lorient Agglomération;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200042174;Lorient Agglomération;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;200066777;Ploërmel Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;200066777;Ploërmel Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;245614433;Pontivy Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;245614433;Pontivy Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;245614383;Questembert Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;245614383;Questembert Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle
+intercommunalité;;245614417;Roi Morvan Communauté;EP_MAINT;Maintenance éclairage public;optionnelle
+intercommunalité;;245614417;Roi Morvan Communauté;EP_TRAVAUX;Maîtrise d'ouvrage travaux éclairage public;optionnelle

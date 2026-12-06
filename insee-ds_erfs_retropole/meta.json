@@ -1,0 +1,18 @@
+{
+  "source": "insee",
+  "dataset_id": "insee:DS_ERFS_RETROPOLE",
+  "title": "Indicateurs de pauvreté et de niveau de vie de 1996 à 2024 (données rétropolées)",
+  "page": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ERFS_RETROPOLE",
+  "organization": "Insee",
+  "description": "Le jeu de données comporte des indicateurs de niveau de vie (distribution du niveau de vie), d'inégalités (ratio interdécile, indice de Gini, ...) et de pauvreté (taux de pauvreté, seuil de pauvreté, ...). Les indicateurs sont disponibles uniquement pour la France métropolitaine.\nIl regroupe les indicateurs de l'insee première 2117 (Niveau de vie et pauvreté en 2024) : https://www.insee.fr/fr/statistiques/9019316.\n\nListe des indicateurs disponibles de 1996 à 2024 :\n\n- Déciles du niveau de vie (du 1er au 9ème)\n- Rapports interdéciles (D9/D1, D9/D5 et D5/D1) du niveau de vie\n- Indice de Gini\n- Part des masses de niveau de vie (S20_SL, S40_SL, S80_SL, S90_SL)\n- Ratio des masses de niveau de vie (S80S20_SL, S90S40_SL, S90S50_SL)\n- Nombre de personnes pauvres\n- Taux de pauvreté\n- Seuil de pauvreté\n- Niveau de vie médian des personnes pauvres\n- Intensité de la pauvreté\n- Il n'y a pas de rupture de série, les données ont été rétropolées.\n\nListe des indicateurs disponibles uniquement pour 2023 et 2024 :\n\n- Répartition de la population, niveau de vie médian, nombre de personnes pauvres et taux de pauvreté croisés avec le statut d'activité, la composition du ménage et le niveau de densité de commune.\n\nLe jeu de données comporte des indicateurs avant et après redistribution.\nQuand le code d'un indicateur a le suffixe \"_BR\", cela signifie que c'est avant redistribution (par exemple D1_SL_BR).\nQuand il n'y a pas de suffixe \"_BR\", c'est un indicateur après redistribution (par exemple D1_SL",
+  "resource_title": "DS_ERFS_RETROPOLE",
+  "resource_url": "https://api.insee.fr/melodi/file/DS_ERFS_RETROPOLE/DS_ERFS_RETROPOLE_CSV_FR",
+  "last_modified": "2026-07-30T17:56:21.005047728",
+  "license": "Licence ouverte Etalab",
+  "num_observations": 1441,
+  "origin": "theme",
+  "label": "Territoires",
+  "query": "Territoires",
+  "news": [],
+  "lecture": "CSV séparé par « ; ». Valeur = OBS_VALUE. Les colonnes contiennent des codes : leurs libellés sont dans labels.csv (COD_VAR/LIB_VAR pour les colonnes, COD_MOD/LIB_MOD pour les valeurs)."
+}

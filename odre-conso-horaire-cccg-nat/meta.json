@@ -1,0 +1,28 @@
+{
+  "source": "odre",
+  "dataset_id": "odre:conso-horaire-cccg-nat",
+  "title": "Consommation quotidienne de gaz des Centrales à Cycle Combiné Gaz",
+  "page": "https://odre.opendatasoft.com/explore/dataset/conso-horaire-cccg-nat/",
+  "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+  "description": "Ce jeu de données présente les consommations journalières et horaires de gaz (MWh) de l'ensemble des Centrales à Cycle Combiné Gaz raccordées au réseau de transport de NaTran,. Les données sont des mesures brutes de quantités livrées de gaz aux points de livraison industriels de type CCCG.",
+  "resource_title": "Consommation quotidienne de gaz des Centrales à Cycle Combiné Gaz",
+  "resource_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/conso-horaire-cccg-nat/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-06T15:56:05+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "mesure",
+  "query": "mesure",
+  "news": [
+    {
+      "title": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+      "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Israël : Eisenkot annonce être en mesure de former un « gouvernement d’urgence » minoritaire",
+      "link": "https://www.20minutes.fr/monde/4268174-20261206-israel-eisenkot-annonce-etre-mesure-former-gouvernement-urgence-minoritaire?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,28 @@
+{
+  "source": "drees",
+  "dataset_id": "drees:596_enfance-et-jeunesse-en-danger",
+  "title": "ISD - Protection de l'enfance",
+  "page": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/596_enfance-et-jeunesse-en-danger/",
+  "organization": "DREES",
+  "description": "Les indicateurs sociaux départementaux (ISD) constituent le socle commun d’un système d’information partagé entre échelons nationaux et départementaux dans les principaux domaines de l’action sociale départementale. L’aide sociale à l’enfance recouvre deux formes principales : les mesures éducatives et les mesures de placement, majoritairement décidées par l’autorité judiciaire. D’autres aides sont mises en œuvre par les départements, encore difficiles à dénombrer au niveau national : des aides financières, des mesures d’accompagnement social ou budgétaire, ou encore des actions collectives. Plus d'informations sur les ISD est disponible sur la page dédiée : https://drees.solidarites-sante.gouv.fr/sources-outils-et-enquetes/les-indicateurs-sociaux-departementaux Attention, informations importantes : A compter de mai 2026, le format de diffusion des ISD évolue : les fichiers Excel sont remplacés par des formats ouverts, aisément réutilisables et exploitables par un système de traitement automatisé. Les archives des fichiers Excel demeurent accessibles en pièce jointe ci dessous. Une documentation ainsi qu'un tutoriel de prise en main du tableau interactif accompagnent également cette diffusion. Pour tout question ou remarque sur la diffusion des ISD : drees-vilas@sante.gouv.fr",
+  "resource_title": "ISD - Protection de l'enfance",
+  "resource_url": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/596_enfance-et-jeunesse-en-danger/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-10-06T09:04:28.307000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "mesure",
+  "query": "mesure",
+  "news": [
+    {
+      "title": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+      "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Israël : Eisenkot annonce être en mesure de former un « gouvernement d’urgence » minoritaire",
+      "link": "https://www.20minutes.fr/monde/4268174-20261206-israel-eisenkot-annonce-etre-mesure-former-gouvernement-urgence-minoritaire?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

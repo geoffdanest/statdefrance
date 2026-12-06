@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "637cedbc6cd20556c9cc06d8",
+  "title": "Liste de l'ensemble des équipements sportifs et de loisirs situés sur le territoire de Grand Paris Sud Est Avenir",
+  "page": "https://www.data.gouv.fr/datasets/liste-de-lensemble-des-equipements-sportifs-et-de-loisirs-situes-sur-le-territoire-de-grand-paris-sud-est-avenir",
+  "organization": "Grand Paris Sud Est Avenir",
+  "description": "Ce jeu de données recense l'ensemble des équipements sportifs et de loisirs du territoire GPSEA. Il est composé de : complexe sportif en espace intérieur et/ou extérieur, bassin de natation, court de tennis, gymnase, équipement d'athlétisme, équipement équestre, terrain de grands jeux, salle de danse, salle de combat, salle ou terrain spécialisé (pétanque), pas de tir, cyclisme, skatepark et vélo freestyle, salle des fêtes (polyvalente).\nPour chaque équipement, il précise l’adresse, les coordonnées géographiques, le nom, le type et le code de l’équipement public.",
+  "resource_title": "gpsea-equipement-sport-loisirs.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/liste-de-lensemble-des-equipement-sportif-et-de-loisirs-de-grand-paris-sud-est-avenir/20221122-164209/gpsea-equipement-sport-loisirs.csv",
+  "last_modified": "2024-01-20T07:03:55.704000+00:00",
+  "license": "notspecified",
+  "origin": "theme",
+  "label": "Sport",
+  "query": "équipements sportifs",
+  "news": []
+}

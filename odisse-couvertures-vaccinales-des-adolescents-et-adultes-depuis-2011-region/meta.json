@@ -1,0 +1,33 @@
+{
+  "source": "odisse",
+  "dataset_id": "odisse:couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region",
+  "title": "Couvertures vaccinales des adolescents et adultes depuis 2011 (Région)",
+  "page": "https://odisse.santepubliquefrance.fr/explore/dataset/couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region/",
+  "organization": "Santé publique France",
+  "description": "Les couvertures vaccinales des adolescents et des adultes sont estimées à partir des données individuelles de remboursement de vaccins issues du DCIR (Datamart de Consommations Inter-Régimes), qui regroupe les remboursements de soins par l’Assurance Maladie. Cette source de données permet un suivi réactif et régulier de la couverture vaccinale. Précisions : · Ces estimations reposent sur la proportion de personnes ayant fait l’objet d’un remboursement pour un vaccin. Toutefois, elles présentent certaines limites, en particulier car certaines vaccinations ne donnent pas lieu à un remboursement et ne sont donc pas enregistrées dans cette base de données. Cela peut être le cas, par exemple, des vaccinations réalisées en milieu professionnel, en établissement de santé ou lors de campagnes spécifiques au cours desquelles les vaccins peuvent être fournis gratuitement. Les couvertures vaccinales sont donc susceptibles d’être sous-estimées. Elles ne sont pas présentées dans les départements où le DCIR ne permet pas d’estimations fiables. Par ailleurs, à Mayotte, la forte proportion de personnes non affiliées à un régime d’Assurance Maladie ne permet pas d’obtenir des estimations fiables pour ce territoire. · Les couvertures vaccinales contre le HPV (papillomavirus humain), recommandées pour les jeunes filles depuis 2007 et estimées depuis 2011 et pour les jeunes garçons depuis 2021, année à partir de laquelle la vaccination leur a été recommandée. · La vaccination contre les méningoc",
+  "resource_title": "Couvertures vaccinales des adolescents et adultes depuis 2011 (Région)",
+  "resource_url": "https://odisse.santepubliquefrance.fr/api/explore/v2.1/catalog/datasets/couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-10-08T12:21:59+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "campagne",
+  "query": "campagne",
+  "news": [
+    {
+      "title": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+      "link": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"La confiance a été brisée\" : Philippe Diallo lance sa campagne pour la présidence de la Fifa devant les pays membres de l'UEFA",
+      "link": "https://www.franceinfo.fr/sports/foot/la-confiance-a-ete-brisee-philippe-diallo-lance-sa-campagne-pour-la-presidence-de-la-fifa-devant-les-pays-membres-de-l-uefa_8317269.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+      "link": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

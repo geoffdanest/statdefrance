@@ -1,0 +1,33 @@
+{
+  "source": "odre",
+  "dataset_id": "odre:consommation-nationale-horaire-de-gaz-donnees-provisoires-grtgaz-terega-v2",
+  "title": "Consommation horaire provisoire de gaz des clients industriels raccordés sur le réseau de transport de gaz",
+  "page": "https://odre.opendatasoft.com/explore/dataset/consommation-nationale-horaire-de-gaz-donnees-provisoires-grtgaz-terega-v2/",
+  "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+  "description": "Ce jeu de données présente les valeurs provisoires des consommations de gaz à la maille nationale à un pas de temps horaire (en MWh PCS 0°C), c'est-à-dire des valeurs relevées au cours du mois sans traitement particulier. Ce jeu de données concerne uniquement les consommations des clients industriels raccordés au réseau de transport de NaTran et Teréga. Ces données sont élaborées à partir des équipements de comptage. Cela signifie que le nombre de points de livraison est construit sur le nombre de point de comptage utilisé pour la remontée des consommations de gaz. Ce jeu de données est publié conformément à l'article D 111-66 du code de l'énergie et en application de l'arrêté du 29 décembre 2017 (Loi pour une République Numérique).",
+  "resource_title": "Consommation horaire provisoire de gaz des clients industriels raccordés sur le réseau de transport de gaz",
+  "resource_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/consommation-nationale-horaire-de-gaz-donnees-provisoires-grtgaz-terega-v2/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-06T21:00:32+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "équipe",
+  "query": "équipe",
+  "news": [
+    {
+      "title": "La Pologne ou l'Irlande en qualifications à l'Euro-2028 pour l'équipe de France",
+      "link": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L'ex-sélectionneur des Bleus Didier Deschamps nommé commandeur de l'ordre national du mérite pour ses \"40 ans de services\" en équipe de France",
+      "link": "https://www.franceinfo.fr/sports/foot/didier-deschamps/l-ex-selectionneur-des-bleus-didier-deschamps-nomme-commandeur-de-l-ordre-national-du-merite-pour-ses-40-ans-de-services-en-equipe-de-france_8317179.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Rugby : Tibo InShape dans l’équipe de France des influenceurs face à l’Afrique du Sud pour le « Crunch Creator »",
+      "link": "https://www.20minutes.fr/sport/rugby/4268165-20261206-rugby-tibo-inshape-equipe-france-influenceurs-face-afrique-sud-crunch-creator?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

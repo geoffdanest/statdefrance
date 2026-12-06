@@ -1,0 +1,18 @@
+{
+  "source": "insee",
+  "dataset_id": "insee:DS_TICM_PRATIQUES",
+  "title": "Pratiques en ligne des personnes ",
+  "page": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_TICM_PRATIQUES",
+  "organization": "Insee",
+  "description": "Données annuelles sur les pratiques en ligne des personnes dont l'usage d'internet, la consultation d'un compte bancaire en ligne, les posts sur les réseaux sociaux, l'achat ou la vente en ligne, l'utilisation de l'IA et la sécurité numérique.",
+  "resource_title": "DS_TICM_PRATIQUES",
+  "resource_url": "https://api.insee.fr/melodi/file/DS_TICM_PRATIQUES/DS_TICM_PRATIQUES_CSV_FR",
+  "last_modified": "2026-12-01T11:54:57.053475477",
+  "license": "Licence ouverte Etalab",
+  "num_observations": 21888,
+  "origin": "theme",
+  "label": "Récents",
+  "query": "Récents",
+  "news": [],
+  "lecture": "CSV séparé par « ; ». Valeur = OBS_VALUE. Les colonnes contiennent des codes : leurs libellés sont dans labels.csv (COD_VAR/LIB_VAR pour les colonnes, COD_MOD/LIB_MOD pour les valeurs)."
+}

@@ -1,0 +1,17 @@
+{
+  "source": "sncf",
+  "dataset_id": "sncf:frequentation-gares-archive",
+  "title": "Fréquentation en gares 2015 – 2024 [Archive]",
+  "page": "https://ressources.data.sncf.com/explore/dataset/frequentation-gares-archive/",
+  "organization": "SNCF",
+  "description": "Ce jeu de données n’est plus mis à jour. À partir de 2025, un changement de sources et de méthode de calcul a conduit à la publication d’un jeu de données distinct. Les données historiques 2015–2024 ne sont pas directement comparables aux nouvelles donnée s . Le nouveau jeu de données est disponible ici : Dernier jeu de données Ce jeu de données représente la fréquentation annuelle de l’ensemble des 3000 gares voyageurs de 2015 à 2024. Ces informations sont issues d’une part, des données de billetique pour le trafic national et régional hors Ile-de-France et d’autre part, d’une extrapolation pour le trafic régional Ile-de-France à partir des comptages effectués tous les 3 à 4 ans et publiés par ailleurs en Open Data. A noter, pour les gares n’ayant pas bénéficié de comptage du trafic régional Ile-de-France depuis 2020 en raison de la crise sanitaire, la fréquentation est calculée en relatif par rapport aux évolutions des validations en gare. Une estimation de la proportion de non voyageurs est réalisée à partir des enquêtes en gare. En l’absence d’enquête, un taux par défaut est défini (20% pour les gares a et b hors Ile-de-France et 0% pour les gares b Ile-de-France et c). Ce jeu de données n'est pas exhaustif et ne prend pas en compte les billets vendus par des tiers. La méthodologie de calcul se précise année après année avec une reprise de l'historique pouvant expliquer des variations dans les données publiées d'une année sur l'autre. Pour toute question, vous pouvez nous",
+  "resource_title": "Fréquentation en gares 2015 – 2024 [Archive]",
+  "resource_url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/frequentation-gares-archive/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2025-07-03T14:13:00+00:00",
+  "license": "Licence ouverte",
+  "origin": "theme",
+  "label": "Transports",
+  "query": "fréquentation gares",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

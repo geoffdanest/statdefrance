@@ -1,0 +1,33 @@
+{
+  "source": "sncf",
+  "dataset_id": "sncf:gares-equipees-du-wifi",
+  "title": "Gares équipées du Wi-Fi",
+  "page": "https://ressources.data.sncf.com/explore/dataset/gares-equipees-du-wifi/",
+  "organization": "SNCF",
+  "description": "Liste des gares équipées en Wi-Fi clients.",
+  "resource_title": "Gares équipées du Wi-Fi",
+  "resource_url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/gares-equipees-du-wifi/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-06T03:30:07+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "équipe",
+  "query": "équipe",
+  "news": [
+    {
+      "title": "La Pologne ou l'Irlande en qualifications à l'Euro-2028 pour l'équipe de France",
+      "link": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L'ex-sélectionneur des Bleus Didier Deschamps nommé commandeur de l'ordre national du mérite pour ses \"40 ans de services\" en équipe de France",
+      "link": "https://www.franceinfo.fr/sports/foot/didier-deschamps/l-ex-selectionneur-des-bleus-didier-deschamps-nomme-commandeur-de-l-ordre-national-du-merite-pour-ses-40-ans-de-services-en-equipe-de-france_8317179.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Rugby : Tibo InShape dans l’équipe de France des influenceurs face à l’Afrique du Sud pour le « Crunch Creator »",
+      "link": "https://www.20minutes.fr/sport/rugby/4268165-20261206-rugby-tibo-inshape-equipe-france-influenceurs-face-afrique-sud-crunch-creator?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

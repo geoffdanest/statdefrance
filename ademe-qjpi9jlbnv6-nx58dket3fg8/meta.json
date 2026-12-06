@@ -1,0 +1,33 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:qjpi9jlbnv6-nx58dket3fg8",
+  "title": "PAC - Campagne de mesures - Air-Air",
+  "page": "https://data.ademe.fr/datasets/qjpi9jlbnv6-nx58dket3fg8",
+  "organization": "ADEME",
+  "description": "Ces données sont issues d'un comparaison des signatures Linky de 88 ménages ayant changé leurs radiateurs électriques pour des PAC air/air en isolant les consommations de chauffage. [L'étude complète est disponible ici](https://librairie.ademe.fr/batiment/8595-etude-sur-les-consommations-des-pac-air-air.html#product-presentation) Le jeux de données présenté propose l'ensemble des mesures réalisée dans le cadre de la campagne de mesure **pour un logement** (logement n°0019). Au regard du pas de temps défini pour cette campagne (journée), nous avons décidé de vous proposer les données complètes (pour toute la durée de la campagne et pour les 89 logements) sous la forme d'un [fichier compressé disponible ici](https://data.ademe.fr/data-fair/api/v1/datasets/qjpi9jlbnv6-nx58dket3fg8/metadata-attachments/PAC%20-%20Campagne%20RR.zip). Nous vous proposons également la documentation suivante : * [Le questionnaire de candidature à la campagne de mesures](https://data.ademe.fr/data-fair/api/v1/datasets/qjpi9jlbnv6-nx58dket3fg8/metadata-attachments/PAC%20Air%20Air%20Candidats_questionnaires.xlsx)",
+  "resource_title": "PAC - Campagne de mesures - Air-Air",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/qjpi9jlbnv6-nx58dket3fg8/lines?format=csv&size=10000",
+  "last_modified": "2026-03-25T09:39:49.856Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "campagne",
+  "query": "campagne",
+  "news": [
+    {
+      "title": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+      "link": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"La confiance a été brisée\" : Philippe Diallo lance sa campagne pour la présidence de la Fifa devant les pays membres de l'UEFA",
+      "link": "https://www.franceinfo.fr/sports/foot/la-confiance-a-ete-brisee-philippe-diallo-lance-sa-campagne-pour-la-presidence-de-la-fifa-devant-les-pays-membres-de-l-uefa_8317269.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+      "link": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,28 @@
+{
+  "source": "odre",
+  "dataset_id": "odre:rejets-sf6-par-annee-et-par-type-de-rejets",
+  "title": "Rejets SF6 de RTE par année et par type de rejets",
+  "page": "https://odre.opendatasoft.com/explore/dataset/rejets-sf6-par-annee-et-par-type-de-rejets/",
+  "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+  "description": "Le SF6 est un gaz de synthèse utilisé par l’industrie électrique comme isolant, en particulier dans les postes sous enveloppe métallique (PSEM), car il permet une grande compacité, ainsi que dans les disjoncteurs aériens. Puissant gaz à effet de serre, son pouvoir de réchauffement est 23500 fois celui du CO 2 . Les rejets de SF6 peuvent être dus aux fuites accidentelles sur les appareils, au vieillissement des installations, aux opérations de maintenance ou à la dépose des matériels en fin de vie. Ce jeu de données présente les données annuelles depuis 2014 des rejets de SF6 en tonnes et en équivalent CO 2 par type de rejets (avarie matérielle, disjoncteurs en exploitation, PSEM en exploitation, interventions d’entretien). Pour plus de détails, vous pouvez vous rendre sur site institutionnel de RTE : RG 2023",
+  "resource_title": "Rejets SF6 de RTE par année et par type de rejets",
+  "resource_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/rejets-sf6-par-annee-et-par-type-de-rejets/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-05-18T08:51:45+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "réchauffement",
+  "query": "réchauffement",
+  "news": [
+    {
+      "title": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"On a ouvert le frigo de la Terre\" : Jean-Louis Etienne raconte ses quarante ans d'exploration et son inquiétude face au réchauffement climatique",
+      "link": "https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,27 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "6569b27598256cc583c917a7",
+  "title": "Données changement climatique - SIM quotidienne",
+  "page": "https://www.data.gouv.fr/datasets/donnees-changement-climatique-sim-quotidienne",
+  "organization": "Météo-France",
+  "description": "### Présentation\n\nDonnées quotidiennes du modèle de simulation des schémas de surface (Safran - Isba).\nParamètres atmosphériques de surface et bilans des sols en points de grille issus de l'analyse de modèle simulant les flux d’eau et d’énergie à la surface terrestre.\n\n### Informations techniques\n\n* Les données sont proposées en téléchargement, par périodes de 1 an, pour la métropole, au format csv compressé\n\n* L'ensemble des paramètres météos est fourni pour l'ensemble des points de la grille Safran.\n\n* La résolution est de 0.072° (environ 8km)\n\n* La mise à jour des fichiers est bimensuelle pour les quatre dernières années et quotidienne pour sur 60 jours glissants.\n\nVous trouverez de plus amples informations au sujet de ces données directement depuis notre portail documentaire de référence [via le lien suivant](https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/621510657/Donn+es+climatologiques#%F0%9F%8C%A7%EF%B8%8F--Donn%C3%A9es-SIM).\n",
+  "resource_title": "coordonnees_grille_safran_lambert-2-etendu.csv",
+  "resource_url": "https://meteofrance.s3.sbg.io.cloud.ovh.net/data/REF_CC/SIM/coordonnees_grille_safran_lambert-2-etendu.csv",
+  "last_modified": "2026-08-04T07:32:45+00:00",
+  "license": "lov2",
+  "origin": "actu",
+  "label": "climatique",
+  "query": "climatique",
+  "news": [
+    {
+      "title": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"On a ouvert le frigo de la Terre\" : Jean-Louis Etienne raconte ses quarante ans d'exploration et son inquiétude face au réchauffement climatique",
+      "link": "https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ]
+}

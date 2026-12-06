@@ -1,0 +1,33 @@
+{
+  "source": "education",
+  "dataset_id": "education:recensement-operation-cactus",
+  "title": "Recensement Opération Cactus",
+  "page": "https://data.education.gouv.fr/explore/dataset/recensement-operation-cactus/",
+  "organization": "Ministère de l'Éducation nationale",
+  "description": "Chaque ligne représente une opération de sensibilisation Cactus effectuée au sein d'un établissement de l'Education Nationale. Source des données : Grist . L’opération Cactus vise à sensibiliser les élèves aux risques numériques par une action nationale d'hameçonnage (phishing) pédagogique. Cette campagne a été mise en place en réponse à une série d'attaques malveillantes ayant ciblé les ENT des établissements scolaires qui ont perturbé les enseignements. Cette année, elle a eu lieu du 19 au 21 mars 2025.",
+  "resource_title": "Recensement Opération Cactus",
+  "resource_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/recensement-operation-cactus/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-11-30T23:00:09.857000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "campagne",
+  "query": "campagne",
+  "news": [
+    {
+      "title": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+      "link": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"La confiance a été brisée\" : Philippe Diallo lance sa campagne pour la présidence de la Fifa devant les pays membres de l'UEFA",
+      "link": "https://www.franceinfo.fr/sports/foot/la-confiance-a-ete-brisee-philippe-diallo-lance-sa-campagne-pour-la-presidence-de-la-fifa-devant-les-pays-membres-de-l-uefa_8317269.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+      "link": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,28 @@
+{
+  "source": "odisse",
+  "dataset_id": "odisse:antibiotiques-consommation-en-medecine-de-ville-departement",
+  "title": "Antibiotiques : Consommation en médecine de ville (Département)",
+  "page": "https://odisse.santepubliquefrance.fr/explore/dataset/antibiotiques-consommation-en-medecine-de-ville-departement/",
+  "organization": "Santé publique France",
+  "description": "La consommation d'antibiotiques est mesurée en doses définies journalières (DDJ), fixées par l’OMS comme la posologie de référence pour un adulte de 70 kg, en fonction de l’indication principale de chaque molécule. Les indicateurs sont établis à partir des données de remboursements d’antibiotiques de l’Assurance maladie, accessibles via le SNDS, et rapportés à 1000 habitants par jour, en utilisant les estimations localisées de population et les données de recensement fournies par l’Insee. Le jeu de données, disponible chaque année depuis 2022, inclut la consommation des résidents d’Ehpad sans pharmacie interne et les prescriptions hospitalières délivrées en ville. Le nombre de boîtes remboursées est converti en DDJ en fonction du dosage en substance active et du nombre d’unités par boîte. Précisions : Les données concernant les enfants de moins de 15 ans sont sous-estimées, car les DDJ sont basées sur des posologies adultes, généralement plus élevées. Cette consommation ne doit pas être comparée à celle des adultes, mais les tendances d’évolution sont intéressantes à suivre. La répartition des consommations en Corse est partiellement imprécise en raison d’une ventilation parfois incorrecte entre les deux départements. Les chiffres nationaux incluent la France métropolitaine et les DROM (hors Mayotte). Les DDJ, harmonisées depuis 2021, ne reflètent pas nécessairement la posologie recommandée par les AMM ni la posologie effective. Comme une ordonnance peut inclure plusieurs ant",
+  "resource_title": "Antibiotiques : Consommation en médecine de ville (Département)",
+  "resource_url": "https://odisse.santepubliquefrance.fr/api/explore/v2.1/catalog/datasets/antibiotiques-consommation-en-medecine-de-ville-departement/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-11-26T10:07:03+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "mesure",
+  "query": "mesure",
+  "news": [
+    {
+      "title": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+      "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Israël : Eisenkot annonce être en mesure de former un « gouvernement d’urgence » minoritaire",
+      "link": "https://www.20minutes.fr/monde/4268174-20261206-israel-eisenkot-annonce-etre-mesure-former-gouvernement-urgence-minoritaire?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

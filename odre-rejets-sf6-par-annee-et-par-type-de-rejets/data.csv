@@ -1,0 +1,64 @@
+﻿annee;type_de_rejet;rejets_en_tonnes_de_sf6;rejets_en_t_eq_co2;facteur_d_emission_t_eq_co2_tsf6
+2025;Rejets lors d'interventions d'entretien;0.31;7812;25200
+2025;Rejets lors d'avarie matérielle;0.43;10836;25200
+2025;Rejets de disjoncteurs en exploitation;0.53;13356;25200
+2025;Rejets de PSEM en exploitation;2.35;59220;25200
+2025;Rejets de TdC en exploitation;0.09;2268;25200
+2024;Rejets de disjoncteurs en exploitation;0.6;15120;25200
+2024;Rejets de TdC en exploitation;0.12;3024;25200
+2024;Rejets lors d'avarie matérielle;0.15;3780;25200
+2024;Rejets de PSEM en exploitation;2.13;53676;25200
+2024;Rejets lors d'interventions d'entretien;0.25;6300;25200
+2023;Rejets lors d'avarie matérielle;0.49;11907;24300
+2023;Rejets de disjoncteurs en exploitation;0.68;16524;24300
+2023;Rejets de PSEM en exploitation;2.29;55647;24300
+2023;Rejets de TdC en exploitation;0.09;2187;24300
+2023;Rejets lors d'interventions d'entretien;0.33;8019;24300
+2022;Rejets lors d'avarie matérielle;0.26;6110;23500
+2022;Rejets de disjoncteurs en exploitation;0.71;16685;23500
+2022;Rejets de PSEM en exploitation;2.55;59925;23500
+2022;Rejets lors d'interventions d'entretien;0.3;7050;23500
+2021;Rejets de PSEM en exploitation;3.09;72615;23500
+2021;Rejets lors d'interventions d'entretien;0.37;8695;23500
+2021;Rejets lors d'avarie matérielle;0.39;9165;23500
+2021;Rejets de disjoncteurs en exploitation;0.77;18095;23500
+2020;Rejets lors d'interventions d'entretien;0.29;6815;23500
+2020;Rejets de PSEM en exploitation;3.23;75905;23500
+2020;Rejets lors d'avarie matérielle;0.64;15040;23500
+2020;Rejets de disjoncteurs en exploitation;0.93;21855;23500
+2019;Rejets lors d'avarie matérielle;0.196;4606;23500
+2019;Rejets de disjoncteurs en exploitation;0.961;22584;23501
+2019;Rejets de PSEM en exploitation;3.358;78913;23500
+2019;Rejets lors d'interventions d'entretien;0.37;8695;23500
+2018;Rejets de PSEM en exploitation;4.02;94470;23500
+2018;Rejets de disjoncteurs en exploitation;1.02;23970;23500
+2018;Rejets lors d'avarie matérielle;0.53;12455;23500
+2018;Rejets lors d'interventions d'entretien;0.32;7520;23500
+2017;Rejets lors d'interventions d'entretien;0.36;8460;23500
+2017;Rejets de disjoncteurs en exploitation;0.98;23030;23500
+2017;Rejets lors d'avarie matérielle;0.2;4700;23500
+2017;Rejets de PSEM en exploitation;4.22;99170;23500
+2016;Rejets lors d'avarie matérielle;0.49;11515;23500
+2016;Rejets de disjoncteurs en exploitation;1.07;25145;23500
+2016;Rejets de PSEM en exploitation;4.4;103400;23500
+2016;Rejets lors d'interventions d'entretien;0.44;10340;23500
+2015;Rejets lors d'avarie matérielle;0.37;8695;23500
+2015;Rejets de PSEM en exploitation;3.92;92120;23500
+2015;Rejets lors d'interventions d'entretien;0.52;12220;23500
+2015;Rejets de disjoncteurs en exploitation;1.03;24205;23500
+2014;Rejets lors d'avarie matérielle;0.0;0;
+2014;Rejets de disjoncteurs en exploitation;0.95;22325;23500
+2014;Rejets de PSEM en exploitation;3.7;86950;23500
+2014;Rejets lors d'interventions d'entretien;0.25;5875;23500
+2013;Rejets de PSEM en exploitation;4.0;94000;23500
+2013;Rejets lors d'interventions d'entretien;0.4;9400;23500
+2013;Rejets lors d'avarie matérielle;0.4;9400;23500
+2013;Rejets de disjoncteurs en exploitation;1.2;28200;23500
+2012;Rejets de disjoncteurs en exploitation;1.04;24440;23500
+2012;Rejets lors d'interventions d'entretien;0.8;18800;23500
+2012;Rejets lors d'avarie matérielle;0.4;9400;23500
+2012;Rejets de PSEM en exploitation;3.9;91650;23500
+2011;Rejets de disjoncteurs en exploitation;1.04;24440;23500
+2011;Rejets lors d'interventions d'entretien;0.93;21855;23500
+2011;Rejets lors d'avarie matérielle;0.0;0;0
+2011;Rejets de PSEM en exploitation;3.87;90945;23500

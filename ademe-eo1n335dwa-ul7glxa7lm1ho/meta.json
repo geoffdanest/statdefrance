@@ -1,0 +1,33 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:eo1n335dwa-ul7glxa7lm1ho",
+  "title": "Liste des entreprises RGE - New",
+  "page": "https://data.ademe.fr/datasets/eo1n335dwa-ul7glxa7lm1ho",
+  "organization": "ADEME",
+  "description": "L'ADEME et les pouvoirs publics accordent la mention \"Reconnu Garant de l'Environnement\" (RGE) à certains professionnels du secteur du bâtiment et des énergies renouvelables. Cette mention donne la possibilité aux entreprises de se former aux énergies renouvelables. Elle est aussi une reconnaissance de qualité et permet aux clients de ces entreprises d'obtenir les aides publiques allouées aux travaux de performance énergétique. En effet, RGE est une mention indispensable pour que les clients bénéficient des aides de l’État (MaPrimeRénov’, aides ANAH, ECO-Prêt à Taux Zéro, fiches CEE, Fonds chaleur de l’ADEME...) lors des travaux d’amélioration de la performance énergétique. La mention RGE est donnée aux entreprises à l'origine de travaux d'amélioration énergétique, d'installations d'équipements utilisant une source d'énergie renouvelable ou d'études concourant à la rénovation énergétique ou à l’installation d’énergies renouvelables. Ainsi, le jeu de données présenté ici est un recensement actualisé quotidiennement des entreprises RGE avec leur domaine de travaux. Pour plus d'informations sur les entreprises RGE, vous pouvez vous rendre sur https://france-renov.gouv.fr/",
+  "resource_title": "Liste des entreprises RGE - New",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/eo1n335dwa-ul7glxa7lm1ho/lines?format=csv&size=10000",
+  "last_modified": "2026-12-06T04:01:43.699Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "former",
+  "query": "former",
+  "news": [
+    {
+      "title": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+      "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+      "link": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Israël : Eisenkot annonce être en mesure de former un « gouvernement d’urgence » minoritaire",
+      "link": "https://www.20minutes.fr/monde/4268174-20261206-israel-eisenkot-annonce-etre-mesure-former-gouvernement-urgence-minoritaire?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

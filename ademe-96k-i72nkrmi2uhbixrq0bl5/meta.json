@@ -1,0 +1,33 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:96k-i72nkrmi2uhbixrq0bl5",
+  "title": "Baromètre - Sobriétés et modes de vie",
+  "page": "https://data.ademe.fr/datasets/96k-i72nkrmi2uhbixrq0bl5",
+  "organization": "ADEME",
+  "description": "Ce baromètre Sobriétés et Modes de vie, a été lancé par l’ADEME avec l’appui de l’Obsoco en 2023. Il vise à mieux appréhender les évolutions des pratiques, représentations et aspirations des Français sur le sujet de la sobriété. Il s’appuie sur une vaste enquête réalisée auprès d’un échantillon de 4 000 personnes représentatif de la population de France métropolitaine âgée de 18 à 75 ans tous les deux ans. La représentativité est assurée par la méthode des quotas au regard de l’âge, sexe, catégorie socioprofessionnelle, région et taille de l’agglomération de résidence, niveau du diplôme le plus élevé. L’enquête est auto-administrée en ligne sur système CAWI (Computer Assisted Web Interview) et a une durée médiane de plus de 30 min. Le questionnaire est conçu et révisé chaque année par les équipes de l’ADEME avec l’appui du prestataire qui traite et exploite les données. L’enquête est mise en œuvre sur le terrain par un bureau de sondage. Un rapport d’analyse accompagne l’ensemble des résultats. L’enquête s’organise en deux grandes parties : * L’une concerne les pratiques et modes de vie des répondants dans 5 domaines (consommation et numérique, alimentation, mobilité, tourisme, logement), en interrogeant les usages, motivations, contraintes, perception du caractère excessif ou pas de ses pratiques au regard de son besoin, projection d’évolution dans les années à venir, prédisposition au changement * L’autre investigue l’attachement au modèle et aux valeurs consuméristes, la p",
+  "resource_title": "Baromètre - Sobriétés et modes de vie",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/96k-i72nkrmi2uhbixrq0bl5/lines?format=csv&size=10000",
+  "last_modified": "2026-10-21T13:23:38.866Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "équipe",
+  "query": "équipe",
+  "news": [
+    {
+      "title": "La Pologne ou l'Irlande en qualifications à l'Euro-2028 pour l'équipe de France",
+      "link": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L'ex-sélectionneur des Bleus Didier Deschamps nommé commandeur de l'ordre national du mérite pour ses \"40 ans de services\" en équipe de France",
+      "link": "https://www.franceinfo.fr/sports/foot/didier-deschamps/l-ex-selectionneur-des-bleus-didier-deschamps-nomme-commandeur-de-l-ordre-national-du-merite-pour-ses-40-ans-de-services-en-equipe-de-france_8317179.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Rugby : Tibo InShape dans l’équipe de France des influenceurs face à l’Afrique du Sud pour le « Crunch Creator »",
+      "link": "https://www.20minutes.fr/sport/rugby/4268165-20261206-rugby-tibo-inshape-equipe-france-influenceurs-face-afrique-sud-crunch-creator?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,33 @@
+{
+  "source": "education",
+  "dataset_id": "education:fr-en-lycees-metiers",
+  "title": "Lycées des métiers",
+  "page": "https://data.education.gouv.fr/explore/dataset/fr-en-lycees-metiers/",
+  "organization": "Ministère de l'Éducation nationale",
+  "description": "Ce jeu de données précise les filières de rattachement de chaque lycée des métiers, ainsi que son label. Le label « Lycée des métiers » permet d'identifier des pôles de compétences en matière de formation professionnelle, de certification et de coopération avec les entreprises au sein d’une filière professionnelle ou d’un territoire. Il est attribué par les recteurs et rectrices de région académique ou, par délégation, d’académie. Les établissements labellisés peuvent proposer des formations relatives à différentes filières d’activités. En plus de la géolocalisation et de la précision de l’intitulé propre à chaque établissement, le jeu de données permet d’activer des filtres par filière (nomenclature utilisée : 12 filières de classification des campus des métiers et des qualifications + 1 filière « Agriculture, paysage et horticulture »). Pour plus d’informations sur le label, consulter la page dédiée du site Eduscol : https://eduscol.education.fr/670/le-label-lycee-des-metiers",
+  "resource_title": "Lycées des métiers",
+  "resource_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-lycees-metiers/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-02T08:07:42.877000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "qualifications",
+  "query": "qualifications",
+  "news": [
+    {
+      "title": "La Pologne ou l'Irlande en qualifications à l'Euro-2028 pour l'équipe de France",
+      "link": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Qualifications pour l’Euro 2028 : les Bleus de Zinédine Zidane dans le groupe de la Pologne ou de l’Irlande",
+      "link": "https://www.lemonde.fr/sport/article/2026/12/06/qualifications-pour-l-euro-2028-les-bleus-de-zinedine-zidane-dans-le-groupe-de-la-pologne-ou-de-l-irlande_6818852_3242.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Qualifications Euro 2028 : Les Bleus dans le groupe de la Tchéquie ou de l’Irlande",
+      "link": "https://www.20minutes.fr/sport/football/4268173-20261206-qualifications-euro-2028-bleus-groupe-tchequie-irlande?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,28 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:c5fnfl2djhz8vdyc163iucmx",
+  "title": "Facteurs de charges solaire et éolien",
+  "page": "https://data.ademe.fr/datasets/c5fnfl2djhz8vdyc163iucmx",
+  "organization": "ADEME",
+  "description": "L’IPSL a produit pour l’ADEME des données horaires de températures et productibles EnR (facteur de charge ; solaire et éolien) différenciés par technologie, pour la période 2011-2019, à partir des ré-analyses ERA5. Ces données sont établies à l’**échelle nationale en Europe**, et à l’**échelle régionale pour la France**, afin de permettre une représentation fine de la variabilité géographique de la production et de la demande via la part thermosensible. Ces données ont été utilisées pour produire les résultats de l’étude « [Prospective - Transitions 2050 - Feuilleton Mix électrique : Quelles alternatives et quels points communs ?](https://librairie.ademe.fr/energies-renouvelables-reseaux-et-stockage/5352-prospective-transitions-2050-feuilleton-mix-electrique.html) ». Les autres hypothèses utilisées pour ces modélisations sont disponibles dans le [cahier d’hypothèses](https://librairie.ademe.fr/cadic/6843/cahier_d_hypotheses.pdf) L’IPSL a également produit des données similaires pour une trajectoire de réchauffement climatique avec des données au pas de temps horaire représentant 9 années typiques de la décennie 2040-2050, de manière à pouvoir analyser l’impact du changement climatique sur le système électrique. Ces données reposent sur le scénario SSP3-7.0 utilisé par le GIEC dans ses derniers travaux. Elles ont permis de produire les résultats de l’étude « [Adaptation du système électrique au changement climatique](https://librairie.ademe.fr/industrie-et-production-durable/6",
+  "resource_title": "Facteurs de charges solaire et éolien",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/c5fnfl2djhz8vdyc163iucmx/lines?format=csv&size=10000",
+  "last_modified": "2024-01-25T15:33:32.206Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "réchauffement",
+  "query": "réchauffement",
+  "news": [
+    {
+      "title": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"On a ouvert le frigo de la Terre\" : Jean-Louis Etienne raconte ses quarante ans d'exploration et son inquiétude face au réchauffement climatique",
+      "link": "https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}
