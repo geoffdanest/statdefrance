@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 100",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Énergie",
   "template": "halteres",
   "title": "Sobriété : la France a consommé 17 % de gaz en moins qu’avant la crise.",
@@ -39,5 +39,8 @@
   "dataset_id": "odre:indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine",
   "question": "Tu as baissé le chauffage ?",
   "calc": "indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine, 53 semaines du 01/08/2022 au 31/07/2023, sommes en TWh, colonnes _2018 (même période 2018-2019) et _2022 : consommation_industriel_total 144,4 → 109,8 (−24,0 %) ; consommation_dp_corr_totale (réseaux de distribution, corrigé du climat) 294,8 → 254,6 (−13,6 %) ; consommation_finale_corr_totale 439,2 → 364,4 (−17,0 %).",
-  "caption": "On disait que la sobriété ne servirait à rien. Les compteurs disent l’inverse.\n\nEntre août 2022 et juillet 2023, au plus fort de la crise de l’énergie, la France a consommé 17 % de gaz en moins qu’en 2018-2019, à météo comparable. L’industrie a réduit d’un quart.\n\nÀ noter : « autres usages » : logements, commerces, bureaux… ; hors centrales électriques ; chiffres corrigés des écarts de météo.\n\nTu as baissé le chauffage ?\n\nSource : ODRÉ (GRTgaz, Teréga), « Suivi des consommations de gaz par semaine - Période 2022/2023 »\nhttps://odre.opendatasoft.com/explore/dataset/indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine/\n\n#statdefrance #opendata #energie #gaz #sobriete #chauffage"
+  "caption": "On disait que la sobriété ne servirait à rien. Les compteurs disent l’inverse.\n\nEntre août 2022 et juillet 2023, au plus fort de la crise de l’énergie, la France a consommé 17 % de gaz en moins qu’en 2018-2019, à météo comparable. L’industrie a réduit d’un quart.\n\nÀ noter : « autres usages » : logements, commerces, bureaux… ; hors centrales électriques ; chiffres corrigés des écarts de météo.\n\nTu as baissé le chauffage ?\n\nSource : ODRÉ (GRTgaz, Teréga), « Suivi des consommations de gaz par semaine - Période 2022/2023 »\nhttps://odre.opendatasoft.com/explore/dataset/indicateur-sobriete-suivi-des-consommations-de-gaz-par-semaine/\n\n#statdefrance #opendata #energie #gaz #sobriete #chauffage",
+  "ig_media_id": "18138120628673954",
+  "ig_permalink": "https://www.instagram.com/p/DgmYXVkjGuU/",
+  "published_at": "2026-12-06T09:03:05.834312+01:00"
 }
