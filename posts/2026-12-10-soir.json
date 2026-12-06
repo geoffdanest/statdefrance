@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "slot": "soir",
+  "num": "N° 109",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Énergie",
+  "template": "carte",
+  "source": "ODRÉ, petites installations fin 2025",
+  "source_url": "https://odre.opendatasoft.com/explore/dataset/nombre-installation-production-stockage-electricite-3112025/",
+  "dataset_id": "odre:nombre-installation-production-stockage-electricite-3112025",
+  "question": "Tu en as une chez toi ?",
+  "calc": "nombre-installation-production-stockage-electricite-3112025 (installations de production ou de stockage de moins de 36 kW, au 31/12/2025), somme de nbinstallations par departement : HERAULT 39 477 (1er) ; GIRONDE 38 357 ; PARIS 164. 39 477 / 164 = 240,7. Total France : 1 139 713.",
+  "caption": "Produire son électricité ? À Paris, presque personne.\n\nFin 2025, la France comptait 1,1 million de petites installations pour produire ou stocker de l’électricité. L’Hérault en a près de 39 500, le record. Paris : 164.\n\nÀ noter : installations de moins de 36 kilowatts, raccordées au réseau.\n\nTu en as une chez toi ?\n\nSource : ODRÉ, « Nombre d’installations de production et de stockage d’électricité de moins de 36kW par IRIS (au 31 décembre 2025) »\nhttps://odre.opendatasoft.com/explore/dataset/nombre-installation-production-stockage-electricite-3112025/\n\n#statdefrance #opendata #energie #electricite #autoconsommation #paris",
+  "number": "1,1 million",
+  "unit": "installations",
+  "hook": "pour produire ou stocker l’électricité, fin 2025. Paris : 164."
+}

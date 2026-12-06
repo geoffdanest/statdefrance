@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "slot": "soir",
+  "num": "N° 107",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Territoires",
+  "template": "grille",
+  "source": "Insee, populations de référence 2023",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_POPULATIONS_REFERENCE",
+  "dataset_id": "insee:DS_POPULATIONS_REFERENCE",
+  "question": "Ton village fait combien ?",
+  "calc": "DS_POPULATIONS_REFERENCE, 2023, GEO_OBJECT=COM, POPREF_MEASURE=PMUN (population municipale) : 34 858 communes ; 18 256 ont moins de 500 habitants (52,4 %), elles totalisent 6,0 % de la population municipale (68 094 280). 3 400 communes ont moins de 100 habitants.",
+  "caption": "La France, c’est d’abord des villages. Beaucoup de villages.\n\nEn 2023, 52 % des communes comptaient moins de 500 habitants. Ensemble, elles n’abritent pourtant que 6 % des Français. Et 3 400 communes ont même moins de 100 habitants.\n\nTon village fait combien ?\n\nSource : Insee, « Populations de référence »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_POPULATIONS_REFERENCE\n\n#statdefrance #opendata #territoires #communes #villages #insee",
+  "pct": 52,
+  "label": "des communes de France comptent moins de 500 habitants."
+}

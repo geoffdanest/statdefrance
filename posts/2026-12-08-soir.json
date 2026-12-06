@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-08",
+  "slot": "soir",
+  "num": "N° 105",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Économie",
+  "template": "hemicycle",
+  "pct": 48,
+  "title": "Les 10 % les plus riches possèdent près de la moitié du patrimoine.",
+  "label": "du patrimoine des ménages en 2024",
+  "source": "Insee, enquête Patrimoine 2024",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ENQPAT_DET",
+  "dataset_id": "insee:DS_ENQPAT_DET",
+  "question": "Plus ou moins que tu pensais ?",
+  "calc": "DS_ENQPAT_DET, 2024, GEO=F_X_D976 (France hors Mayotte), ENQPAT_MEASURE=MASSE_PATBRUT, QUANTILE_MEASURE=PATBRUT, AGE=_T, PCS=_T : D9TD10 (10 % les mieux dotés) 47,9 % ; C99TC100 (1 %) 15,4 % ; D5TD10 (moitié haute) 92,8 % → moitié basse 7,2 %.",
+  "caption": "Près de la moitié du patrimoine des Français est entre les mains d’un ménage sur dix.\n\nEn 2024, les 10 % de ménages les plus riches détenaient 48 % de tout le patrimoine : logements, épargne, entreprises. La moitié la moins riche se partageait à peine 7 %.\n\nÀ noter : patrimoine brut, c’est-à-dire sans retirer les emprunts en cours.\n\nPlus ou moins que tu pensais ?\n\nSource : Insee, « Détention et montants du patrimoine des ménages »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ENQPAT_DET\n\n#statdefrance #opendata #economie #patrimoine #inegalites #insee"
+}

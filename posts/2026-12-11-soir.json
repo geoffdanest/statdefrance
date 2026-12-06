@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "slot": "soir",
+  "num": "N° 111",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Emploi",
+  "template": "unsurn",
+  "source": "Insee, économie sociale et solidaire 2023",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_SOCIAL_ECONOMY",
+  "dataset_id": "insee:DS_SOCIAL_ECONOMY",
+  "question": "Tu y travailles, toi ?",
+  "calc": "DS_SOCIAL_ECONOMY, 2023, GEO=F_X_D976, ACTIVITY=_T, SEX=_T, PT_EMPL3112_PER_LEGAL_FORM (part des effectifs présents fin décembre) : économie sociale 10,9 % (2 894 683 salariés sur 26 533 842) ; dont associations 8,1 % (2 156 317), coopératives 1,3 %, fondations 0,5 %, mutuelles 0,5 %.",
+  "caption": "Les associations, ce n’est pas que du bénévolat.\n\nFin 2023, 2,9 millions de salariés travaillaient dans une association, une coopérative, une mutuelle ou une fondation, soit 11 % des salariés. Les associations à elles seules en emploient 2,2 millions.\n\nTu y travailles, toi ?\n\nSource : Insee, « L’économie sociale et solidaire »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_SOCIAL_ECONOMY\n\n#statdefrance #opendata #emploi #associations #ess #insee",
+  "n": 10,
+  "label": "Plus d’un salarié sur dix est employé par une association, une coopérative ou une mutuelle."
+}

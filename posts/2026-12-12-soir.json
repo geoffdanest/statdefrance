@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "slot": "soir",
+  "num": "N° 113",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Industrie",
+  "template": "colonnes",
+  "title": "Les aciéries consomment 30 % d’électricité de moins qu’en 2017.",
+  "series": [
+    [
+      2017,
+      11.9
+    ],
+    [
+      2019,
+      10.7
+    ],
+    [
+      2021,
+      10.3
+    ],
+    [
+      2023,
+      8.5
+    ],
+    [
+      2025,
+      8.4
+    ]
+  ],
+  "per_dot": 1,
+  "dot_unit": "TWh",
+  "decimals": 1,
+  "value_suffix": " TWh",
+  "source": "RTE via ODRÉ, consommation industrielle 2025",
+  "source_url": "https://odre.opendatasoft.com/explore/dataset/conso-rpt-par-secteur/",
+  "dataset_id": "odre:conso-rpt-par-secteur",
+  "question": "Mauvais signe ou bonne nouvelle ?",
+  "calc": "conso-rpt-par-secteur, secteur_rpt=Sidérurgie, somme des 12 mois de conso_rpt_gwh : 2017 11 932 ; 2019 10 736 ; 2021 10 333 ; 2023 8 474 ; 2025 8 352 GWh. 8 352 / 11 932 = 0,700 → −30,0 %. Pour comparaison, Transport ferroviaire 2025 : 8 168 GWh.",
+  "caption": "L’acier français tourne moins vite.\n\nEn 2025, les grandes usines sidérurgiques ont consommé 8,4 térawattheures d’électricité, contre 11,9 en 2017 : 30 % de moins en huit ans.\n\nÀ noter : sites raccordés directement au réseau haute tension de RTE.\n\nMauvais signe ou bonne nouvelle ?\n\nSource : ODRÉ (RTE), « Consommation d’électricité du RPT par secteur d’activité »\nhttps://odre.opendatasoft.com/explore/dataset/conso-rpt-par-secteur/\n\n#statdefrance #opendata #industrie #acier #electricite #rte"
+}

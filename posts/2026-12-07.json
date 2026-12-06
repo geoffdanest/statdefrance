@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "slot": "matin",
+  "num": "N° 102",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Élections",
+  "template": "bulles",
+  "title": "Législatives 2024 : 15 fois plus de candidats cadres qu’ouvriers.",
+  "unit": "%",
+  "rows": [
+    {
+      "name": "Cadres, profs, professions libérales",
+      "value": 45.8
+    },
+    {
+      "name": "Employés",
+      "value": 8.1
+    },
+    {
+      "name": "Ouvriers",
+      "value": 2.9,
+      "highlight": true
+    }
+  ],
+  "source": "Ministère de l’Intérieur, candidats 2024",
+  "source_url": "https://www.data.gouv.fr/datasets/elections-legislatives-des-30-juin-et-7-juillet-2024-liste-des-candidats-du-1er-tour",
+  "dataset_id": "6673035f5d85cb3beb43769d",
+  "question": "Ton député faisait quoi avant ?",
+  "calc": "Liste des candidats du 1er tour (28/06/2024), 4 009 candidats, premier chiffre du code « Profession » (catégorie socioprofessionnelle) : 3x cadres et professions intellectuelles supérieures 1 835 (45,8 %) ; 5x employés 324 (8,1 %) ; 6x ouvriers 118 (2,9 %) ; 7x retraités 552 (13,8 %). 1 835 / 118 = 15,6.",
+  "caption": "Près d’un candidat sur deux était cadre. Les ouvriers ? Presque introuvables.\n\nAux législatives de 2024, 46 % des candidats du premier tour se déclaraient cadres, professeurs ou en profession libérale. Les ouvriers ne pesaient que 3 % des candidatures.\n\nÀ noter : profession déclarée par chaque candidat au dépôt de sa candidature.\n\nTon député faisait quoi avant ?\n\nSource : Ministère de l’Intérieur, « Elections législatives des 30 juin et 7 juillet 2024 - Liste des candidats du 1er tour », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/elections-legislatives-des-30-juin-et-7-juillet-2024-liste-des-candidats-du-1er-tour\n\n#statdefrance #opendata #elections #legislatives #politique #representation"
+}

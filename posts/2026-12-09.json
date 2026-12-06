@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "slot": "matin",
+  "num": "N° 106",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Élections",
+  "template": "classement",
+  "title": "Abstention : 25 % en Lozère, 39 % en Seine-Saint-Denis.",
+  "axis_label": "Abstention au 1er tour des législatives 2024",
+  "range": [
+    20,
+    40
+  ],
+  "step": 5,
+  "value_suffix": " %",
+  "rows": [
+    {
+      "name": "Lozère",
+      "value": 25.0,
+      "highlight": true
+    },
+    {
+      "name": "Côtes-d’Armor",
+      "value": 25.9
+    },
+    {
+      "name": "Lot",
+      "value": 26.1
+    },
+    {
+      "name": "Nord",
+      "value": 35.9
+    },
+    {
+      "name": "Moselle",
+      "value": 37.5
+    },
+    {
+      "name": "Seine-St-Denis",
+      "value": 39.4
+    }
+  ],
+  "source": "Ministère de l’Intérieur, législatives 2024",
+  "source_url": "https://www.data.gouv.fr/datasets/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour",
+  "dataset_id": "6682d0c255dcda5df20b1d90",
+  "question": "Et chez toi, on vote ?",
+  "calc": "Résultats définitifs du 1er tour par canton, sommes par département : Abstentions / Inscrits. Lozère 14 919 / 59 764 = 25,0 % (le plus bas) ; Côtes-d’Armor 25,9 % ; Lot 26,1 % ; Nord 35,9 % ; Moselle 37,5 % ; Seine-Saint-Denis 322 828 / 819 818 = 39,4 % (le plus haut de métropole). Outre-mer non montré (jusqu’à 66 % en Guadeloupe). Paris, la métropole de Lyon, la Martinique et la Guyane n’ont pas de cantons : absents du fichier.",
+  "caption": "Dans certains départements, près de 4 électeurs sur 10 sont restés chez eux.\n\nAu premier tour des législatives de 2024, l’abstention a été de 25 % en Lozère, le meilleur score de métropole. En Seine-Saint-Denis, elle a atteint 39 %. Prochain grand rendez-vous dans les urnes : la présidentielle de 2027.\n\nÀ noter : Paris et la métropole de Lyon ne figurent pas dans ce fichier par canton.\n\nEt chez toi, on vote ?\n\nSource : Ministère de l’Intérieur, « Élections législatives des 30 juin et 7 juillet 2024 - Résultats définitifs du 1er tour », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour\n\n#statdefrance #opendata #elections #abstention #legislatives #vote"
+}

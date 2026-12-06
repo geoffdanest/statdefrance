@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "slot": "matin",
+  "num": "N° 112",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Santé",
+  "template": "classement",
+  "title": "Grippe aux urgences : l’Île-de-France loin devant.",
+  "axis_label": "Passages pour grippe sur 100 000 aux urgences, 16-22 nov. 2026",
+  "range": [
+    0,
+    1400
+  ],
+  "step": 200,
+  "rows": [
+    {
+      "name": "Île-de-France",
+      "value": 1312,
+      "highlight": true
+    },
+    {
+      "name": "Corse",
+      "value": 739
+    },
+    {
+      "name": "Grand Est",
+      "value": 564
+    },
+    {
+      "name": "Normandie",
+      "value": 545
+    },
+    {
+      "name": "Bretagne",
+      "value": 406
+    },
+    {
+      "name": "Occitanie",
+      "value": 339
+    }
+  ],
+  "source": "Santé publique France, grippe 2026",
+  "source_url": "https://odisse.santepubliquefrance.fr/explore/dataset/grippe-passages-urgences-et-actes-sos-medecin_reg/",
+  "dataset_id": "odisse:grippe-passages-urgences-et-actes-sos-medecin_reg",
+  "question": "Et autour de toi, ça tousse ?",
+  "calc": "grippe-passages-urgences-et-actes-sos-medecin_reg, semaine 2026-S47, sursaud_cl_age_gene=Tous âges, taux_passages_grippe_sau (pour 100 000 passages) : Île-de-France 1 311,7 (1er de métropole) ; Corse 739,5 ; Grand Est 564,1 ; Normandie 544,5 ; Bretagne 405,7 ; Occitanie 339,4 (dernier de métropole). 1 311,7 / 339,4 = 3,9. Outre-mer non montré (Guyane 1 289, Réunion 1 106).",
+  "caption": "La grippe ne frappe pas partout pareil.\n\nLa semaine du 16 novembre, 1 312 passages aux urgences sur 100 000 étaient dus à la grippe en Île-de-France. En Occitanie, c’était 339, près de 4 fois moins.\n\nÀ noter : part des passages aux urgences liés à la grippe, pas le nombre de malades.\n\nEt autour de toi, ça tousse ?\n\nSource : Santé publique France, « Grippe : Passages aux urgences et Actes SOS Médecins (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/grippe-passages-urgences-et-actes-sos-medecin_reg/\n\n#statdefrance #opendata #sante #grippe #urgences #regions",
+  "decimals": 0
+}

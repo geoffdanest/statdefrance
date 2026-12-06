@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "slot": "matin",
+  "num": "N° 108",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Santé",
+  "template": "compare",
+  "title": "Un radiologue libéral gagne près de 7 fois plus qu’une sage-femme.",
+  "per_dot": 10000,
+  "dot_unit": "€ par an",
+  "rows": [
+    {
+      "name": "Radiologue",
+      "value": 283300,
+      "highlight": true
+    },
+    {
+      "name": "Médecin généraliste",
+      "value": 98300
+    },
+    {
+      "name": "Infirmier",
+      "value": 57100
+    },
+    {
+      "name": "Kiné",
+      "value": 51100
+    },
+    {
+      "name": "Sage-femme",
+      "value": 42200
+    }
+  ],
+  "source": "DREES, revenus des soignants libéraux 2021",
+  "source_url": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/ods_revenu-liberal-des-medecins-liberaux_prod2022/",
+  "dataset_id": "drees:ods_revenu-liberal-des-medecins-liberaux_prod2022",
+  "question": "Normal, cet écart ?",
+  "calc": "ods_revenu-liberal-des-medecins-liberaux_prod2022, annee=2021, type_de_revenu=Revenu d’activité (libéral + salarié), revenu_annuel_moyen_en_euros_courants : Radiologues (secteur Ensemble) 283 300 ; Omnipraticiens (Ensemble) 98 300 ; Infirmiers (Conventionnés) 57 100 ; Kinésithérapeutes (Conventionnés) 51 100 ; Sages-femmes (Conventionnés) 42 200. 283 300 / 42 200 = 6,7.",
+  "caption": "Tous soignants, mais pas du tout le même salaire.\n\nEn 2021, un radiologue installé en libéral tirait en moyenne 283 000 € par an de son activité. Une sage-femme libérale, 42 000 €, près de 7 fois moins.\n\nÀ noter : revenus après charges professionnelles, avant impôt ; dernière année publiée.\n\nNormal, cet écart ?\n\nSource : DREES, « Les revenus des professionnels de santé libéraux »\nhttps://data.drees.solidarites-sante.gouv.fr/explore/dataset/ods_revenu-liberal-des-medecins-liberaux_prod2022/\n\n#statdefrance #opendata #sante #medecins #revenus #drees"
+}

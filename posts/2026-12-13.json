@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-13",
+  "slot": "matin",
+  "num": "N° 114",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Territoires",
+  "template": "carte",
+  "number": 1757,
+  "unit": "communes en moins",
+  "hook": "depuis 2015 : elles ont fusionné avec leurs voisines.",
+  "source": "Ecolab, table de passage du COG 2026",
+  "source_url": "https://www.data.gouv.fr/datasets/table-de-passage-des-codes-communes-vers-le-millesime-en-vigueur-du-cog",
+  "dataset_id": "6af1fab66975e674caa83c1f",
+  "question": "Ta commune a fusionné ?",
+  "calc": "Table de passage des codes communes, annee_initiale=2015 : 2 594 codes communes de 2015 concernés par une fusion ou une scission, devenus 837 communes dans le COG en vigueur → 2 594 − 837 = 1 757 communes en moins. Années de fusion les plus fortes : 2016 (1 045 lignes), 2017 (644), 2019 (622).",
+  "caption": "Ta commune existe peut-être encore… mais plus sous ce nom.\n\nDepuis 2015, 2 600 communes ont fusionné avec leurs voisines pour n’en former plus que 840. Bilan : 1 757 communes de moins sur la carte de France.\n\nÀ noter : solde net, quelques séparations de communes comprises.\n\nTa commune a fusionné ?\n\nSource : Ecolab, « Table de passage des codes communes vers le millésime en vigueur du COG », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/table-de-passage-des-codes-communes-vers-le-millesime-en-vigueur-du-cog\n\n#statdefrance #opendata #territoires #communes #fusion #cog"
+}

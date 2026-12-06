@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-08",
+  "slot": "matin",
+  "num": "N° 104",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Santé",
+  "template": "colonnes",
+  "title": "Grippe aux urgences : mi-novembre 2026 fait pire que les 4 hivers précédents.",
+  "series": [
+    [
+      2022,
+      524
+    ],
+    [
+      2023,
+      295
+    ],
+    [
+      2024,
+      394
+    ],
+    [
+      2025,
+      455
+    ],
+    [
+      2026,
+      674
+    ]
+  ],
+  "per_dot": 50,
+  "dot_unit": "passages grippe pour 100 000",
+  "decimals": 0,
+  "source": "Santé publique France, grippe 2026",
+  "source_url": "https://odisse.santepubliquefrance.fr/explore/dataset/grippe-passages-aux-urgences-et-actes-sos-medecins-france/",
+  "dataset_id": "odisse:grippe-passages-aux-urgences-et-actes-sos-medecins-france",
+  "question": "Déjà eu la grippe cet hiver ?",
+  "calc": "grippe-passages-aux-urgences-et-actes-sos-medecins-france, sursaud_cl_age_gene=Tous âges, semaine 47 de chaque année, taux_passages_grippe_sau (passages pour grippe pour 100 000 passages aux urgences) : 2022-S47 524,1 ; 2023-S47 295,3 ; 2024-S47 393,5 ; 2025-S47 454,8 ; 2026-S47 674,2 (dernière semaine disponible, 16-22 nov. 2026). Semaine 46 de 2026 : 510,9.",
+  "caption": "La grippe est déjà là, et plus fort que les autres années.\n\nLa semaine du 16 novembre, 674 passages aux urgences sur 100 000 étaient dus à la grippe. À la même date l’an dernier : 455. En 2023 : 295.\n\nÀ noter : même semaine de l’année (la 47e) comparée d’un hiver à l’autre.\n\nDéjà eu la grippe cet hiver ?\n\nSource : Santé publique France, « Grippe : Passages aux urgences et Actes SOS Médecins (France) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/grippe-passages-aux-urgences-et-actes-sos-medecins-france/\n\n#statdefrance #opendata #sante #grippe #urgences #hiver"
+}
