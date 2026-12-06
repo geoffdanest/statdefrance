@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Logement",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 06.12",
+  "une": [
+    "HLM : le gouvernement veut retirer le veto des maires.",
+    "Ce veto avait fait échouer l'accord entre députés et sénateurs."
+  ],
+  "photo": "posts/photos/2026-12-06-actu-12h.jpg",
+  "photo_credit": "Photo : Chadel, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Gueret_hlm_458e53_-_panoramio.jpg",
+  "photo_focus": 0.5,
+  "source": "AFP, franceinfo, 20 Minutes (06/12/2026)",
+  "source_url": "https://www.moneyvox.fr/immobilier/actualites/111584/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique nationale pertinente. Deux collectes avec mots-clés (« logement social ; demandes de logement social ; logements sociaux ; attributions ; glyphosate ; dons », puis « logements locatifs sociaux ; parc social ; HLM ; demande de logement social ; loi SRU ; bailleurs sociaux ») : seuls des jeux locaux de Grand Poitiers (attributions de logements sociaux, situation SRU de 40 communes) sont remontés, écartés car locaux et sans lien direct avec le veto national. Aucun jeu national sur les demandes ou attributions de logements sociaux. Info retenue : le gouvernement soutiendra l'amendement de suppression de l'article 10 du projet de loi logement (veto motivé du maire sur l'attribution d'un logement social, une fois par logement, pour un candidat ayant causé des troubles graves ou répétés à l'ordre public ou à la tranquillité du voisinage dans les trois années précédentes), annoncé par Vincent Jeanbrun au Parisien (dépêche AFP du 05/12 à 22h27, reprise par Moneyvox) ; titres franceinfo et 20 Minutes du matin. 2e phrase de la une : échec de la CMP du 2 décembre sur cet article, rapporté par l'AFP (Moneyvox) et le Journal de l'Agence. Présidentielle : aucune info unique ne domine ce matin (soutiens à David Lisnard, meetings Glucksmann et Roussel prévus dans la journée, appel de 187 parlementaires, sondages) ; Marine Le Pen et le Conseil constitutionnel écarté (lié à une affaire judiciaire). Écartés aussi : Téléthon (pas de donnée publique), Canon français à Vannes (polémique, gardes à vue), Ukraine, Gaza (guerres), diphtérie à Lille (cas familiaux), agression d'une élue (fait divers), sport. Photo : immeuble HLM à Guéret (Creuse), Wikimedia Commons, licence by selon l'index photos, sans personne, recadrée en 1200×1600.",
+  "news_topic": "Projet de loi logement : le gouvernement propose de retirer le droit de veto des maires sur l'attribution des logements sociaux",
+  "news_links": [
+    "https://www.moneyvox.fr/immobilier/actualites/111584/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires",
+    "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html",
+    "https://www.journaldelagence.com/1415094-projet-de-loi-logement-apres-lechec-de-la-cmp-quelle-suite-pour-le-texte"
+  ],
+  "caption": "Logement social : le veto des maires sur l'attribution des HLM pourrait disparaître du projet de loi.\n\nLe ministre du Logement, Vincent Jeanbrun, annonce que le gouvernement soutiendra sa suppression. Cet article permettait à un maire de s'opposer, une fois par logement, à l'attribution d'un logement social à un candidat ayant causé des troubles graves ou répétés au voisinage ou à l'ordre public dans les trois années précédentes. Il avait fait échouer l'accord entre députés et sénateurs : le texte revient à l'Assemblée, en séance le 15 décembre.\n\nSource : AFP, franceinfo, 20 Minutes\nhttps://www.moneyvox.fr/immobilier/actualites/111584/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires\nPhoto : Chadel, CC BY\n\n#statdefrance #actu #logement #logementsocial #HLM #maires"
+}
