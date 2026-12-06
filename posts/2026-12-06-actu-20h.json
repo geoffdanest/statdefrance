@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 06.12",
+  "une": [
+    "Droite et centre : Philippe, Attal et Retailleau d'accord pour débattre.",
+    "187 parlementaires réclament ce débat."
+  ],
+  "photo": "posts/photos/2026-12-06-actu-20h.jpg",
+  "photo_credit": "Photo : DXR, domaine public",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Paris_7e,_NW_View_140402_1.jpg",
+  "photo_focus": 0.5,
+  "source": "AFP, franceinfo (06/12/2026)",
+  "source_url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente : un débat entre candidats ne s'éclaire par aucun chiffre électoral neutre (participation, inscrits, nombre de candidats) sans lien forcé. Collecte de réserve (trafic portuaire ; ports maritimes ; grands ports ; marchandises ; remorquage, pour la grève des remorqueurs) : seuls des tonnes-kilomètres par mode hors maritime (Ecolab) et un jeu ADEME hors sujet, écartés. Choix de l'info : l'après-midi est dominé par la présidentielle (franceinfo, Le Monde, 20 Minutes ; Wikipédia : sondages présidentielle et David Lisnard parmi les plus lus). Retenu l'item structurel et neutre sur le départage à droite et au centre (suite du dîner Larcher), plutôt qu'un meeting de candidat (Glucksmann, Roussel) ou le déplacement de Marine Le Pen à Rome, qui reviendraient à relayer le programme d'un seul camp. Faits : tribune de 187 parlementaires dans La Tribune Dimanche (initiée par le député LR Antoine Vermorel) demandant aux candidats de débattre devant eux ; Édouard Philippe, Gabriel Attal et Bruno Retailleau ont donné leur accord, confirmé par leurs équipes à l'AFP (Entrevue 12h00, Boulevard Voltaire 12h30, titre franceinfo « \"Débattons, on a du commun\", répond Edouard Philippe ») ; date évoquée du 12 janvier (conditionnel, selon La Tribune Dimanche) ; David Lisnard n'avait pas répondu à la mi-journée (AFP n'a pu le joindre). Sujet différent du post actu de 12h (logement social). Écartés : Ukraine, Syrie, RDC (conflits), Texas (exécution), Quentin Deranque (décès, affaire), Némésis (justice), sport, décès. Photo : façade du Palais-Bourbon (Assemblée nationale), Wikimedia Commons, licence pdm selon l'index photos, sans personne, réduite à 1600 px.",
+  "news_topic": "Présidentielle 2027 : Philippe, Attal et Retailleau acceptent le débat réclamé par 187 parlementaires de droite et du centre",
+  "news_links": [
+    "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+    "https://entrevue.fr/politique/presidentielle-2027-philippe-attal-et-retailleau-acceptent-de-debattre/",
+    "https://www.bvoltaire.fr/attal-philippe-et-retailleau-daccord-pour-un-debat-lisnard-na-pas-encore-repondu/"
+  ],
+  "caption": "Présidentielle 2027 : à droite et au centre, un débat entre candidats se dessine.\n\nDans une tribune publiée dimanche, 187 parlementaires demandent aux candidats de la droite et du centre de venir débattre devant eux. Édouard Philippe, Gabriel Attal et Bruno Retailleau ont donné leur accord, selon l'AFP ; le débat pourrait avoir lieu le 12 janvier. David Lisnard n'avait pas fait connaître sa position à la mi-journée.\n\nSource : AFP, franceinfo\nhttps://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html\nPhoto : DXR, domaine public\n\n#statdefrance #actu #presidentielle2027 #election #politique #debat"
+}
