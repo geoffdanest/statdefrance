@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Santé",
+  "palette": "nuit",
+  "template": "colonnes",
+  "num": "ACTU · 07.12",
+  "une": [
+    "Canicules : un plan de 50 milliards pour adapter la France.",
+    "Été 2025 : près de 5 700 décès liés à la chaleur."
+  ],
+  "photo": "posts/photos/2026-12-07-actu-20h.jpg",
+  "photo_credit": "Photo : Jeff Attaway, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Thermometer_showing_high_temperatures_in_Burkina_Faso,_2008.jpg",
+  "photo_focus": 0.5,
+  "title": "Été 2025 : près de 5 700 décès liés à la chaleur en métropole.",
+  "series": [
+    [2020, 4300],
+    [2021, 1900],
+    [2022, 7000],
+    [2023, 5200],
+    [2024, 3700],
+    [2025, 5700]
+  ],
+  "per_dot": 1000,
+  "dot_unit": "décès",
+  "question": "Ton logement tient la chaleur ?",
+  "source": "Santé publique France, canicules (2025)",
+  "source_url": "https://odisse.santepubliquefrance.fr/explore/dataset/canicules-deces-attribuables-a-la-chaleur-pendant-lete-et-pendant-les-vagues-de-chaleur-region/",
+  "dataset_id": "odisse:canicules-deces-attribuables-a-la-chaleur-pendant-lete-et-pendant-les-vagues-de-chaleur-region",
+  "calc": "data.csv (séparateur ;), lignes classe_age == « Tous Ages », colonne dc_chaleur (décès toutes causes attribuables à la chaleur, période de surveillance 1er juin - 15 septembre), somme des 13 régions de l'Hexagone (13 lignes par année). 2020 : 4 329 ; 2021 : 1 929 ; 2022 : 6 970 ; 2023 : 5 169 ; 2024 : 3 709 ; 2025 : 5 722 (arrondis à la centaine sur le visuel ; « près de 5 700 »). Maximum de la série 2014-2025 : 2022. Précaution SpF : estimations épidémiologiques, sommes régionales arrondies pouvant différer légèrement d'un total national publié. Info retenue : présentation par le gouvernement (Monique Barbut) du plan de 50 milliards d'euros pour adapter la France à un climat à +4 °C (volets, écoles, hôpitaux, Ehpad, logements) : franceinfo, Ouest-France, CNews, actu-environnement. Sujet différent du post actu de 12h (crise lycéenne et étudiante, dont les annonces de Lecornu dominent aussi l'après-midi). Écartés : Heaulme, Morgane/Samu, Nîmes, pompier de l'Oise (décès, faits divers), Bolloré (affaire judiciaire), incendie de l'hôpital de Fontainebleau (accident avec blessés), Ukraine, Israël, Iran (conflits), Mélenchon/Lisnard/Le Pen (un seul camp, sans chiffre électoral neutre), 49.3 sur le budget (pas de chiffre neutre). Réserves : vitraux de Notre-Dame (fréquentation des monuments nationaux), taux de crédit immobilier. Photo : thermomètre à minima-maxima, Wikimedia Commons, licence CC BY selon l'index photos, sans personne.",
+  "news_topic": "Plan de 50 milliards d'euros pour adapter la France aux canicules et à un climat à +4 °C",
+  "news_links": [
+    "https://www.franceinfo.fr/environnement/crise-climatique/pose-de-volets-travaux-dans-les-etablissements-scolaires-financement-ce-qu-il-faut-retenir-du-plan-du-gouvernement-pour-accelerer-l-adaptation-de-la-france-un-climat-a-4-c_8318109.html",
+    "https://ouest-france.fr/environnement/rechauffement-climatique/rechauffement-climatique-le-gouvernement-veut-investir-50-milliards-deuros-pour-adapter-les-ecoles-logements-hopitaux-ehpad-4207257c-f194-11f1-bc2f-c3f38f7e51a5",
+    "https://actu-environnement.com/ae/news/adaptation-climatique-pnacc-mesures-financement-monique-barbut-48899.php4"
+  ],
+  "caption": "La chaleur tue déjà des milliers de personnes chaque été en France.\n\nÀ l'été 2025, près de 5 700 décès sont liés à la chaleur en métropole, selon les estimations de Santé publique France. Le pic récent date de 2022, avec près de 7 000. Le gouvernement vient de présenter un plan de 50 milliards d'euros pour adapter logements, écoles et hôpitaux à un climat plus chaud.\n\nÀ noter : ce sont des estimations statistiques (du 1er juin au 15 septembre), pas des décès comptés un à un sur les certificats ; total des régions de métropole.\n\nTon logement tient la chaleur ?\n\nSource : Santé publique France, « Canicules : Décès attribuables à la chaleur pendant l'été et pendant les vagues de chaleur (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/canicules-deces-attribuables-a-la-chaleur-pendant-lete-et-pendant-les-vagues-de-chaleur-region/\nPhoto : Jeff Attaway, CC BY\n\n#statdefrance #opendata #actu #canicule #climat #sante #chaleur"
+}
