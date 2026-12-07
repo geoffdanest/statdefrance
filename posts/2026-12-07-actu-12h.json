@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "slot": "actu12",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Éducation",
   "palette": "nuit",
@@ -17,12 +17,30 @@
   "photo_focus": 0.5,
   "title": "Bac : 682 000 reçus en 2025, soit 150 000 de plus qu'en 2010.",
   "series": [
-    [2010, 532000],
-    [2013, 589000],
-    [2016, 633000],
-    [2019, 668000],
-    [2022, 667000],
-    [2025, 682000]
+    [
+      2010,
+      532000
+    ],
+    [
+      2013,
+      589000
+    ],
+    [
+      2016,
+      633000
+    ],
+    [
+      2019,
+      668000
+    ],
+    [
+      2022,
+      667000
+    ],
+    [
+      2025,
+      682000
+    ]
   ],
   "per_dot": 50000,
   "dot_unit": "bacheliers",
@@ -37,5 +55,8 @@
     "https://sudradio.fr/societe/mouvement-de-la-jeunesse-des-annonces-attendues-lundi-la-situation-tres-tendue-dans-certains-lycees",
     "https://www.letudiant.fr/lifestyle/engagement-et-vie-associative/article/derriere-la-mobilisation-lyceenne-et-etudiante-la-question-de-la-selection-a-l-universite.html"
   ],
-  "caption": "Places à la fac : chaque année, bien plus de jeunes décrochent le bac qu'il y a quinze ans.\n\nEn 2025, 682 000 candidats ont obtenu le bac, contre 532 000 en 2010 : 150 000 de plus. Lycéens et étudiants, mobilisés depuis la mi-septembre, réclament davantage de places dans le supérieur ; le Premier ministre fait ses annonces cet après-midi.\n\nÀ noter : le graphique montre une année sur trois ; le record date de 2020, année du bac sans épreuves finales.\n\nTu as eu ton bac en quelle année ?\n\nSource : Ministère de l'Éducation nationale, « Réussite au baccalauréat selon l'origine sociale »\nhttps://data.education.gouv.fr/explore/dataset/fr-en-reussite-au-baccalaureat-origine-sociale/\nPhoto : Sahaib, CC BY\n\n#statdefrance #opendata #actu #bac #education #etudiants #lyceens"
+  "caption": "Places à la fac : chaque année, bien plus de jeunes décrochent le bac qu'il y a quinze ans.\n\nEn 2025, 682 000 candidats ont obtenu le bac, contre 532 000 en 2010 : 150 000 de plus. Lycéens et étudiants, mobilisés depuis la mi-septembre, réclament davantage de places dans le supérieur ; le Premier ministre fait ses annonces cet après-midi.\n\nÀ noter : le graphique montre une année sur trois ; le record date de 2020, année du bac sans épreuves finales.\n\nTu as eu ton bac en quelle année ?\n\nSource : Ministère de l'Éducation nationale, « Réussite au baccalauréat selon l'origine sociale »\nhttps://data.education.gouv.fr/explore/dataset/fr-en-reussite-au-baccalaureat-origine-sociale/\nPhoto : Sahaib, CC BY\n\n#statdefrance #opendata #actu #bac #education #etudiants #lyceens",
+  "ig_media_id": "18221448220358539",
+  "ig_permalink": "https://www.instagram.com/p/DgpRzCYmKF4/",
+  "published_at": "2026-12-07T12:03:25.628380+01:00"
 }
