@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 103",
   "palette": "papier",
-  "status": "validated",
+  "status": "published",
   "theme": "Transports",
   "template": "halteres",
   "title": "Même TGV, même classe : jusqu’à 6 fois plus cher.",
@@ -39,5 +39,8 @@
   "dataset_id": "sncf:tarifs-tgv-inoui-ouigo",
   "question": "Tu as payé combien ton dernier billet ?",
   "calc": "tarifs-tgv-inoui-ouigo (prix en vigueur à partir du 01/04/2026), transporteur=TGV INOUI, classe=2, profil_tarifaire=Tarif Normal, prix_minimum / prix_maximum : Lille Europe–Paris Nord 15 / 71 ; Lyon Part Dieu–Paris Gare de Lyon 25,5 / 115 ; Marseille St Charles–Paris Gare de Lyon 25,5 / 138 ; Nice Ville–Paris Gare de Lyon 25,5 / 158. 158 / 25,5 = 6,2.",
-  "caption": "Le même billet de TGV peut coûter 6 fois plus cher.\n\nEn 2026, un Paris–Nice en seconde classe au tarif normal coûte de 25,50 € à 158 €. Même train, même siège : seul le prix change.\n\nÀ noter : tarif normal, hors cartes de réduction.\n\nTu as payé combien ton dernier billet ?\n\nSource : SNCF, « Tarifs TGV INOUI et OUIGO »\nhttps://ressources.data.sncf.com/explore/dataset/tarifs-tgv-inoui-ouigo/\n\n#statdefrance #opendata #transports #sncf #tgv #prix"
+  "caption": "Le même billet de TGV peut coûter 6 fois plus cher.\n\nEn 2026, un Paris–Nice en seconde classe au tarif normal coûte de 25,50 € à 158 €. Même train, même siège : seul le prix change.\n\nÀ noter : tarif normal, hors cartes de réduction.\n\nTu as payé combien ton dernier billet ?\n\nSource : SNCF, « Tarifs TGV INOUI et OUIGO »\nhttps://ressources.data.sncf.com/explore/dataset/tarifs-tgv-inoui-ouigo/\n\n#statdefrance #opendata #transports #sncf #tgv #prix",
+  "ig_media_id": "18120587588116054",
+  "ig_permalink": "https://www.instagram.com/p/Dgp7Az7JSaF/",
+  "published_at": "2026-12-07T18:03:38.104384+01:00"
 }
