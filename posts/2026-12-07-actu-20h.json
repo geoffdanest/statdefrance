@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "slot": "actu20",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Santé",
   "palette": "nuit",
@@ -17,12 +17,30 @@
   "photo_focus": 0.5,
   "title": "Été 2025 : près de 5 700 décès liés à la chaleur en métropole.",
   "series": [
-    [2020, 4300],
-    [2021, 1900],
-    [2022, 7000],
-    [2023, 5200],
-    [2024, 3700],
-    [2025, 5700]
+    [
+      2020,
+      4300
+    ],
+    [
+      2021,
+      1900
+    ],
+    [
+      2022,
+      7000
+    ],
+    [
+      2023,
+      5200
+    ],
+    [
+      2024,
+      3700
+    ],
+    [
+      2025,
+      5700
+    ]
   ],
   "per_dot": 1000,
   "dot_unit": "décès",
@@ -37,5 +55,8 @@
     "https://ouest-france.fr/environnement/rechauffement-climatique/rechauffement-climatique-le-gouvernement-veut-investir-50-milliards-deuros-pour-adapter-les-ecoles-logements-hopitaux-ehpad-4207257c-f194-11f1-bc2f-c3f38f7e51a5",
     "https://actu-environnement.com/ae/news/adaptation-climatique-pnacc-mesures-financement-monique-barbut-48899.php4"
   ],
-  "caption": "La chaleur tue déjà des milliers de personnes chaque été en France.\n\nÀ l'été 2025, près de 5 700 décès sont liés à la chaleur en métropole, selon les estimations de Santé publique France. Le pic récent date de 2022, avec près de 7 000. Le gouvernement vient de présenter un plan de 50 milliards d'euros pour adapter logements, écoles et hôpitaux à un climat plus chaud.\n\nÀ noter : ce sont des estimations statistiques (du 1er juin au 15 septembre), pas des décès comptés un à un sur les certificats ; total des régions de métropole.\n\nTon logement tient la chaleur ?\n\nSource : Santé publique France, « Canicules : Décès attribuables à la chaleur pendant l'été et pendant les vagues de chaleur (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/canicules-deces-attribuables-a-la-chaleur-pendant-lete-et-pendant-les-vagues-de-chaleur-region/\nPhoto : Jeff Attaway, CC BY\n\n#statdefrance #opendata #actu #canicule #climat #sante #chaleur"
+  "caption": "La chaleur tue déjà des milliers de personnes chaque été en France.\n\nÀ l'été 2025, près de 5 700 décès sont liés à la chaleur en métropole, selon les estimations de Santé publique France. Le pic récent date de 2022, avec près de 7 000. Le gouvernement vient de présenter un plan de 50 milliards d'euros pour adapter logements, écoles et hôpitaux à un climat plus chaud.\n\nÀ noter : ce sont des estimations statistiques (du 1er juin au 15 septembre), pas des décès comptés un à un sur les certificats ; total des régions de métropole.\n\nTon logement tient la chaleur ?\n\nSource : Santé publique France, « Canicules : Décès attribuables à la chaleur pendant l'été et pendant les vagues de chaleur (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/canicules-deces-attribuables-a-la-chaleur-pendant-lete-et-pendant-les-vagues-de-chaleur-region/\nPhoto : Jeff Attaway, CC BY\n\n#statdefrance #opendata #actu #canicule #climat #sante #chaleur",
+  "ig_media_id": "18129017542905679",
+  "ig_permalink": "https://www.instagram.com/p/DgqIt1-GjUx/",
+  "published_at": "2026-12-07T20:03:11.652517+01:00"
 }
