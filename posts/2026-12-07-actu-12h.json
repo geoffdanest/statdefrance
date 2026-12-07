@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Éducation",
+  "palette": "nuit",
+  "template": "colonnes",
+  "num": "ACTU · 07.12",
+  "une": [
+    "Lycéens et étudiants : Lecornu fait ses annonces cet après-midi.",
+    "En 2025, 150 000 bacheliers de plus qu'en 2010."
+  ],
+  "photo": "posts/photos/2026-12-07-actu-12h.jpg",
+  "photo_credit": "Photo : Sahaib, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Empty_lecture_room_at_Dundee_Uni_due_to_strikes.jpg",
+  "photo_focus": 0.5,
+  "title": "Bac : 682 000 reçus en 2025, soit 150 000 de plus qu'en 2010.",
+  "series": [
+    [2010, 532000],
+    [2013, 589000],
+    [2016, 633000],
+    [2019, 668000],
+    [2022, 667000],
+    [2025, 682000]
+  ],
+  "per_dot": 50000,
+  "dot_unit": "bacheliers",
+  "question": "Tu as eu ton bac en quelle année ?",
+  "source": "Éducation nationale, réussite au bac (2025)",
+  "source_url": "https://data.education.gouv.fr/explore/dataset/fr-en-reussite-au-baccalaureat-origine-sociale/",
+  "dataset_id": "education:fr-en-reussite-au-baccalaureat-origine-sociale",
+  "calc": "data.csv (séparateur ;), lignes origine_sociale == « Ensemble », colonne nombre_d_admis_au_baccalaureat (toutes voies, sessions de juin et septembre, France). 2010 : 531 768 ; 2013 : 589 410 ; 2016 : 633 497 ; 2019 : 668 343 ; 2022 : 666 840 ; 2025 : 682 001 (arrondis au millier sur le visuel). Écart 2025 − 2010 = 150 233 (« 150 000 de plus »). Contrôle : la somme des 10 catégories sociales hors sous-catégories « : » égale exactement « Ensemble » pour 2021-2025. Visuel : une année sur trois depuis 2010 ; le maximum de la série est 2020 (722 971, bac sans épreuves finales), signalé dans la légende. Info retenue : la crise lycéenne et étudiante (places dans le supérieur, Parcoursup), avec la conférence de presse de Sébastien Lecornu annoncée cet après-midi (titres franceinfo, Le Monde, 20 Minutes ; dépêche AFP via Sud Radio). Revendication de 250 000 places : intersyndicale étudiante (L'Étudiant, AFP). Données d'abord tentées : Parcoursup 2025 (capacités, formations sélectives), écartées car le fichier collecté était tronqué (limite de 12 Mo, dernière ligne coupée) ; boursiers par département (rentrée 2020, collège-lycée) écarté. Exclus : mort de Francis Heaulme (décès, criminel), procès Bolloré, Dylan Thiry, Sarkozy-Kadhafi, Nice (affaires judiciaires), Ukraine, Israël, Caraïbes (conflits), OM-Nice (sport). Présidentielle : meetings de Glucksmann et Roussel et rencontre Le Pen-Meloni (événements d'un seul camp, de la veille), sans chiffre électoral neutre ; déjà couverte par le post actu 20h d'hier. Réserves : loi SRU (757 communes sous leurs objectifs, Fondation pour le logement ; aucun jeu national remonté), diphtérie (3 cas, seul un jeu de couverture vaccinale déjà publié sous une autre déclinaison). Photo : amphithéâtre vide (université de Dundee), Wikimedia Commons, licence CC BY selon l'index photos, sans personne, réduite à 1 600 px.",
+  "news_topic": "Crise lycéenne et étudiante : Sébastien Lecornu présente ses annonces (places dans le supérieur, Parcoursup)",
+  "news_links": [
+    "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html",
+    "https://sudradio.fr/societe/mouvement-de-la-jeunesse-des-annonces-attendues-lundi-la-situation-tres-tendue-dans-certains-lycees",
+    "https://www.letudiant.fr/lifestyle/engagement-et-vie-associative/article/derriere-la-mobilisation-lyceenne-et-etudiante-la-question-de-la-selection-a-l-universite.html"
+  ],
+  "caption": "Places à la fac : chaque année, bien plus de jeunes décrochent le bac qu'il y a quinze ans.\n\nEn 2025, 682 000 candidats ont obtenu le bac, contre 532 000 en 2010 : 150 000 de plus. Lycéens et étudiants, mobilisés depuis la mi-septembre, réclament davantage de places dans le supérieur ; le Premier ministre fait ses annonces cet après-midi.\n\nÀ noter : le graphique montre une année sur trois ; le record date de 2020, année du bac sans épreuves finales.\n\nTu as eu ton bac en quelle année ?\n\nSource : Ministère de l'Éducation nationale, « Réussite au baccalauréat selon l'origine sociale »\nhttps://data.education.gouv.fr/explore/dataset/fr-en-reussite-au-baccalaureat-origine-sociale/\nPhoto : Sahaib, CC BY\n\n#statdefrance #opendata #actu #bac #education #etudiants #lyceens"
+}
