@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-08",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Énergie",
+  "palette": "nuit",
+  "template": "colonnes",
+  "num": "ACTU · 08.12",
+  "une": [
+    "Nucléaire : Macron lance ce mardi le programme des nouveaux réacteurs.",
+    "3 réacteurs sur 4 en service datent des années 1980."
+  ],
+  "photo": "posts/photos/2026-12-08-actu-12h.jpg",
+  "photo_credit": "Photo : Maarten Heerlien, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Beach_at_Saint-Martin-Plage_and_Penly_nuclear_power_station_2017-08-04_(54094877425).jpg",
+  "photo_focus": 0.5,
+  "title": "43 de nos 57 réacteurs nucléaires ont été mis en service dans les années 1980.",
+  "series": [
+    [
+      "Années 70",
+      3
+    ],
+    [
+      "Années 80",
+      43
+    ],
+    [
+      "Années 90",
+      6
+    ],
+    [
+      "Années 2000",
+      4
+    ],
+    [
+      "Depuis 2010",
+      1
+    ]
+  ],
+  "per_dot": 4,
+  "dot_unit": "réacteurs",
+  "question": "Ces réacteurs sont plus vieux que toi ?",
+  "source": "EDF, centrales nucléaires (2025)",
+  "source_url": "https://www.data.gouv.fr/datasets/centrales-de-production-nucleaire-dedf-sa",
+  "dataset_id": "63587afc1e8e90e9ce487174",
+  "calc": "data.csv (EDF SA, centrales nucléaires en exploitation, vision consolidée au 31/12/2025 selon meta.json ; 57 lignes = 57 tranches, toutes filière « Nucléaire »). Année de la colonne « Date de mise en service industrielle », comptage par décennie : 1970-1979 : 3 (Bugey 2, 3, 4, 1979) ; 1980-1989 : 43 ; 1990-1999 : 6 ; 2000-2009 : 4 (Chooz B 1-2, Civaux 1-2) ; 2010 et après : 1 (Flamanville 3, 2026-04-26). 43/57 = 75,4 % → « 3 sur 4 ». Rendu : per_dot 4, 1 point minimum par colonne (valeurs exactes affichées). Info retenue : Emmanuel Macron donne ce mardi 8 décembre, en Conseil de politique nucléaire à l'Élysée, le coup d'envoi du nouveau programme nucléaire (six EPR2 à Penly, Gravelines et Bugey attendus entre 2038 et 2043, sites de huit réacteurs supplémentaires à annoncer ; feu vert formel de Bruxelles attendu en 2027) : franceinfo, Le Monde, 20 Minutes, AFP, tendance Google « epr2 ». Écartés : mort de Morgane après un appel au Samu (décès), Nîmes, Heaulme, procès Saint-Genès (faits divers, judiciaire), Ukraine, Syrie (conflits), sondage Lisnard/Le Pen (sondage), budget de la Sécurité sociale et 49.3 (pas de chiffre neutre évident ; réserve), mesures pour les lycéens (déjà traité le 07/12). Photo : plage de Saint-Martin-Plage et centrale de Penly (site retenu pour deux EPR2), Wikimedia Commons, CC BY, recadrée en 4:5 sur la centrale ; silhouettes lointaines non reconnaissables.",
+  "news_topic": "Emmanuel Macron donne le coup d'envoi du nouveau programme nucléaire français (six EPR2, huit réacteurs supplémentaires)",
+  "news_links": [
+    "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html",
+    "https://www.connaissancedesenergies.org/afp/macron-va-donner-le-coup-denvoi-du-nouveau-programme-nucleaire-en-france-261208",
+    "https://www.france24.com/fr/info-en-continu/20261208-macron-va-donner-le-coup-d-envoi-du-nouveau-programme-nucl%C3%A9aire-en-france"
+  ],
+  "caption": "Les trois quarts de nos réacteurs nucléaires sont nés en une seule décennie.\n\nSur les 57 réacteurs d'EDF en exploitation, 43 ont été mis en service dans les années 1980. Depuis 2010, un seul s'est ajouté : Flamanville 3. Emmanuel Macron donne ce mardi le coup d'envoi d'un nouveau programme de réacteurs.\n\nCes réacteurs sont plus vieux que toi ?\n\nSource : Electricité de France, « Centrales de production nucléaire d'EDF SA », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/centrales-de-production-nucleaire-dedf-sa\nPhoto : Maarten Heerlien, CC BY\n\n#statdefrance #opendata #actu #nucleaire #energie #electricite #edf"
+}
