@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "slot": "actu12",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Énergie",
   "palette": "nuit",
@@ -51,5 +51,8 @@
     "https://www.connaissancedesenergies.org/afp/macron-va-donner-le-coup-denvoi-du-nouveau-programme-nucleaire-en-france-261208",
     "https://www.france24.com/fr/info-en-continu/20261208-macron-va-donner-le-coup-d-envoi-du-nouveau-programme-nucl%C3%A9aire-en-france"
   ],
-  "caption": "Les trois quarts de nos réacteurs nucléaires sont nés en une seule décennie.\n\nSur les 57 réacteurs d'EDF en exploitation, 43 ont été mis en service dans les années 1980. Depuis 2010, un seul s'est ajouté : Flamanville 3. Emmanuel Macron donne ce mardi le coup d'envoi d'un nouveau programme de réacteurs.\n\nCes réacteurs sont plus vieux que toi ?\n\nSource : Electricité de France, « Centrales de production nucléaire d'EDF SA », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/centrales-de-production-nucleaire-dedf-sa\nPhoto : Maarten Heerlien, CC BY\n\n#statdefrance #opendata #actu #nucleaire #energie #electricite #edf"
+  "caption": "Les trois quarts de nos réacteurs nucléaires sont nés en une seule décennie.\n\nSur les 57 réacteurs d'EDF en exploitation, 43 ont été mis en service dans les années 1980. Depuis 2010, un seul s'est ajouté : Flamanville 3. Emmanuel Macron donne ce mardi le coup d'envoi d'un nouveau programme de réacteurs.\n\nCes réacteurs sont plus vieux que toi ?\n\nSource : Electricité de France, « Centrales de production nucléaire d'EDF SA », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/centrales-de-production-nucleaire-dedf-sa\nPhoto : Maarten Heerlien, CC BY\n\n#statdefrance #opendata #actu #nucleaire #energie #electricite #edf",
+  "ig_media_id": "18119157476150886",
+  "ig_permalink": "https://www.instagram.com/p/Dgr2jzXIQyL/",
+  "published_at": "2026-12-08T12:03:04.161365+01:00"
 }
