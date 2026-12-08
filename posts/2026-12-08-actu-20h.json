@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Institutions",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 08.12",
+  "une": [
+    "Budget de la Sécu : Lecornu engage le 49.3.",
+    "LFI et le PS déposent chacun une motion de censure."
+  ],
+  "photo": "posts/photos/2026-12-08-actu-20h.jpg",
+  "photo_credit": "Photo : DXR, domaine public",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Paris_7e,_NW_View_140402_1.jpg",
+  "photo_focus": 0.5,
+  "source": "franceinfo, Le Monde, Europe 1 (08/12/2026)",
+  "source_url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique nouvelle et pertinente. Collecte (sécurité sociale ; dépenses de santé ; assurance maladie ; nappes phréatiques ; pauvreté ; minimum vieillesse) : DREES comptes de la santé (cns_sha) écarté, car le même chiffre (353 Md€ de dépense de santé, 71 % financés par la Sécu, 2025) a été publié le 12/11 (drees:cns_financement) ; le budget de la Sécu a aussi été traité le 26/11 (comptes de la protection sociale) ; DREES « skyline » (dépenses publiques en % du PIB potentiel vs 11 pays) écarté : jargon et cadrage comparatif trop orienté en plein débat budgétaire. Réserves : seniors pauvres (un seul titre, Le Monde ; pauvreté déjà traitée les 16/11 et 23/11) et nappes phréatiques (aucun jeu exploitable trouvé). Info retenue : Sébastien Lecornu engage mardi 8 décembre l'article 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale ; LFI et le PS annoncent déposer chacun une motion de censure (franceinfo « deux motions de censure », Europe 1 et Ouest-France « LFI et le PS vont déposer chacun une motion de censure », Le Monde, 20 Minutes, Boursorama/AFP). Sujets écartés : nucléaire / EPR2 (sujet du post de 12h), mort de Morgane et régulation du Samu, Nîmes, Bolloré, Heaulme (décès, faits divers, judiciaire), Ukraine (conflit), sondage Lisnard / Le Pen (sondage), proposition de Marine Le Pen sur les frais bancaires (proposition d'un camp), Frank Miller (décès), vigilance neige (pas l'info dominante). Photo : façade du Palais-Bourbon (Assemblée nationale), Wikimedia Commons, domaine public, aucune personne.",
+  "news_topic": "Budget de la Sécurité sociale : Sébastien Lecornu engage le 49.3 sur la première partie du texte, LFI et le PS déposent chacun une motion de censure",
+  "news_links": [
+    "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html",
+    "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html",
+    "https://www.europe1.fr/politique/en-direct-budget-de-la-securite-sociale-2027-sebastien-lecornu-declenche-un-premier-49-3-lfi-va-deposer-une-motion-de-censure-1253801"
+  ],
+  "caption": "Le budget de la Sécu passera sans vote, sauf censure.\n\nSébastien Lecornu a engagé mardi, avec l'article 49.3, la responsabilité de son gouvernement sur la première partie du budget de la Sécurité sociale. Ce volet est considéré comme adopté sans vote, sauf si une motion de censure est adoptée. LFI et le PS ont annoncé déposer chacun la leur.\n\nSource : franceinfo, Le Monde, Europe 1\nhttps://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html\nPhoto : DXR, domaine public\n\n#statdefrance #actu #budget #securitesociale #assembleenationale #politique"
+}
