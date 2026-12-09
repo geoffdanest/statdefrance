@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 09.12",
+  "une": [
+    "Présidentielle : les dates du vote rediscutées.",
+    "Premier tour le 18 ou le 11 avril : choix d'ici début février."
+  ],
+  "photo": "posts/photos/2026-12-09-actu-20h.jpg",
+  "photo_credit": "Photo : Rogi Lensing, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=58566705",
+  "photo_focus": 0.5,
+  "source": "franceinfo, Sud Radio (09/12/2026)",
+  "source_url": "https://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique nouvelle et pertinente. Collectes (élection présidentielle ; présidentielle 2022 ; participation ; abstention ; résultats élections ; catastrophes naturelles, puis Election présidentielle des 10 et 24 avril 2022 ; présidentielle 2017 ; résultats définitifs du 1er tour…, puis présidentielle ; premier tour ; second tour ; participation électorale ; inscrits listes électorales) : aucun jeu de résultats ou de participation à la présidentielle n'a été trouvé ; seuls sont sortis les temps de parole 2022 (exclus par la ligne éditoriale), les résultats et listes des municipales 2026 (sans lien évident avec les dates de la présidentielle), des jeux locaux d'Antibes (inscrits, catastrophes naturelles) et des jeux hors sujet (SNCF, éducation). Info retenue : mercredi 9 décembre, à la demande d'Emmanuel Macron, le ministre de l'Intérieur Laurent Nuñez ouvre de nouvelles consultations avec les partis sur les deux calendriers possibles (18 avril et 2 mai, ou 11 et 25 avril) ; décision « fin janvier ou tout début février » (Sud Radio ; titre franceinfo : dates fixées « au plus tard » fin janvier ou début février ; infodujour). Sujets écartés : catastrophes naturelles à 7,3 milliards (réserve, aucune donnée nationale collectée), budget et motions de censure (traité le 08/12 à 20h, pas de donnée), mort de Margaux Tinel, de Morgane, enfant à vélo (décès, faits divers), Andrew Tate, procès à Marseille (judiciaire), Ukraine, Pakistan, Congo (conflits), Eriksen, Aston Villa-PSG (sport). Photo : isoloirs dans un bureau de vote parisien, Wikimedia Commons, CC BY, aucune personne reconnaissable (seuls des pieds visibles sous les rideaux).",
+  "news_topic": "Présidentielle 2027 : le gouvernement relance les consultations sur les dates du scrutin (18 avril et 2 mai, ou 11 et 25 avril)",
+  "news_links": [
+    "https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html",
+    "https://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle",
+    "https://infodujour.fr/politique/elections/presidentielles/88472-presidentielle-2027-les-dates-du-scrutin-font-debat"
+  ],
+  "caption": "Le calendrier de la présidentielle n'est peut-être pas encore définitif.\n\nÀ la demande d'Emmanuel Macron, le ministre de l'Intérieur, Laurent Nuñez, rouvre les consultations avec les partis sur deux options : premier tour le 18 avril et second tour le 2 mai, comme prévu, ou une semaine plus tôt, les 11 et 25 avril. La décision tombera fin janvier ou début février.\n\nSource : franceinfo, Sud Radio\nhttps://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle\nPhoto : Rogi Lensing, CC BY\n\n#statdefrance #actu #presidentielle2027 #election #politique #france"
+}
