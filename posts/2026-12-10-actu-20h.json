@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Société",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 10.12",
+  "une": [
+    "Insee : 343 000 personnes vivent sans domicile dans l'Hexagone.",
+    "Près d'un tiers ont moins de 18 ans."
+  ],
+  "photo": "posts/photos/2026-12-10-actu-20h.jpg",
+  "photo_credit": "Photo : Foto_blog, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Homeless_people_camping_by_Foto_blog_in_Paris.jpg",
+  "photo_focus": 0.5,
+  "source": "Insee, RFI, AFP (10/12/2026)",
+  "source_url": "https://fr.news.yahoo.com/france-343000-personnes-domicile-2025-163115735.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique exploitable. Chiffre visé : places d'hébergement d'urgence ou nombre de sans-domicile. Collectes : (sans domicile ; hébergement d'urgence ; sans-abri ; hébergement ; VIH ; dette publique) n'a donné que des jeux hors sujet (EHPAD, tourisme, internats, autotests) ; le panorama statistique DREES (places d'hébergement d'urgence, CHRS) a été tronqué au téléchargement (fichier trop gros, sans meta.json) et mélange les périmètres géographiques d'une année à l'autre : écarté. Relance (sans-domicile ; hébergement généraliste ; places d'hébergement ; sans abri ; SIAO ; nuitées hôtelières) : aucun jeu. Les résultats de l'enquête Sans domicile 2025 de l'Insee ne sont pas publiés en open data exploitable par la collecte. Info retenue (publiée dans l'après-midi du 10/12/2026, titres franceinfo, Le Monde, 20 Minutes) : l'Insee estime à 343 000 le nombre de personnes sans domicile en France métropolitaine en 2025 ; « Près d'un tiers d'entre elles sont des mineurs » (AFP, repris par Le Singulier) et titre RFI « dont près d'un tiers de mineurs » ; 12 % dorment dehors ou dans des lieux non prévus pour l'habitation (RFI, AFP). Non retenus : le doublement depuis 2012 (143 000), car le champ de l'enquête a été élargi ; la part de personnes immigrées (pas de chiffre visant un groupe). Sujets écartés : Mediapart/Mélenchon et procès RN (affaires visant des personnes), Lisnard à « L'Heure de vérité » (pas d'info nouvelle ni de chiffre électoral neutre), Israël, Ukraine, Liban (conflits), enfant tué par un bus, incendie à Lille-Annœullin, violences dans une école (faits divers), Bolloré, PSG (judiciaire), Mbappé, OM, biathlon (sport), Airbus (sans donnée française), prix du gaz (sujet du post de 12h). Réserves : effort budgétaire 2027 et remboursement de la PrEP (aucun jeu pertinent). Photo : tentes alignées le long du canal Saint-Martin à Paris, noir et blanc, Wikimedia Commons, CC BY ; silhouettes lointaines non reconnaissables, aucune marque dominante.",
+  "news_topic": "L'Insee estime à 343 000 le nombre de personnes sans domicile en France métropolitaine en 2025, dont près d'un tiers de mineurs",
+  "news_links": [
+    "https://fr.news.yahoo.com/france-343000-personnes-domicile-2025-163115735.html",
+    "https://lesinguliersete.fr/sans-domicile-la-france-compte-343-000-personnes-et-un-tiers-ont-moins-de-18-ans/",
+    "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html"
+  ],
+  "caption": "Près d'un sans-domicile sur trois est mineur.\n\nL'Insee a publié ce jeudi les résultats de sa grande enquête de 2025 : 343 000 personnes vivaient sans domicile en France métropolitaine. La plupart sont hébergées, mais 12 % dorment dehors ou dans des lieux qui ne sont pas faits pour y vivre.\n\nSource : Insee, via RFI et l'AFP\nhttps://fr.news.yahoo.com/france-343000-personnes-domicile-2025-163115735.html\nPhoto : Foto_blog, CC BY\n\n#statdefrance #actu #sansdomicile #logement #pauvrete #insee #france"
+}
