@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Énergie",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 10.12",
+  "une": [
+    "Gaz : le prix repère augmente de 3,9 % en janvier.",
+    "Contrats indexés : 12 € de plus en moyenne sur la facture du mois."
+  ],
+  "photo": "posts/photos/2026-12-10-actu-12h.jpg",
+  "photo_credit": "Photo : Ben Britten, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Playing_with_fire_-_Flickr_-_tauntingpanda.jpg",
+  "photo_focus": 0.5,
+  "source": "CRE, franceinfo (10/12/2026)",
+  "source_url": "https://www.cre.fr/actualites/toute-lactualite/le-prix-repere-de-vente-de-gaz-augmente-de-39-ttc-au-1er-janvier-2027.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique nouvelle et pertinente. Collectes (prix du gaz ; gaz naturel ; chauffage ; précarité énergétique ; moyens de paiement ; comptes inactifs, puis combustible principal ; gaz de ville ; prix de l'énergie ; consommation de gaz ; logements chauffés, puis tarifs réglementés ; tarif réglementé gaz ; prix repère ; résidences principales ; dépenses énergétiques) : « Nombre de résidences principales par énergie de chauffage » et « Nombre de ménages en précarité énergétique logement » (Ecolab) n'ont livré que le fichier de description des champs, sans les données ; idem pour les jeux DPE ; les autres jeux (gaz renouvelable par région, énergie fossile dans l'industrie, coûts de rénovation, DPE tertiaire, biométhane, logements DOM par Iris) sont sans lien direct avec la hausse ; les indices de prix Insee DS_IPC_PM et DS_IPCH ont déjà servi. Écart non retenu : franceinfo titre « plus de 56 % sur un an », mais 214,37 / 137,51 (janvier 2026 selon jechange) donne +55,9 % et Selectra cite un autre niveau pour janvier 2026 : chiffre annuel écarté faute de concordance. Info retenue : la CRE publie le 10 décembre 2026 le prix repère de vente de gaz de janvier 2027, en hausse de 3,9 % TTC (214,37 €/MWh TTC contre 206,26 au 1er décembre) ; CRE : « La CRE évalue l'impact sur les factures à 12 € TTC en moyenne au mois de janvier » pour les offres indexées sur ce prix ; les offres à prix fixe (environ 40 % des ménages fin 2025) ne sont pas concernées ; repris par franceinfo et jechange. Sujets écartés : mort de Ginette Kolinka (décès), Mediapart/Mélenchon, propos de Bardella, gifle à Vincent Bolloré, PSG mis en examen, Koba LaD (judiciaire, accusations), Ukraine/Poutine, Israël (conflits), Mbappé, Lens (sport), budget de l'État et CMP, censure (politique, pas de chiffre électoral neutre), euro numérique et argent oublié (réserves, aucune donnée). Photo : brûleur de gazinière à flamme bleue en gros plan, Wikimedia Commons (Flickr), CC BY, aucune personne ni marque.",
+  "news_topic": "Le prix repère du gaz publié par la CRE augmente de 3,9 % au 1er janvier 2027",
+  "news_links": [
+    "https://www.cre.fr/actualites/toute-lactualite/le-prix-repere-de-vente-de-gaz-augmente-de-39-ttc-au-1er-janvier-2027.html",
+    "https://www.franceinfo.fr/economie/le-prix-de-reference-du-gaz-augmente-de-3-9-en-janvier-une-hausse-de-plus-de-56-sur-un-an_8323161.html",
+    "https://www.jechange.fr/energie/gaz/news/prix-repere-gaz-3-9-pourcent-1er-janvier-2027-facture-chauffage"
+  ],
+  "caption": "Le gaz augmente encore au 1er janvier.\n\nLa Commission de régulation de l'énergie a publié ce jeudi son prix repère de janvier : +3,9 %. Pour les contrats dont le prix suit ce repère, la facture de janvier grimpe de 12 € en moyenne. Les contrats à prix fixe ne sont pas concernés.\n\nSource : Commission de régulation de l'énergie, franceinfo\nhttps://www.cre.fr/actualites/toute-lactualite/le-prix-repere-de-vente-de-gaz-augmente-de-39-ttc-au-1er-janvier-2027.html\nPhoto : Ben Britten, CC BY\n\n#statdefrance #actu #gaz #energie #chauffage #pouvoirdachat #france"
+}
