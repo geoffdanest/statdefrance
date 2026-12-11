@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Santé",
+  "palette": "nuit",
+  "template": "classement",
+  "num": "ACTU · 11.12",
+  "une": [
+    "L'Europe va taxer la cigarette électronique.",
+    "6 % des 18-79 ans vapotent chaque jour en France."
+  ],
+  "photo": "posts/photos/2026-12-11-actu-20h.jpg",
+  "photo_credit": "Photo : Lindsay Fox, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Vaping_-_Vaporizer_-_Vape_Pen_-_E-Cig_(24961321463).jpg",
+  "photo_focus": 0.5,
+  "title": "Vapoter, un truc de jeunes ? Les 30-49 ans vapotent autant.",
+  "axis_label": "Vapotent chaque jour, selon l'âge (2024)",
+  "range": [
+    0,
+    10
+  ],
+  "step": 2,
+  "value_suffix": " %",
+  "rows": [
+    {
+      "name": "18-29 ans",
+      "value": 7.8
+    },
+    {
+      "name": "30-39 ans",
+      "value": 8.3,
+      "highlight": true
+    },
+    {
+      "name": "40-49 ans",
+      "value": 8.2,
+      "highlight": true
+    },
+    {
+      "name": "50-59 ans",
+      "value": 6.5
+    },
+    {
+      "name": "60-69 ans",
+      "value": 3.4
+    },
+    {
+      "name": "70-79 ans",
+      "value": 1.0
+    }
+  ],
+  "question": "Autour de toi, ça vapote ?",
+  "source": "Santé publique France, Baromètre 2024",
+  "source_url": "https://odisse.santepubliquefrance.fr/explore/dataset/vapotage-indicateurs-du-barometre-2024/",
+  "dataset_id": "odisse:vapotage-indicateurs-du-barometre-2024",
+  "calc": "Fichier Odissé « Vapotage : Indicateurs du Baromètre de Santé publique France 2024 » (data.csv, sep ;), indicateur « Vapotage quotidien », année 2024. Ensemble (sexe, âge, diplôme, région, situation pro, PCS, situation financière = Tous) : estimation 6.1 % [5,8-6,4]. Par âge (sexe Tous, autres dimensions Tous) : 18-29 ans 7.8 [6,9-8,7] ; 30-39 ans 8.3 [7,5-9,3] ; 40-49 ans 8.2 [7,4-9,1] ; 50-59 ans 6.5 [5,8-7,3] ; 60-69 ans 3.4 [2,9-4] ; 70-79 ans 1.0 [0,6-1,4]. Les intervalles de confiance des 18-29, 30-39 et 40-49 ans se recouvrent : d'où « autant que », jamais « plus que ». Champ : 18-79 ans, France hexagonale + Guadeloupe, Guyane, Martinique, La Réunion. Info du jour : les ministres des Finances des 27, réunis à Bruxelles le 11/12/2026, ont approuvé l'extension des taxes minimales sur le tabac au vapotage et aux sachets de nicotine (liquides nicotinés : à terme 30 % du prix moyen ou 36 centimes/ml), appliquées progressivement de 2028 à 2032 (AFP via Europe 1, La Libre ; titres franceinfo et 20 Minutes). Info dominante de l'après-midi, le 49.3 sur la partie recettes du budget de l'État (abattement de 10 % des retraités plafonné à 1 000 €), écartée faute de donnée publique solide dans les collectes (retraités ; pensions ; impôt sur le revenu ; foyers fiscaux ; niveau de vie des retraités : seuls jeux DREES nouveaux retraités, régime agricole, sans lien direct) et parce qu'un 49.3 a déjà fait l'actu 20h du 08/12. Sujets écartés : Ukraine, Israël (conflits/étranger), Delogu, Bagayoko, rue d'Aubagne (judiciaire), décès de Jean Bousquet, Nîmes (fait divers), sport.",
+  "news_topic": "Les ministres des Finances de l'UE approuvent des taxes minimales sur le vapotage et les sachets de nicotine",
+  "news_links": [
+    "https://www.franceinfo.fr/sante/l-union-europeenne-va-taxer-le-vapotage-au-nom-de-la-sante-publique_8325297.html",
+    "https://www.europe1.fr/international/lue-releve-les-taxes-minimales-sur-le-tabac-et-les-etend-au-vapotage-et-aux-sachets-de-nicotine-1256063",
+    "https://www.lalibre.be/dernieres-depeches/2026/12/11/lue-va-taxer-le-vapotage-et-les-sachets-de-nicotine-au-nom-de-la-sante-publique-54PHBTH46RBPHJEGA4PA2GL5Q4/"
+  ],
+  "caption": "La cigarette électronique n'est pas qu'une affaire de jeunes.\n\nEn 2024, 6 % des 18-79 ans vapotaient chaque jour. Chez les 30-49 ans, c'est plus de 8 %, autant que chez les 18-29 ans, puis la pratique chute après 60 ans. Ce vendredi, les ministres des Finances des Vingt-Sept ont approuvé des taxes minimales sur le vapotage, appliquées progressivement à partir de 2028.\n\nÀ noter : enquête déclarative auprès des 18-79 ans, en France hexagonale et dans quatre départements d'outre-mer.\n\nAutour de toi, ça vapote ?\n\nSource : Santé publique France, « Vapotage : Indicateurs du Baromètre de Santé publique France 2024 »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/vapotage-indicateurs-du-barometre-2024/\nPhoto : Lindsay Fox, CC BY\n\n#statdefrance #opendata #sante #vapotage #cigaretteelectronique #tabac #europe"
+}
