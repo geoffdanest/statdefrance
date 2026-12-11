@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 110",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Démographie",
   "template": "matrice",
   "display": "1,53",
@@ -31,5 +31,8 @@
   "dataset_id": "insee:DS_NAISSANCES_FECONDITE_SERIES",
   "question": "Tu as combien de frères et sœurs ?",
   "calc": "DS_NAISSANCES_FECONDITE_SERIES, GEO=FM (France métropolitaine), FREQ=A, EC_MEASURE=FERIND (indicateur conjoncturel de fécondité, pour 100 femmes), AGE=_T : 1950 295 ; 1975 193 ; 2010 202 ; 2025 153 (provisoire). Seules valeurs ≤ 153 depuis 1901 : 1915 (152), 1916 (123), 1917 (134). France entière 2025 : 156.",
-  "caption": "Il faut remonter à la Première Guerre mondiale pour trouver moins de bébés par femme.\n\nEn 2025, la fécondité est tombée à 1,53 enfant par femme en métropole. En 2010, elle dépassait encore 2. Un niveau aussi bas n’avait pas été vu depuis 1917.\n\nÀ noter : chiffre 2025 provisoire ; 1,56 en comptant l’outre-mer.\n\nTu as combien de frères et sœurs ?\n\nSource : Insee, « Naissances et fécondité - séries longues »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_NAISSANCES_FECONDITE_SERIES\n\n#statdefrance #opendata #demographie #natalite #famille #insee"
+  "caption": "Il faut remonter à la Première Guerre mondiale pour trouver moins de bébés par femme.\n\nEn 2025, la fécondité est tombée à 1,53 enfant par femme en métropole. En 2010, elle dépassait encore 2. Un niveau aussi bas n’avait pas été vu depuis 1917.\n\nÀ noter : chiffre 2025 provisoire ; 1,56 en comptant l’outre-mer.\n\nTu as combien de frères et sœurs ?\n\nSource : Insee, « Naissances et fécondité - séries longues »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_NAISSANCES_FECONDITE_SERIES\n\n#statdefrance #opendata #demographie #natalite #famille #insee",
+  "ig_media_id": "17979522039178644",
+  "ig_permalink": "https://www.instagram.com/p/DgzQXXCIU9Z/",
+  "published_at": "2026-12-11T09:03:14.711020+01:00"
 }
