@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-11",
+ "slot": "actu12",
+ "status": "validated",
+ "auto": true,
+ "theme": "Outre-mer",
+ "palette": "nuit",
+ "template": "une",
+ "num": "ACTU · 11.12",
+ "une": [
+  "Aux Antilles, des résultats « pas à la hauteur », reconnaît Macron.",
+  "Sa tournée de trois jours commence ce vendredi."
+ ],
+ "photo": "posts/photos/2026-12-11-actu-12h.jpg",
+ "photo_credit": "Photo : racoon971, CC BY",
+ "photo_source": "https://commons.wikimedia.org/wiki/File:Marianne_Danica_Port_autonome_de_Pointe-a-Pitre_(Guadeloupe).jpg",
+ "photo_focus": 0.5,
+ "source": "France-Antilles, RFI, franceinfo (11/12/2026)",
+ "source_url": "https://www.franceinfo.fr/politique/emmanuel-macron-reconnait-que-les-resultats-de-ses-mandats-ne-sont-pas-a-la-hauteur-aux-antilles_8324559.html",
+ "dataset_id": null,
+ "calc": "Pas de donnée publique nouvelle et pertinente. Info dominante du matin : examen des deux motions de censure de gauche sur le budget de la Sécu (franceinfo, Le Monde, 20 Minutes) ; écartée pour ce créneau car le vote n'était pas connu à 11h et le sujet (49.3 + dépôt des motions) a déjà été traité le 08/12 à 20h ; données Sécu déjà publiées (12/11, 26/11). Info retenue : entretien d'Emmanuel Macron à France-Antilles publié le 11/12 (repris par RFI, franceinfo, Le Monde, France 24, Outre-mer La 1ère) : les résultats « ne sont pas à la hauteur de ce que je veux pour notre pays », avant une tournée du 11 au 13 décembre en Martinique, Guadeloupe et Saint-Martin (programme RCI, RFI, franceinfo « déplacement de trois jours »). Collectes (motion de censure ; sécurité sociale ; durée du travail ; temps de travail ; heures supplémentaires ; précarité énergétique, puis taux de chômage ; Martinique ; Guadeloupe ; outre-mer ; comparaison spatiale des prix ; vie chère, puis taux de chômage localisé ; chômage par région ; demandeurs d'emploi ; chômage des jeunes ; eau potable Guadeloupe, relancée une fois après une collecte vide) : aucun jeu sur le chômage ou les prix par département d'outre-mer (« Taux de chômage au sens du recensement » et « Ménages en précarité énergétique » : fichier de description des champs seulement) ; Insee DD_EEC sans détail géographique ; DS_RP_LOGEMENT_DOM_PRINC déjà utilisé le 02/12 (variante Iris : « eau froide seulement » ne correspond pas aux coupures d'eau évoquées) ; jeux Ameli, ADEME, Odissé, Éducation sans lien direct. Chiffre « près de 30 % des 15-29 ans au chômage » cité dans l'entretien non retenu faute de source officielle ouverte vérifiée. Réserves étudiées : 35 heures (un seul titre) et précarité énergétique (pas de données). Sujets écartés : mort et hommage à Ginette Kolinka (décès), Ukraine, Israël, Soudan (conflits), Le Pen cassation, Péchier, Bolloré, Mucem, Bordeaux (judiciaire), sport, Lisnard à « L'Heure de vérité » (passage télé d'un candidat, aucun chiffre électoral neutre). Photo : port de Pointe-à-Pitre (Guadeloupe), Wikimedia Commons, CC BY, aucune personne.",
+ "news_topic": "Emmanuel Macron reconnaît que ses résultats aux Antilles ne sont « pas à la hauteur », avant une tournée de trois jours en Martinique, Guadeloupe et Saint-Martin",
+ "news_links": [
+  "https://www.franceinfo.fr/politique/emmanuel-macron-reconnait-que-les-resultats-de-ses-mandats-ne-sont-pas-a-la-hauteur-aux-antilles_8324559.html",
+  "https://www.shango.media/rfi-france-attendu-aux-antilles-macron-reconnait-que-les-resultats-ne-sont-pas-a-la-hauteur-12136528",
+  "https://rci.fm/deuxiles/infos/Politique/Emmanuel-Macron-aux-Antilles-le-programme-du-president-de-la-Republique-du-11-au-13"
+ ],
+ "caption": "Emmanuel Macron arrive aux Antilles avec un constat : « pas à la hauteur ».\n\nDans un entretien à France-Antilles publié ce vendredi, il estime que les résultats « ne sont pas à la hauteur » de ce qu'il veut pour le pays et dit en prendre sa part de responsabilité. Sa tournée de trois jours passe par la Martinique, la Guadeloupe et Saint-Martin, avec au programme les sargasses, l'eau, le chlordécone et le narcotrafic.\n\nSource : France-Antilles, RFI, franceinfo\nhttps://www.franceinfo.fr/politique/emmanuel-macron-reconnait-que-les-resultats-de-ses-mandats-ne-sont-pas-a-la-hauteur-aux-antilles_8324559.html\nPhoto : racoon971, CC BY\n\n#statdefrance #actu #antilles #martinique #guadeloupe #outremer #france"
+}
