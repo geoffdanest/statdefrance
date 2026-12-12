@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 112",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Santé",
   "template": "classement",
   "title": "Grippe aux urgences : l’Île-de-France loin devant.",
@@ -46,5 +46,8 @@
   "question": "Et autour de toi, ça tousse ?",
   "calc": "grippe-passages-urgences-et-actes-sos-medecin_reg, semaine 2026-S47, sursaud_cl_age_gene=Tous âges, taux_passages_grippe_sau (pour 100 000 passages) : Île-de-France 1 311,7 (1er de métropole) ; Corse 739,5 ; Grand Est 564,1 ; Normandie 544,5 ; Bretagne 405,7 ; Occitanie 339,4 (dernier de métropole). 1 311,7 / 339,4 = 3,9. Outre-mer non montré (Guyane 1 289, Réunion 1 106).",
   "caption": "La grippe ne frappe pas partout pareil.\n\nLa semaine du 16 novembre, 1 312 passages aux urgences sur 100 000 étaient dus à la grippe en Île-de-France. En Occitanie, c’était 339, près de 4 fois moins.\n\nÀ noter : part des passages aux urgences liés à la grippe, pas le nombre de malades.\n\nEt autour de toi, ça tousse ?\n\nSource : Santé publique France, « Grippe : Passages aux urgences et Actes SOS Médecins (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/grippe-passages-urgences-et-actes-sos-medecin_reg/\n\n#statdefrance #opendata #sante #grippe #urgences #regions",
-  "decimals": 0
+  "decimals": 0,
+  "ig_media_id": "17922920748537205",
+  "ig_permalink": "https://www.instagram.com/p/Dg11L7jDmmz/",
+  "published_at": "2026-12-12T09:03:35.828284+01:00"
 }
