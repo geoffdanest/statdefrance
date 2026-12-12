@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Présidentielle 2027",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 12.12",
+  "une": [
+    "Présidentielle : la campagne s'invite en outre-mer.",
+    "Mélenchon aux Antilles, Le Pen à Mayotte."
+  ],
+  "photo": "posts/photos/2026-12-12-actu-12h.jpg",
+  "photo_credit": "Photo : Jamain, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=116808675",
+  "photo_focus": 0.5,
+  "source": "AFP, franceinfo (12/12/2026)",
+  "source_url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique nouvelle et pertinente. Info retenue (priorité présidentielle) : la campagne présidentielle passe par l'outre-mer ce week-end. Jean-Luc Mélenchon est arrivé vendredi soir en Martinique pour une tournée aux Antilles (meeting dimanche au Robert, réunion publique jeudi à Capesterre-Belle-Eau en Guadeloupe) (dépêche AFP du 12/12 via La Libre et Boursorama ; titre franceinfo « aux Antilles pour mobiliser en vue de la présidentielle » ; RCI : du 11 au 19 décembre). Marine Le Pen est arrivée à Mayotte (titre du direct franceinfo du 12/12 ; direct 20 Minutes « Le Pen arrive à Mayotte » ; AFP : elle doit se rendre aux Antilles en début de semaine prochaine après Mayotte). Chiffre électoral neutre cherché (participation / abstention par département à la présidentielle 2022, parrainages) : trois collectes (élection présidentielle 2022 ; résultats présidentielle ; parrainages ; prêt à taux zéro ; retraités ; assurance habitation, puis élection présidentielle des 10 et 24 avril 2022 ; présidentielle 2022 résultats définitifs ; abstention ; participation élections ; parrainages, puis présidentielle ; élection présidentielle ; listes électorales ; outre-mer ; boissons sucrées ; logement neuf) : seuls « Temps de parole des candidats 2022 » (exclu par NEWS.md), « Âge des inscrits à Antibes » (local, sans lien), Insee logements DOM Iris (déjà écarté le 11/12, sans lien électoral) et des jeux sans rapport. L'abstention aux Antilles « deux fois plus forte que la moyenne nationale » en 2022 n'est citée qu'en légende, attribuée à l'AFP. Réserves étudiées : budget 2027 (PTZ, retraités) et allègement de la taxe sur les produits sucrés : aucun jeu collecté. Sujets écartés : explosions en Serbie, fusillade de Milwaukee, Valentin Rey à Nîmes (drames, faits divers), Ukraine, Gaza (conflits), décès d'Ethel Caterham, hommage à Ginette Kolinka (décès), Delogu, Bagayoko (judiciaire), sport, Miss France. Photo : urne électorale transparente « Bureau de vote n° 108 », Wikimedia Commons, CC BY, aucune personne.",
+  "news_topic": "Présidentielle 2027 : Jean-Luc Mélenchon en tournée aux Antilles, Marine Le Pen à Mayotte",
+  "news_links": [
+    "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/",
+    "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
+    "https://www.boursorama.com/actualite-economique/actualites/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-3575ee223930ad67e298d757dc39cdfb"
+  ],
+  "caption": "Ce week-end, la présidentielle se joue aussi à des milliers de kilomètres de Paris.\n\nJean-Luc Mélenchon est arrivé vendredi en Martinique pour une tournée aux Antilles, avec un meeting dimanche puis une étape en Guadeloupe. Marine Le Pen est arrivée à Mayotte et doit ensuite se rendre aux Antilles. Lors de la dernière présidentielle, l'abstention aux Antilles était deux fois plus forte qu'en moyenne nationale, rappelle l'AFP.\n\nSource : AFP, franceinfo\nhttps://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/\nPhoto : Jamain, CC BY\n\n#statdefrance #actu #presidentielle2027 #election #outremer #antilles #mayotte"
+}
