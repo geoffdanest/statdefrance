@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "6299dc7081497ac2f495b91e",
+  "title": "Age des citoyens inscrits sur les listes électorales d'Antibes",
+  "page": "https://www.data.gouv.fr/datasets/age-des-citoyens-inscrits-sur-les-listes-electorales-dantibes",
+  "organization": "Ville d'Antibes",
+  "description": "Nombre de citoyens inscrits sur les listes électorales, répartis par tranche d'âge et par sexe. Pour la réutilisation du présent jeu de données, dont les conditions (licence ouverte / open licence 2.0) sont très souples, il est en revanche obligatoire de mentionner la paternité de l’information sous la forme suivante : « Source : Ville d’Antibes, disponible sur data.gouv.fr, mise à jour du \\[indiquer la dernière date de mise à jour] ». Merci.\n",
+  "resource_title": "antibes-age-citoyens-liste-electorale.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/age-des-citoyens-inscrits-sur-les-listes-electorales-dantibes/20260730-071308/antibes-age-citoyens-liste-electorale.csv",
+  "last_modified": "2026-07-30T07:13:08.970000+00:00",
+  "license": "lov2",
+  "origin": "actu",
+  "label": "listes électorales",
+  "query": "listes électorales",
+  "news": []
+}

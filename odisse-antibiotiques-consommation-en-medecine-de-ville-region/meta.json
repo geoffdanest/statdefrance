@@ -1,0 +1,17 @@
+{
+  "source": "odisse",
+  "dataset_id": "odisse:antibiotiques-consommation-en-medecine-de-ville-region",
+  "title": "Antibiotiques : Consommation en médecine de ville (Région)",
+  "page": "https://odisse.santepubliquefrance.fr/explore/dataset/antibiotiques-consommation-en-medecine-de-ville-region/",
+  "organization": "Santé publique France",
+  "description": "La consommation d'antibiotiques est mesurée en doses définies journalières (DDJ), une posologie de référence fixée par l'OMS pour un adulte de 70 kg selon l'indication principale de chaque molécule. Les indicateurs sont construits à partir des données des remboursements d'antibiotiques obtenues via le SNDS, rapportées à la population estimée à l'aide des données locales de l'Insee. Les données, mises à jour annuellement depuis 2009, incluent les consommations des résidents d'Ehpad sans pharmacie interne et les prescriptions hospitalières exécutées en ville. Les boîtes remboursées sont converties en DDJ en fonction du dosage et du nombre d'unités de chaque boîte, rapportées à 1000 habitants du territoire par jour. Précisions : Les données pour les enfants (&lt;15 ans) doivent être interprétées avec prudence, car elles sont basées sur des DDJ adultes, ce qui sous-estime la consommation des enfants. Seules les tendances d'évolution sont pertinentes pour cette tranche d'âge. Les prestations en Corse ne sont pas toujours correctement réparties entre ses deux départements. Les chiffres pour la France entière incluent la France métropolitaine et les départements d'Outre-mer (hors Mayotte). Les résultats sont présentés pour les années 2009 à 2022, basés sur les DDJ en vigueur depuis le 1er janvier 2021. Ces indicateurs ne permettent pas d'estimer le nombre de patients traités par antibiotique, étant donné qu'une ordonnance peut comprendre plusieurs antibiotiques. Les indicateurs conc",
+  "resource_title": "Antibiotiques : Consommation en médecine de ville (Région)",
+  "resource_url": "https://odisse.santepubliquefrance.fr/api/explore/v2.1/catalog/datasets/antibiotiques-consommation-en-medecine-de-ville-region/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-11-17T15:57:42+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "outre-mer",
+  "query": "outre-mer",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

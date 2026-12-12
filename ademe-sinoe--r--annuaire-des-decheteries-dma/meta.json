@@ -1,0 +1,17 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:sinoe-(r)-annuaire-des-decheteries-dma",
+  "title": "SINOE ® - Annuaire des déchèteries DMA",
+  "page": "https://data.ademe.fr/datasets/sinoe-(r)-annuaire-des-decheteries-dma",
+  "organization": "ADEME",
+  "description": "Le jeu de données \"**Annuaire des déchèteries acceptant des déchets ménagers et assimilés**\" contient la liste détaillée des déchèteries situées en France, ouvertes suivant l'année d'enquête nationale depuis 2009 (enquête bisannuelle). Pour l'année en cours, les données sont celles des dernières données saisies. Une enquête « Collecte » bisannuelle coordonnée par l'ADEME est réalisée sur les données des années impaires auprès de l’ensemble des collectivités (EPCI) en France et dans les départements et régions d'outre-mer (DROM) en charge de la compétence déchets, depuis 2005.",
+  "resource_title": "SINOE ® - Annuaire des déchèteries DMA",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/sinoe-(r)-annuaire-des-decheteries-dma/lines?format=csv&size=10000",
+  "last_modified": "2026-12-06T07:00:10.925Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "outre-mer",
+  "query": "outre-mer",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

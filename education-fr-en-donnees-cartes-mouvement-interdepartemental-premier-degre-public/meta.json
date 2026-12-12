@@ -1,0 +1,17 @@
+{
+  "source": "education",
+  "dataset_id": "education:fr-en-donnees-cartes-mouvement-interdepartemental-premier-degre-public",
+  "title": "Données relatives aux cartes du mouvement interdépartemental du premier degré public",
+  "page": "https://data.education.gouv.fr/explore/dataset/fr-en-donnees-cartes-mouvement-interdepartemental-premier-degre-public/",
+  "organization": "Ministère de l'Éducation nationale",
+  "description": "Cet actif a été lié à l'actif suivant : Données relatives aux cartes du mouvement interdépartemental du premier degré public - Visualization Source : MENJS-MESRI-DGRH-B2 Les enseignants du premier degré sont recrutés grâce à un concours académique. Ils sont affectés en stage dans un des départements de l’académie où ils ont réussi le concours, en fonction de leurs préférences et de leur rang de classement. Une fois titularisés, s’ils souhaitent changer de département par la suite, ils doivent participer au mouvement interdépartemental. Aucun changement de département ne peut leur être imposé. Les participants au mouvement remplissent une liste ordonnée de départements dans lesquels ils souhaitent être affectés. Ces demandes sont classées à l’aide d’un barème tenant compte à la fois de la situation personnelle de l’agent (éloignement du conjoint et/ou des enfants, demande de mutation simultanée, situation de handicap, demande faite au titre du centre des intérêts matériels et moraux [CIMM] dans les départements et régions d’outre-mer), de son affectation actuelle (exercice dans un quartier urbain où se posent des problèmes sociaux et de sécurité particulièrement difficiles, exercice en école relevant des dispositifs REP et REP+) et de ses demandes de mobilité antérieures (même premier voeu répété de manière consécutive). Les candidats ayant le barème le plus élevé obtiennent leur mutation, en fonction des capacités d’accueil définies dans chaque département. Si le barème de l’",
+  "resource_title": "Données relatives aux cartes du mouvement interdépartemental du premier degré public",
+  "resource_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-donnees-cartes-mouvement-interdepartemental-premier-degre-public/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-02-02T17:04:31.215000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "outre-mer",
+  "query": "outre-mer",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}
