@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Numérique",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 12.12",
+  "une": [
+    "Cyberattaque : après le fisc, le Trésor visé à son tour.",
+    "Les pirates ont exploité une faille Microsoft."
+  ],
+  "photo": "posts/photos/2026-12-12-actu-20h.jpg",
+  "photo_credit": "Photo : Moses Cursor Ssebunya, CC0",
+  "photo_source": "https://wordpress.org/photos/photo/64767dd6fa/",
+  "photo_focus": 0.5,
+  "source": "franceinfo, Le Monde (12/12/2026)",
+  "source_url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Info retenue : le ministère de l'Économie a annoncé samedi 12/12 que la direction générale du Trésor a été visée par une cyberattaque (titres franceinfo « de nouveau victime d'une cyberattaque » et Le Monde « à son tour visée » ; JDD 17h02 ; cyberattaque.org) : intrusion dans la nuit du 9 au 10 décembre via une faille critique récente d'une application Microsoft (JDD et cyberattaque.org), plusieurs services mis hors ligne par précaution, aucune donnée touchée communiquée. Le fisc (DGFiP) avait été visé fin juin et fin juillet (JDD). Données cherchées (cybersécurité ; cybermalveillance ; cyberattaques ; atteintes numériques) : seuls « Challenge Cyber Passe ton hack d'abord » (sans lien) et « Performance énergétique des centres de données EDF » (sans lien). Réserve étudiée : réformes du DPE, 1,15 million de passoires thermiques en moins d'ici 2027 (un seul titre, franceinfo) ; mots-clés DPE ; passoires thermiques ; performance énergétique ; DPE logements ; logements existants ; étiquette énergétique ; rénovation énergétique ; parc de logements : seuls DPE tertiaire (pas les logements), microdonnées d'enquête ADEME (pondération inconnue, fichier tronqué à 10 000 lignes) et étude CSTB (dictionnaire de variables) : rien de solide. Écartés : présidentielle (Le Pen à Mayotte = sujet du post de 12h ; meeting Polony et vote des Écologistes : un seul titre chacun, pas dominants), manifestations contre CNews (sujet de camp, risque de parti pris), démission de Bart De Wever (Belgique, sans donnée française), Serbie, Milwaukee, Yémen, Gaza, Toulouse, Nîmes (drames, conflits, faits divers), Juan Branco (judiciaire), sport, Miss France. Photo : baie de brassage réseau, câbles, aucune personne, CC0 (WordPress Photos).",
+  "news_topic": "La direction générale du Trésor visée par une cyberattaque, après le fisc",
+  "news_links": [
+    "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+    "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html",
+    "https://www.lejdd.fr/Societe/apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-dune-cyberattaque-191172"
+  ],
+  "caption": "Bercy encore dans le viseur des pirates informatiques.\n\nLe ministère de l'Économie a annoncé ce samedi que des pirates se sont introduits dans le réseau de la direction générale du Trésor, dans la nuit du 9 au 10 décembre, en exploitant une faille récente d'un logiciel Microsoft. Plusieurs services ont été coupés par précaution, et le ministère n'a pas dit quelles données ont pu être touchées. Cet été, c'est le fisc qui avait été visé.\n\nSource : Le Monde, franceinfo\nhttps://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html\nPhoto : Moses Cursor Ssebunya, CC0\n\n#statdefrance #actu #cyberattaque #cybersecurite #bercy #numerique"
+}
