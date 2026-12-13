@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Présidentielle 2027",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 13.12",
+  "une": [
+    "Présidentielle : David Lisnard en meeting à Lyon.",
+    "Il s'y présente en candidat du « bon sens »."
+  ],
+  "photo": "posts/photos/2026-12-13-actu-20h.jpg",
+  "photo_credit": "Photo : Jeanne Menjoulet, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Lyon_(48712597386).jpg",
+  "photo_focus": 0.5,
+  "source": "franceinfo, Le Monde (13/12/2026)",
+  "source_url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Info retenue (priorité présidentielle, sujet différent du post de 12h sur le retrait de Marine Tondelier) : premier meeting de campagne de David Lisnard, dimanche 13/12 à Eurexpo (Chassieu, agglomération lyonnaise) ; deux titres franceinfo, direct Le Monde, direct 20 Minutes, tendances Google, 4e article Wikipédia le plus lu. Citation « bon sens » : titre franceinfo (« se présente en candidat du \"bon sens\" »). Lieu Eurexpo : Lyonmag, Parlons Politique. Chiffres non repris : affluence (10 000 attendus selon les organisateurs, 15 000 selon un titre), suppressions de postes (450 000 selon le direct du Monde, environ 400 000 dans les documents de campagne) car sources divergentes ; pronostic de second tour et sondages exclus. Collecte avec « élection présidentielle ; listes électorales ; inscrits ; participation ; prix des carburants ; lycées » : seuls des jeux locaux ou sans lien (âge des inscrits d'Antibes, chemins ruraux, Euroscol, biométhane, agents SNCF, Mois sans tabac) ; aucun chiffre électoral national. Réserves : mouvement lycéen (interdiction de rassemblements près de 16 lycées parisiens) et aide au carburant de maires normands : aucun jeu national collecté. Sujets écartés : explosion en Serbie (drame), décès de Lee Majors, Gérard Filoche, Jean-Louis Calméjane, Gaza, Ukraine (conflits), affaires Marion Wagon et Valentin à Nîmes, Miss France, sport. Photo : vue de Lyon (tour Part-Dieu, quais de Saône), Wikimedia Commons, CC BY, aucune personne reconnaissable.",
+  "news_topic": "Présidentielle 2027 : premier meeting de campagne de David Lisnard à Eurexpo, près de Lyon",
+  "news_links": [
+    "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html",
+    "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html",
+    "https://www.lyonmag.com/article/155340/presidentielle-david-lisnard-pousse-les-murs-d-eurexpo-les-inscriptions-pour-son-meeting-rouvrent"
+  ],
+  "caption": "Premier meeting de campagne pour David Lisnard.\n\nLe maire de Cannes, candidat à la présidentielle de 2027, réunissait ses soutiens ce dimanche après-midi au parc des expositions Eurexpo, près de Lyon. À la tribune, il s'est présenté en candidat du « bon sens ».\n\nSource : franceinfo, Le Monde\nhttps://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html\nPhoto : Jeanne Menjoulet, CC BY\n\n#statdefrance #actu #presidentielle2027 #election #politique #lyon"
+}
