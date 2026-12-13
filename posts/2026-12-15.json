@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "slot": "matin",
+  "num": "N° 117",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Santé",
+  "template": "classement",
+  "title": "Antibiotiques : dans les Bouches-du-Rhône, 60 % de prescriptions de plus qu’en Savoie.",
+  "axis_label": "Prescriptions d’antibiotiques pour 1 000 habitants, 2025",
+  "range": [
+    500,
+    950
+  ],
+  "step": 100,
+  "decimals": 0,
+  "rows": [
+    {
+      "name": "B.-du-Rhône",
+      "value": 918,
+      "highlight": true
+    },
+    {
+      "name": "Var",
+      "value": 898
+    },
+    {
+      "name": "Paris",
+      "value": 831
+    },
+    {
+      "name": "Loire-Atlantique",
+      "value": 586
+    },
+    {
+      "name": "Savoie",
+      "value": 572
+    }
+  ],
+  "source": "Santé publique France, antibiotiques 2025",
+  "source_url": "https://odisse.santepubliquefrance.fr/explore/dataset/antibiotiques-consommation-en-medecine-de-ville-departement/",
+  "dataset_id": "odisse:antibiotiques-consommation-en-medecine-de-ville-departement",
+  "question": "Ton médecin en prescrit facilement ?",
+  "calc": "antibiotiques-consommation-en-medecine-de-ville-departement, annee = 2025, cl_age_antibio = « Tous âges », colonne nb_pres_j01 (prescriptions d’antibiotiques pour 1 000 habitants) : Bouches-du-Rhône 917,9 ; Var 898,3 ; Paris 830,6 ; Loire-Atlantique 586,2 (sélection ; Alpes-Maritimes 889,9 non montré, nom trop long pour le gabarit) ; Savoie 571,8 (plus bas de l’Hexagone ; seule la Guyane, la Guadeloupe et la Martinique sont plus bas). 917,9 / 571,8 = 1,61 → « 60 % de plus ». Deux lignes 2025 « Tous âges » sans nom de département (947,6 et 842,5, probablement la Corse) écartées, d’où « parmi les plus élevés » et pas « le plus élevé ».",
+  "caption": "Antibiotiques : d’un département à l’autre, ce n’est pas la même ordonnance.\n\nEn 2025, on a compté dans les Bouches-du-Rhône 918 prescriptions d’antibiotiques en ville pour 1 000 habitants, parmi les chiffres les plus élevés de France. En Savoie : 572. Soit 60 % de prescriptions en plus d’un département à l’autre.\n\nTon médecin en prescrit facilement ?\n\nSource : Santé publique France, « Antibiotiques : Consommation en médecine de ville (Département) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/antibiotiques-consommation-en-medecine-de-ville-departement/\n\n#statdefrance #opendata #sante #antibiotiques #medecin #departements"
+}

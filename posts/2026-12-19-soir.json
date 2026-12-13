@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-19",
+  "slot": "soir",
+  "num": "N° 126",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Industrie",
+  "template": "colonnes",
+  "title": "La facture d’énergie de l’industrie : 70 % de plus qu’en 2020.",
+  "series": [
+    [
+      2020,
+      11.7
+    ],
+    [
+      2021,
+      17.1
+    ],
+    [
+      2022,
+      26.0
+    ],
+    [
+      2023,
+      25.5
+    ],
+    [
+      2024,
+      19.7
+    ]
+  ],
+  "per_dot": 2,
+  "dot_unit": "milliards d’€",
+  "value_suffix": " Md€",
+  "decimals": 1,
+  "source": "Insee, EACEI 2024",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_EACEI",
+  "dataset_id": "insee:DS_EACEI",
+  "question": "Tu aurais dit combien ?",
+  "calc": "DS_EACEI, GEO = F, NB_EMPL = _T, ACTIVITY = _T, EACEI_MEASURE = FACTURE (« Facture énergétique », EUR, UNIT_MULT = 6 → millions d’euros) : 2020 = 11 728,0 ; 2021 = 17 134,9 ; 2022 = 25 998,0 ; 2023 = 25 531,6 ; 2024 = 19 736,3. 19 736 / 11 728 = 1,68 → « 70 % de plus » (arrondi de 68 %) ; 25 998 / 11 728 = 2,2 → « plus que doublé » en 2022.",
+  "caption": "L’industrie paie toujours la crise de l’énergie.\n\nEn 2024, les usines ont payé 19,7 milliards d’euros d’énergie, près de 70 % de plus qu’en 2020. Au pic de 2022, la facture avait plus que doublé, à 26 milliards.\n\nÀ noter : établissements industriels de 20 salariés ou plus ; montants en euros courants.\n\nTu aurais dit combien ?\n\nSource : Insee, « Enquête annuelle sur les consommations d’énergie dans l’industrie (EACEI) »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_EACEI\n\n#statdefrance #opendata #industrie #energie #usines #prix"
+}

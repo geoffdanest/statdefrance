@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "slot": "matin",
+  "num": "N° 119",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Santé",
+  "template": "grille",
+  "pct": 49,
+  "label": "des 65 ans et plus vaccinés contre la grippe en Corse en 2025. En Bretagne : 63 %.",
+  "source": "Santé publique France, vaccination 2025",
+  "source_url": "https://odisse.santepubliquefrance.fr/explore/dataset/couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region/",
+  "dataset_id": "odisse:couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region",
+  "question": "Tu t’es fait vacciner cette année ?",
+  "calc": "couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region, an_mesure = 2025, colonne grip_65plus (couverture vaccinale grippe des 65 ans et plus, %) : Corse 48,7 (plus bas de l’Hexagone) ; Provence-Alpes-Côte d’Azur 52,8 ; Île-de-France 55,9 ; Bretagne 63,1 (plus haut). Outre-mer plus bas (Martinique 12,5 ; Guadeloupe 16,5 ; Guyane 18,2), non montré. Pas de ligne nationale dans le fichier.",
+  "caption": "Grippe : en Corse, moins d’un senior sur deux est vacciné.\n\nEn 2025, seuls 49 % des 65 ans et plus ont été vaccinés contre la grippe en Corse, le taux le plus bas de l’Hexagone. En Bretagne, c’est 63 %.\n\nÀ noter : chiffres tirés des remboursements de l’Assurance maladie : les vaccins faits gratuitement (au travail, en établissement) n’y figurent pas, le vrai taux est donc un peu plus élevé.\n\nTu t’es fait vacciner cette année ?\n\nSource : Santé publique France, « Couvertures vaccinales des adolescents et adultes depuis 2011 (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/couvertures-vaccinales-des-adolescents-et-adultes-depuis-2011-region/\n\n#statdefrance #opendata #sante #grippe #vaccination #corse"
+}

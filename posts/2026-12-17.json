@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "slot": "matin",
+  "num": "N° 121",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Climat",
+  "template": "carte",
+  "number": 25200,
+  "unit": "fois le CO2",
+  "hook": "Le pouvoir réchauffant du SF6, un gaz du réseau électrique.",
+  "source": "ODRÉ, rejets de SF6 de RTE 2025",
+  "source_url": "https://odre.opendatasoft.com/explore/dataset/rejets-sf6-par-annee-et-par-type-de-rejets/",
+  "dataset_id": "odre:rejets-sf6-par-annee-et-par-type-de-rejets",
+  "question": "Tu en avais déjà entendu parler ?",
+  "calc": "rejets-sf6-par-annee-et-par-type-de-rejets, annee = 2025 : facteur_d_emission_t_eq_co2_tsf6 = 25 200 (t éq. CO2 par t de SF6) ; somme des 5 types de rejets = 0,31 + 0,43 + 0,53 + 2,35 + 0,09 = 3,71 t de SF6 = 93 492 t éq. CO2. 2017 : 5,76 t (135 360 t éq. CO2). 3,71 / 5,76 = 0,64 → « un tiers de moins ».",
+  "caption": "Un gaz bien pire que le CO2 pour le climat… et il ne sort pas des pots d’échappement.\n\nLe SF6 isole les disjoncteurs et les postes du réseau électrique. Une tonne qui s’échappe réchauffe autant que 25 200 tonnes de CO2. En 2025, 3,7 tonnes ont fui du réseau RTE : l’équivalent de 93 000 tonnes de CO2.\n\nTu en avais déjà entendu parler ?\n\nSource : ODRÉ (RTE, GRTgaz, Enedis…), « Rejets SF6 de RTE par année et par type de rejets »\nhttps://odre.opendatasoft.com/explore/dataset/rejets-sf6-par-annee-et-par-type-de-rejets/\n\n#statdefrance #opendata #climat #sf6 #electricite #rechauffementclimatique"
+}

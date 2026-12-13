@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "slot": "matin",
+  "num": "N° 127",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Grand âge",
+  "template": "classement",
+  "title": "Places en Ehpad : Paris en a quatre fois moins que la Lozère.",
+  "axis_label": "Places en Ehpad pour 1 000 personnes de 75 ans et plus, 2023",
+  "range": [
+    0,
+    160
+  ],
+  "step": 40,
+  "decimals": 0,
+  "rows": [
+    {
+      "name": "Lozère",
+      "value": 154
+    },
+    {
+      "name": "Creuse",
+      "value": 142
+    },
+    {
+      "name": "Yonne",
+      "value": 137
+    },
+    {
+      "name": "Seine-St-Denis",
+      "value": 60
+    },
+    {
+      "name": "Corse-du-Sud",
+      "value": 41
+    },
+    {
+      "name": "Paris",
+      "value": 36,
+      "highlight": true
+    }
+  ],
+  "source": "DREES, places en Ehpad 2023",
+  "source_url": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/datastory-badiane-carte-2-taux-d-equipement-en-places-dans-les-ehpad/",
+  "dataset_id": "drees:datastory-badiane-carte-2-taux-d-equipement-en-places-dans-les-ehpad",
+  "question": "Et dans ton département ?",
+  "calc": "datastory-badiane-carte-2-taux-d-equipement-en-places-dans-les-ehpad, colonne 2023 (places pour 1 000 personnes de 75 ans et plus), 96 départements métropolitains : Lozère 154,0 (1er) ; Creuse 142,0 ; Yonne 137,2 ; Seine-Saint-Denis 60,2 ; Corse-du-Sud 41,1 ; Paris 36,3 (dernier). 154,0 / 36,3 = 4,2 → « quatre fois moins ». Paris 2019 = 41,9 ; baisse partout entre 2019 et 2023 (Lozère 178,2 → 154,0).",
+  "caption": "Vieillir à Paris : bon courage pour trouver une place en Ehpad.\n\nEn 2023, Paris comptait 36 places en Ehpad pour 1 000 habitants de 75 ans et plus, le chiffre le plus bas de l’Hexagone. En Lozère : 154, quatre fois plus. Et partout, ce taux a baissé depuis 2019.\n\nÀ noter : places installées rapportées à la population de 75 ans et plus du département.\n\nEt dans ton département ?\n\nSource : DREES, « Datastory BADIANE Carte 2 - Taux d’équipement en places dans les Ehpad »\nhttps://data.drees.solidarites-sante.gouv.fr/explore/dataset/datastory-badiane-carte-2-taux-d-equipement-en-places-dans-les-ehpad/\n\n#statdefrance #opendata #ehpad #grandage #seniors #departements"
+}

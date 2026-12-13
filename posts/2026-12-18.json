@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-18",
+  "slot": "matin",
+  "num": "N° 123",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Enfance",
+  "template": "hemicycle",
+  "pct": 35,
+  "title": "Enfants placés : à peine plus d’un sur trois vit en famille d’accueil.",
+  "label": "en famille d’accueil (2024)",
+  "source": "DREES, protection de l’enfance 2024",
+  "source_url": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/596_enfance-et-jeunesse-en-danger/",
+  "dataset_id": "drees:596_enfance-et-jeunesse-en-danger",
+  "question": "Tu connais une famille d’accueil ?",
+  "calc": "596_enfance-et-jeunesse-en-danger, id_indicateur = ase_part_enf_confies_assfam (« Répartition par mode d’hébergement principal des enfants confiés : famille d’accueil »), lib_reg = « France entière hors Mayotte » : 2019 = 0,4208 ; 2020 = 0,4096 ; 2021 = 0,3974 ; 2022 = 0,3797 ; 2023 = 0,3579 ; 2024 = 0,3496 → 35 %. Taux de placement (ase_tx_mesures_placement_0_20) : 1,16 % des 0-20 ans en 2019 → 1,37 % en 2024.",
+  "caption": "Pour un enfant placé, la famille d’accueil n’est plus la règle.\n\nEn 2024, seuls 35 % des enfants confiés à l’aide sociale à l’enfance vivent dans une famille d’accueil. C’était 42 % en 2019. Ils sont désormais plus nombreux en établissement (foyers, maisons d’enfants) : 40 %.\n\nÀ noter : France hors Mayotte.\n\nTu connais une famille d’accueil ?\n\nSource : DREES, « ISD - Protection de l’enfance »\nhttps://data.drees.solidarites-sante.gouv.fr/explore/dataset/596_enfance-et-jeunesse-en-danger/\n\n#statdefrance #opendata #enfance #protectiondelenfance #familledaccueil #ase"
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-20",
+  "slot": "soir",
+  "num": "N° 128",
+  "palette": "nuit",
+  "status": "draft",
+  "theme": "Énergie",
+  "template": "matrice",
+  "display": "-9,7%",
+  "label": "d’électricité consommée en 2025 par rapport à 2013.",
+  "history": [
+    [
+      "2013",
+      "494 TWh"
+    ],
+    [
+      "2017",
+      "481 TWh"
+    ],
+    [
+      "2021",
+      "472 TWh"
+    ],
+    [
+      "2025",
+      "446 TWh"
+    ]
+  ],
+  "source": "ODRÉ, consommation régionale 2025",
+  "source_url": "https://odre.opendatasoft.com/explore/dataset/consommation-annuelle-brute-regionale/",
+  "dataset_id": "odre:consommation-annuelle-brute-regionale",
+  "question": "Tu consommes moins qu’avant ?",
+  "calc": "consommation-annuelle-brute-regionale, somme sur les 13 régions métropolitaines de consommation_brute_electricite_rte (GWh) : 2013 = 494 302 ; 2017 = 480 770 ; 2021 = 471 510 ; 2025 = 446 147 (statut « Consolidé »). 446 147 / 494 302 = 0,9026 → −9,7 %. Point bas : 2023 = 438 452.",
+  "caption": "La France consomme moins d’électricité qu’il y a 12 ans.\n\nEn 2025, la France métropolitaine a consommé 446 TWh d’électricité (446 milliards de kilowattheures), presque 10 % de moins qu’en 2013. Le point le plus bas a été atteint en 2023.\n\nÀ noter : consommation brute, non corrigée de la météo.\n\nTu consommes moins qu’avant ?\n\nSource : ODRÉ (RTE, GRTgaz, Enedis…), « Consommation annuelle brute régionale »\nhttps://odre.opendatasoft.com/explore/dataset/consommation-annuelle-brute-regionale/\n\n#statdefrance #opendata #energie #electricite #consommation #sobriete"
+}

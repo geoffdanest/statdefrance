@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-19",
+  "slot": "matin",
+  "num": "N° 125",
+  "palette": "papier",
+  "status": "draft",
+  "theme": "Éducation",
+  "template": "unsurn",
+  "n": 7,
+  "label": "Défi national de cybersécurité des lycées 2026-2027 : à peine plus d’un inscrit sur sept est une fille.",
+  "source": "Éducation nationale, Passe ton hack d’abord",
+  "source_url": "https://data.education.gouv.fr/explore/dataset/challenge-cyber-passe-ton-hack-d-abord/",
+  "dataset_id": "education:challenge-cyber-passe-ton-hack-d-abord",
+  "question": "Tu l’expliques comment ?",
+  "calc": "challenge-cyber-passe-ton-hack-d-abord, 352 établissements inscrits (lignes créées du 10/09/2026 au 05/12/2026) : somme nb_filles = 1 098 ; somme nb_garcons = 6 325 ; total 7 423 (nombre_eleves déclaré : 7 335). 1 098 / 7 423 = 14,8 % = 1 sur 6,8 → « à peine plus d’un sur sept ». 6 325 / 1 098 = 5,8 → « près de 6 garçons pour une fille ».",
+  "caption": "Cybersécurité : mais où sont les filles ?\n\nPour l’édition 2026-2027 de « Passe ton hack d’abord », le défi de cybersécurité organisé avec l’armée pour les lycéens et les BTS, 7 400 élèves sont inscrits. Seulement 1 100 sont des filles : près de 6 garçons pour une fille.\n\nÀ noter : inscriptions arrêtées au 5 décembre 2026.\n\nTu l’expliques comment ?\n\nSource : Ministère de l’Éducation nationale, « Challenge Cyber \"Passe ton hack d’abord\" »\nhttps://data.education.gouv.fr/explore/dataset/challenge-cyber-passe-ton-hack-d-abord/\n\n#statdefrance #opendata #education #cybersecurite #lycee #filles"
+}
