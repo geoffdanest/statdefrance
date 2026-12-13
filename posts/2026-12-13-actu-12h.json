@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Présidentielle 2027",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 13.12",
+  "une": [
+    "Présidentielle : Marine Tondelier se retire.",
+    "Son parti choisit à 67 % de soutenir Mélenchon."
+  ],
+  "photo": "posts/photos/2026-12-13-actu-12h.jpg",
+  "photo_credit": "Photo : Gryffindor, domaine public",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Palais_Elysee_Paris_Mai_2006_001.jpg",
+  "photo_focus": 0.5,
+  "source": "Public Sénat, franceinfo (13/12/2026)",
+  "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Info retenue (priorité présidentielle, en tête des titres franceinfo, Le Monde en direct, 20 Minutes ; Wikipédia : sondages présidentielle 2027 parmi les plus lus) : ce dimanche 13/12, les adhérents des Écologistes ont approuvé à 67 % des suffrages exprimés (33 % contre) l'accord de coalition avec LFI, qui prévoit le soutien à Jean-Luc Mélenchon ; Marine Tondelier retire sa candidature (titre franceinfo « Je quitte la course à l'Elysée », Ouest-France « Marine Tondelier retire sa candidature », Public Sénat, LCP, ATS/bluewin). La participation n'est pas citée car les sources divergent (75 % selon ATS, 80 % selon Public Sénat). Chiffre électoral neutre cherché (nombre de candidats et participation aux présidentielles d'une élection à l'autre) : deux collectes (candidats élection présidentielle ; élections présidentielles 1965-2012 ; élection présidentielle 2017 ; élection présidentielle 2022 premier tour ; prime de Noël ; revenu de solidarité active, puis prime de Noël ; foyers allocataires ; élections présidentielles ; participation élection présidentielle ; nombre de candidats) : seuls « Temps de parole des candidats 2022 » (exclu par NEWS.md), RSA du Finistère (local, sans lien) et candidats au DNB (sans lien). Réserves : prime de Noël (2,3 millions de foyers) et levée du préavis de grève des pilotes d'Air France : aucun jeu national collecté. Sujets écartés : explosion d'une usine en Serbie (drame), décès de Jean-Christophe Mitterrand et de Gérard Filoche, Ukraine, Israël (conflits), Miss France, sport, sondages présidentiels (exclus). La polémique visant LFI évoquée dans certains articles n'est pas reprise. Photo : grille du Coq, portail des jardins du palais de l'Élysée, Wikimedia Commons, domaine public, aucune personne.",
+  "news_topic": "Présidentielle 2027 : les Écologistes approuvent à 67 % la coalition avec LFI derrière Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+  "news_links": [
+    "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+    "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-les-ecologistes-approuvent-a-67-l-accord-de-coalition-avec-lfi-marine-tondelier-retire-sa-candidature-77d13b28-c0b5-4904-8eae-f12ad2e07d25",
+    "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html"
+  ],
+  "caption": "Une candidate de moins dans la course à l'Élysée.\n\nLes adhérents des Écologistes ont approuvé ce dimanche, à 67 % des voix, l'accord de coalition avec La France insoumise, qui prévoit de soutenir Jean-Luc Mélenchon à la présidentielle. Leur secrétaire nationale, Marine Tondelier, retire donc sa candidature : « Je quitte la course à l'Élysée », a-t-elle déclaré.\n\nSource : Public Sénat, franceinfo\nhttps://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon\nPhoto : Gryffindor, domaine public\n\n#statdefrance #actu #presidentielle2027 #election #politique #ecologistes"
+}
