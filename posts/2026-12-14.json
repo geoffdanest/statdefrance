@@ -3,7 +3,7 @@
   "slot": "matin",
   "num": "N° 115",
   "palette": "papier",
-  "status": "validated",
+  "status": "published",
   "theme": "Énergie",
   "template": "bulles",
   "title": "Centrales à gaz : 18 fois plus de gaz brûlé en novembre qu’en mai.",
@@ -24,5 +24,8 @@
   "dataset_id": "odre:conso-horaire-cccg-nat",
   "question": "Tu chauffes à quoi, toi ?",
   "calc": "conso-horaire-cccg-nat (centrales à cycle combiné gaz raccordées au réseau NaTran) : doublons Provisoire/Définitif dédoublonnés en gardant « Définitif » (novembre 2026 : 30 jours, tous définitifs). Somme mensuelle de conso_journaliere_mwh_pcs_0degc : mai 2026 = 264 939 MWh (0,265 TWh) ; novembre 2025 = 1 665 344 MWh (1,665 TWh) ; novembre 2026 = 4 672 708 MWh (4,673 TWh). 4,673 / 0,265 = 17,6 → « 18 fois » ; 4,673 / 1,665 = 2,8 → « près de 3 fois ». Début décembre 2026 : 250 à 264 GWh par jour.",
-  "caption": "L’hiver venu, les centrales à gaz se remettent à tourner.\n\nEn novembre 2026, elles ont brûlé près de 4 700 GWh de gaz (4,7 milliards de kilowattheures) pour produire de l’électricité. C’est près de 18 fois plus qu’en mai, et près de 3 fois plus qu’en novembre 2025.\n\nÀ noter : centrales à cycle combiné raccordées au réseau de gaz NaTran (ex-GRTgaz), données brutes.\n\nTu chauffes à quoi, toi ?\n\nSource : ODRÉ (RTE, GRTgaz, Enedis…), « Consommation quotidienne de gaz des Centrales à Cycle Combiné Gaz »\nhttps://odre.opendatasoft.com/explore/dataset/conso-horaire-cccg-nat/\n\n#statdefrance #opendata #energie #gaz #electricite #hiver"
+  "caption": "L’hiver venu, les centrales à gaz se remettent à tourner.\n\nEn novembre 2026, elles ont brûlé près de 4 700 GWh de gaz (4,7 milliards de kilowattheures) pour produire de l’électricité. C’est près de 18 fois plus qu’en mai, et près de 3 fois plus qu’en novembre 2025.\n\nÀ noter : centrales à cycle combiné raccordées au réseau de gaz NaTran (ex-GRTgaz), données brutes.\n\nTu chauffes à quoi, toi ?\n\nSource : ODRÉ (RTE, GRTgaz, Enedis…), « Consommation quotidienne de gaz des Centrales à Cycle Combiné Gaz »\nhttps://odre.opendatasoft.com/explore/dataset/conso-horaire-cccg-nat/\n\n#statdefrance #opendata #energie #gaz #electricite #hiver",
+  "ig_media_id": "18117432985871613",
+  "ig_permalink": "https://www.instagram.com/p/Dg8KQ1VF4Jw/",
+  "published_at": "2026-12-14T20:03:13.888321+01:00"
 }

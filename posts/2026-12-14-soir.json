@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 116",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Numérique",
   "template": "halteres",
   "title": "IA : près d’un Français sur deux s’y est mis. Il y a un an, un sur trois.",
@@ -39,5 +39,8 @@
   "dataset_id": "insee:DS_TICM_PRATIQUES",
   "question": "Et toi, tu t’en sers ?",
   "calc": "DS_TICM_PRATIQUES, TICM_MEASURE = IUAI (« Taux de personnes ayant utilisé l’IA au cours des 3 derniers mois »), SEX = _T, EDUC = _T, EMPSTA = _T, PCS_ESE = _T. Ensemble 15 ans ou plus (Y_GE15) : 33,6 % en 2025 → 48,9 % en 2026. Par âge (2025 → 2026), montrés : 15-29 ans 72,5 → 82,7 ; 30-44 ans 44,7 → 66,6 ; 60-74 ans 9,4 → 22,4. Non montrés : 45-59 ans 29,7 → 48,4 ; 75 ans ou plus 3,1 → 7,1.",
-  "caption": "L’IA s’est installée dans la vie des Français en un an.\n\nEn 2026, 49 % des 15 ans et plus ont utilisé une intelligence artificielle ces trois derniers mois, contre 34 % un an plus tôt. Tous les âges s’y mettent, jusqu’aux 60-74 ans.\n\nEt toi, tu t’en sers ?\n\nSource : Insee, « Pratiques en ligne des personnes »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_TICM_PRATIQUES\n\n#statdefrance #opendata #numerique #ia #intelligenceartificielle #internet"
+  "caption": "L’IA s’est installée dans la vie des Français en un an.\n\nEn 2026, 49 % des 15 ans et plus ont utilisé une intelligence artificielle ces trois derniers mois, contre 34 % un an plus tôt. Tous les âges s’y mettent, jusqu’aux 60-74 ans.\n\nEt toi, tu t’en sers ?\n\nSource : Insee, « Pratiques en ligne des personnes »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_TICM_PRATIQUES\n\n#statdefrance #opendata #numerique #ia #intelligenceartificielle #internet",
+  "ig_media_id": "18120331598523099",
+  "ig_permalink": "https://www.instagram.com/p/Dg8KVGWFZ_R/",
+  "published_at": "2026-12-14T20:03:13.888321+01:00"
 }
