@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Numérique",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 14.12",
+  "une": [
+    "Réseaux sociaux : Bruxelles laisse la France les interdire avant 15 ans.",
+    "Son projet échappe au gel européen décidé en octobre."
+  ],
+  "photo": "posts/photos/2026-12-14-actu-20h.jpg",
+  "photo_credit": "Photo : Design by Matt, CC0",
+  "photo_source": "https://stocksnap.io/photo/phone-hand-1FFGX7HQDE",
+  "photo_focus": 0.5,
+  "source": "AFP, Europe 1, Le Monde (14/12/2026)",
+  "source_url": "https://www.lemonde.fr/pixels/article/2026/12/14/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-appliquer-son-projet-de-loi_6821566_4408996.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Info retenue : la Commission européenne laisse la France appliquer son projet de loi d'interdiction des réseaux sociaux aux moins de 15 ans (annonce lundi 14/12 après-midi : Europe 1 15h29, AFP 16h38) ; sujet dominant de l'après-midi hors exclusions (deux titres franceinfo, deux titres Le Monde, 20 Minutes). Phrase 2 : exemption du gel européen d'octobre (gel des lois nationales du même type, pour au moins un an) (projet transmis le 14 septembre, avant le moratoire), rapportée par l'AFP (Imaz Press) et Europe 1 (repris par Head Topics). Citation « Aucun report n'est requis pour la loi française » (porte-parole Thomas Regnier) non reprise : une seule source lue. Présidentielle (Attal renonce à une primaire de la droite et du centre) écartée de la priorité : un seul titre, pas dominant ; Lisnard déjà traité le 13/12. Budget (adoption de la 1re partie, 49.3, motions rejetées) écarté : sujet du post de 12h. Réserves : nouveaux billets en euros (BCE), déremboursement du Zoladex : aucun jeu adapté. Collectes avec « réseaux sociaux ; baromètre du numérique ; usages numériques ; écrans ; billets ; monnaie fiduciaire », puis « smartphone ; internet ; technologies de l'information ; adolescents ; billets de banque ; médicaments remboursés », puis « numérique ; harcèlement ; collégiens ; climat scolaire ; équipement des ménages ; temps d'écran » : seuls des jeux sans lien (baromètre numérique des agents de l'État, usages numériques des collectivités, sites de l'État, lieux de médiation numérique, Capytale, ségrégation sociale des collèges, DREES médicaments à 30 %). Sujets écartés : G20 et Ukraine (conflit), Nigeria, Cisjordanie, Kevin Escoffier, Omar Sy, Lucas Maths, BORO700 (affaires judiciaires), corps carbonisé à Marseille, accident de Cournon-d'Auvergne (faits divers), Miss France, sport, amendes Arcom contre CNews (sanction visant un média, sujet clivant). Photo : main tenant un smartphone à l'écran éteint, StockSnap, CC0, aucune personne reconnaissable ni logo.",
+  "news_topic": "La Commission européenne laisse la France interdire les réseaux sociaux aux moins de 15 ans",
+  "news_links": [
+    "https://www.lemonde.fr/pixels/article/2026/12/14/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-appliquer-son-projet-de-loi_6821566_4408996.html",
+    "https://imazpress.com/france-monde/bruxelles-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans",
+    "https://fr.headtopics.com/news/reseaux-sociaux-interdits-aux-moins-de-15-ans-bruxelles-90729524"
+  ],
+  "caption": "Feu vert européen pour l'interdiction des réseaux sociaux avant 15 ans.\n\nCe lundi, la Commission européenne a indiqué ne pas s'opposer au projet de loi français. En octobre, Bruxelles avait gelé pour au moins un an les lois nationales de ce type, mais le texte français, transmis dès le 14 septembre, n'est pas concerné.\n\nSource : AFP, Europe 1, Le Monde\nhttps://www.lemonde.fr/pixels/article/2026/12/14/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-appliquer-son-projet-de-loi_6821566_4408996.html\nPhoto : Design by Matt, CC0\n\n#statdefrance #actu #reseauxsociaux #numerique #europe #jeunesse"
+}
