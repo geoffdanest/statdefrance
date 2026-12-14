@@ -1,0 +1,33 @@
+{
+  "source": "odisse",
+  "dataset_id": "odisse:tuberculose-donnees-declaration-obligatoire_reg",
+  "title": "Tuberculose : Données du signalement obligatoire (Région)",
+  "page": "https://odisse.santepubliquefrance.fr/explore/dataset/tuberculose-donnees-declaration-obligatoire_reg/",
+  "organization": "Santé publique France",
+  "description": "La surveillance de la tuberculose repose sur le dispositif du signalement obligatoire (SO) qui couvre cette pathologie. Les données portant sur les cas de tuberculose maladie et des issues de traitement sont recueillies dans le cadre du SO, par un réseau d’acteurs incluant les médecins et biologistes déclarants, ainsi que les Centres de Lutte Antituberculeuse (CLAT), et validées par les Agences régionales de santé et Santé publique France via l'outil \"e-DO tuberculose\". Les indicateurs sont disponibles pour chaque année, à partir de l'année 2004. Les cas de tuberculose maladie comprennent les cas probables (présentant un tableau clinique et/ou radiologique compatible et qui ont été considérés et traités comme des tuberculoses par le médecin) et les cas confirmés biologiquement. Les issues de traitement sont estimées à 12 mois après le début du traitement et concernent les tuberculoses non-multirésistantes (non-MDR). Pour cet indicateur, un département sans données correspond à un département soit qui n’a notifié aucun cas de tuberculose, soit qu’il en a notifié mais dont l’issue de traitement n’est connue pour aucun d’entre eux. Précisions : - Le département correspond au département de déclaration de la tuberculose jusqu'en 2018 et au département de domicile du patient à partir de 2019. Mayotte, devenu département français d'outre-mer en 2011, est intégré aux données depuis cette année. - LE SO de la tuberculose maladie date de 1964, celle des issues de traitement de 2007. L",
+  "resource_title": "Tuberculose : Données du signalement obligatoire (Région)",
+  "resource_url": "https://odisse.santepubliquefrance.fr/api/explore/v2.1/catalog/datasets/tuberculose-donnees-declaration-obligatoire_reg/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-05-18T08:43:01+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "acteur",
+  "query": "acteur",
+  "news": [
+    {
+      "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+      "link": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

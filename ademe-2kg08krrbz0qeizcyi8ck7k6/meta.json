@@ -1,0 +1,17 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:2kg08krrbz0qeizcyi8ck7k6",
+  "title": "Liste des regroupements de déchets",
+  "page": "https://data.ademe.fr/datasets/2kg08krrbz0qeizcyi8ck7k6",
+  "organization": "ADEME",
+  "description": "Ce jeu de données liste les déchets, leurs regroupements et agrégats (données publiques)",
+  "resource_title": "Liste des regroupements de déchets",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/2kg08krrbz0qeizcyi8ck7k6/lines?format=csv&size=10000",
+  "last_modified": "2026-12-13T10:15:15.378Z",
+  "license": "Licence ouverte",
+  "origin": "theme",
+  "label": "Environnement",
+  "query": "déchets",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

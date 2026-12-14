@@ -1,0 +1,379 @@
+﻿annee;reglib;nombre_de_cas_notifies_de_tuberculose;taux_brut_de_cas_notifies_de_tuberculose;code_region
+2024;Bourgogne et Franche-Comté;124;4.4395;27
+2024;Centre-Val de Loire;146;5.6557;24
+2024;Normandie;167;4.998;28
+2024;Provence-Alpes-Côte d'Azur;326;6.2195;93
+2024;Guadeloupe;8;2.1031;01
+2024;Mayotte;15;4.5554;06
+2024;Réunion;46;5.1329;04
+2024;Bretagne;185;5.3224;53
+2024;Grand Est;254;4.5815;44
+2024;Hauts-de-France;246;4.1179;32
+2024;Île-de-France;1655;13.3;11
+2024;Pays de la Loire;253;6.4267;52
+2024;Auvergne et Rhône-Alpes;486;5.8837;84
+2024;Corse;17;4.7201;94
+2024;Nouvelle Aquitaine;306;4.9425;75
+2024;Occitanie;308;4.9665;76
+2024;Guyane;74;25.3118;03
+2024;Martinique;7;1.9693;02
+2023;Île-de-France;1769;14.2432;11
+2023;Normandie;154;4.6287;28
+2023;Occitanie;368;5.9791;76
+2023;Guyane;71;24.0364;03
+2023;Mayotte;41;12.7765;06
+2023;Auvergne et Rhône-Alpes;502;6.0952;84
+2023;Centre-Val de Loire;171;6.6452;24
+2023;Corse;13;3.6565;94
+2023;Grand Est;245;4.3996;44
+2023;Guadeloupe;9;2.3774;01
+2023;Martinique;8;2.2862;02
+2023;Bourgogne et Franche-Comté;137;4.9074;27
+2023;Bretagne;199;5.7631;53
+2023;Hauts-de-France;292;4.8798;32
+2023;Nouvelle Aquitaine;297;4.8255;75
+2023;Pays de la Loire;247;6.2908;52
+2023;Provence-Alpes-Côte d'Azur;306;5.8869;93
+2023;Réunion;37;4.1775;04
+2022;Auvergne et Rhône-Alpes;485;5.312;84
+2022;Corse;18;5.1245;94
+2022;Nouvelle Aquitaine;253;4.1405;75
+2022;Occitanie;272;4.4583;76
+2022;Provence-Alpes-Côte d'Azur;238;4.6123;93
+2022;Martinique;4;1.1505;02
+2022;Réunion;39;4.4668;04
+2022;Bretagne;185;5.3938;53
+2022;Hauts-de-France;265;4.4309;32
+2022;Île-de-France;1459;11.8052;11
+2022;Pays de la Loire;199;5.0929;52
+2022;Guyane;57;18.9307;03
+2022;Mayotte;41;13.2249;06
+2022;Bourgogne et Franche-Comté;111;3.9838;27
+2022;Centre-Val de Loire;123;4.7818;24
+2022;Grand Est;238;4.2788;44
+2022;Normandie;156;4.703;28
+2022;Guadeloupe;21;5.5874;01
+2021;Auvergne et Rhône-Alpes;393;4.8202;84
+2021;Grand Est;267;4.8177;44
+2021;Hauts-de-France;242;4.042;32
+2021;Normandie;170;5.1402;28
+2021;Pays de la Loire;193;4.9831;52
+2021;Guyane;75;25.4724;03
+2021;Île-de-France;1634;13.1826;11
+2021;Nouvelle Aquitaine;242;3.979;75
+2021;Guadeloupe;16;4.2902;01
+2021;Bourgogne et Franche-Comté;96;3.4466;27
+2021;Bretagne;198;5.8185;53
+2021;Centre-Val de Loire;145;5.6532;24
+2021;Corse;13;3.72;94
+2021;Occitanie;292;4.8236;76
+2021;Provence-Alpes-Côte d'Azur;257;5.0086;93
+2021;Martinique;0;0.0;02
+2021;Mayotte;36;12.0261;06
+2021;Réunion;37;4.2585;04
+2020;Occitanie;342;5.7461;76
+2020;Pays de la Loire;202;5.2901;52
+2020;Mayotte;42;15.0578;06
+2020;Réunion;48;5.6019;04
+2020;Auvergne et Rhône-Alpes;442;5.4811;84
+2020;Bretagne;191;5.687;53
+2020;Corse;14;4.0478;94
+2020;Grand Est;278;5.0217;44
+2020;Île-de-France;1757;14.2944;11
+2020;Nouvelle Aquitaine;240;3.9878;75
+2020;Provence-Alpes-Côte d'Azur;272;5.3569;93
+2020;Guadeloupe;9;2.3702;01
+2020;Martinique;2;0.5558;02
+2020;Bourgogne et Franche-Comté;98;3.5069;27
+2020;Centre-Val de Loire;159;6.1971;24
+2020;Hauts-de-France;291;4.8599;32
+2020;Normandie;155;4.6779;28
+2020;Guyane;64;22.2156;03
+2019;Centre-Val de Loire;184;7.1728;24
+2019;Pays de la Loire;241;6.3632;52
+2019;Provence-Alpes-Côte d'Azur;284;5.6255;93
+2019;Martinique;5;1.3756;02
+2019;Mayotte;27;10.0196;06
+2019;Auvergne et Rhône-Alpes;480;5.9956;84
+2019;Bourgogne et Franche-Comté;110;3.9379;27
+2019;Bretagne;179;5.3694;53
+2019;Grand Est;314;5.683;44
+2019;Hauts-de-France;295;4.9352;32
+2019;Île-de-France;2008;16.3988;11
+2019;Normandie;204;6.1569;28
+2019;Nouvelle Aquitaine;266;4.4435;75
+2019;Occitanie;364;6.1703;76
+2019;Guadeloupe;17;4.4585;01
+2019;Guyane;73;25.746;03
+2019;Corse;16;4.6845;94
+2019;Réunion;47;5.4781;04
+2018;Auvergne et Rhône-Alpes;455;5.693;84
+2018;Bourgogne et Franche-Comté;147;5.242;27
+2018;Occitanie;408;6.9534;76
+2018;Réunion;43;4.9866;04
+2018;Grand Est;298;5.3853;44
+2018;Île-de-France;1956;16.054;11
+2018;Pays de la Loire;263;6.973;52
+2018;Guyane;74;25.7388;03
+2018;Martinique;8;2.1701;02
+2018;Mayotte;30;11.522;06
+2018;Bretagne;204;6.1384;53
+2018;Centre-Val de Loire;170;6.6106;24
+2018;Corse;12;3.5665;94
+2018;Hauts-de-France;286;4.773;32
+2018;Normandie;209;6.2828;28
+2018;Nouvelle Aquitaine;201;3.3651;75
+2018;Provence-Alpes-Côte d'Azur;310;6.1405;93
+2018;Guadeloupe;18;4.6533;01
+2017;Bourgogne et Franche-Comté;136;4.8274;27
+2017;Bretagne;180;5.4166;53
+2017;Corse;10;2.9915;94
+2017;Occitanie;316;5.3903;76
+2017;Guadeloupe;16;4.0646;01
+2017;Martinique;14;3.7355;02
+2017;Centre-Val de Loire;169;6.5445;24
+2017;Grand Est;282;5.0774;44
+2017;Hauts-de-France;299;4.9657;32
+2017;Île-de-France;1927;15.803;11
+2017;Provence-Alpes-Côte d'Azur;273;5.4081;93
+2017;Mayotte;35;14.0475;06
+2017;Réunion;65;7.551;04
+2017;Auvergne et Rhône-Alpes;528;6.6109;84
+2017;Normandie;206;6.1628;28
+2017;Nouvelle Aquitaine;246;4.1211;75
+2017;Pays de la Loire;214;5.6827;52
+2017;Guyane;89;32.4636;03
+2016;Corse;14;4.2328;94
+2016;Grand Est;330;5.9384;44
+2016;Hauts-de-France;301;5.0025;32
+2016;Île-de-France;1809;14.9025;11
+2016;Normandie;162;4.8482;28
+2016;Occitanie;314;5.396;76
+2016;Provence-Alpes-Côte d'Azur;266;5.29;93
+2016;Pays de la Loire;209;5.5843;52
+2016;Guadeloupe;25;6.3129;01
+2016;Réunion;56;6.5421;04
+2016;Auvergne et Rhône-Alpes;443;5.5841;84
+2016;Bourgogne et Franche-Comté;132;4.6815;27
+2016;Bretagne;200;6.0437;53
+2016;Centre-Val de Loire;161;6.2389;24
+2016;Nouvelle Aquitaine;248;4.1747;75
+2016;Guyane;86;32.2324;03
+2016;Martinique;4;1.0581;02
+2016;Mayotte;34;14.1943;06
+2015;Bourgogne et Franche-Comté;137;4.9;27
+2015;Grand Est;284;5.1;44
+2015;Hauts-de-France;277;4.6;32
+2015;Pays de la Loire;210;5.6;52
+2015;Provence-Alpes-Côte d'Azur;290;5.8;93
+2015;Mayotte;61;25.9;06
+2015;Centre-Val de Loire;180;7.0;24
+2015;Corse;17;5.1;94
+2015;Normandie;168;5.0;28
+2015;Nouvelle Aquitaine;286;4.8;75
+2015;Occitanie;310;5.3;76
+2015;Guadeloupe;19;4.8;01
+2015;Guyane;48;18.3;03
+2015;Martinique;12;3.2;02
+2015;Auvergne et Rhône-Alpes;428;5.4;84
+2015;Bretagne;191;5.8;53
+2015;Île-de-France;1758;14.5;11
+2015;Réunion;65;7.6;04
+2014;Grand Est;329;5.923;44
+2014;Normandie;172;5.1564;28
+2014;Guyane;60;23.7776;03
+2014;Auvergne et Rhône-Alpes;414;5.2935;84
+2014;Bretagne;201;6.1345;53
+2014;Nouvelle Aquitaine;259;4.4054;75
+2014;Occitanie;314;5.4792;76
+2014;Guadeloupe;32;7.9963;01
+2014;Mayotte;29;12.963;06
+2014;Bourgogne et Franche-Comté;154;5.4598;27
+2014;Centre-Val de Loire;175;6.7897;24
+2014;Corse;18;5.5519;94
+2014;Hauts-de-France;270;4.4954;32
+2014;Île-de-France;1786;14.8492;11
+2014;Pays de la Loire;241;6.5297;52
+2014;Provence-Alpes-Côte d'Azur;305;6.1203;93
+2014;Martinique;10;2.6048;02
+2014;Réunion;58;6.8821;04
+2013;Bourgogne et Franche-Comté;150;5.3196;27
+2013;Grand Est;314;5.6552;44
+2013;Pays de la Loire;208;5.6817;52
+2013;Provence-Alpes-Côte d'Azur;288;5.8139;93
+2013;Guyane;70;28.6747;03
+2013;Mayotte;29;12.963;06
+2013;Bretagne;212;6.5056;53
+2013;Corse;24;7.4951;94
+2013;Île-de-France;1763;14.741;11
+2013;Nouvelle Aquitaine;246;4.2093;75
+2013;Guadeloupe;20;4.9737;01
+2013;Réunion;59;7.065;04
+2013;Auvergne et Rhône-Alpes;513;6.6129;84
+2013;Centre-Val de Loire;179;6.9635;24
+2013;Hauts-de-France;288;4.8097;32
+2013;Normandie;199;5.9789;28
+2013;Occitanie;361;6.3513;76
+2013;Martinique;11;2.8531;02
+2012;Grand Est;350;6.3075;44
+2012;Pays de la Loire;225;6.1939;52
+2012;Guadeloupe;25;6.1986;01
+2012;Guyane;58;24.2022;03
+2012;Réunion;54;6.4753;04
+2012;Hauts-de-France;313;5.2402;32
+2012;Normandie;212;6.3802;28
+2012;Nouvelle Aquitaine;266;4.5794;75
+2012;Occitanie;336;5.9714;76
+2012;Martinique;13;3.3474;02
+2012;Auvergne et Rhône-Alpes;423;5.4969;84
+2012;Bourgogne et Franche-Comté;170;6.0352;27
+2012;Bretagne;247;7.6303;53
+2012;Centre-Val de Loire;151;5.8902;24
+2012;Corse;10;3.162;94
+2012;Île-de-France;1747;14.6825;11
+2012;Provence-Alpes-Côte d'Azur;339;6.8685;93
+2012;Mayotte;36;16.092;06
+2011;Auvergne et Rhône-Alpes;465;6.091;84
+2011;Bretagne;225;6.9924;53
+2011;Centre-Val de Loire;163;6.3751;24
+2011;Grand Est;330;5.9577;44
+2011;Normandie;161;4.8566;28
+2011;Pays de la Loire;207;5.7482;52
+2011;Provence-Alpes-Côte d'Azur;340;6.9161;93
+2011;Guadeloupe;32;7.9084;01
+2011;Martinique;9;2.2942;02
+2011;Réunion;72;8.6896;04
+2011;Bourgogne et Franche-Comté;191;6.7823;27
+2011;Corse;20;6.3596;94
+2011;Île-de-France;1768;14.9162;11
+2011;Nouvelle Aquitaine;278;4.8155;75
+2011;Guyane;53;22.3112;03
+2011;Hauts-de-France;303;5.0837;32
+2011;Occitanie;336;6.0286;76
+2011;Mayotte;38;16.986;06
+2010;Auvergne et Rhône-Alpes;498;6.5716;84
+2010;Centre-Val de Loire;160;6.2793;24
+2010;Île-de-France;1912;16.2223;11
+2010;Nouvelle Aquitaine;265;4.6123;75
+2010;Pays de la Loire;195;5.4599;52
+2010;Provence-Alpes-Côte d'Azur;395;8.0626;93
+2010;Martinique;15;3.8054;02
+2010;Bourgogne et Franche-Comté;174;6.1836;27
+2010;Corse;20;6.458;94
+2010;Grand Est;315;5.6936;44
+2010;Normandie;197;5.9509;28
+2010;Occitanie;337;6.1072;76
+2010;Guadeloupe;39;9.6689;01
+2010;Guyane;36;15.7178;03
+2010;Bretagne;286;8.9401;53
+2010;Hauts-de-France;295;4.9555;32
+2010;Mayotte;;;06
+2010;Réunion;48;5.8456;04
+2009;Corse;16;5.2343;94
+2009;Normandie;205;6.2049;28
+2009;Nouvelle Aquitaine;273;4.7823;75
+2009;Guadeloupe;18;4.4826;01
+2009;Guyane;53;23.6113;03
+2009;Martinique;11;2.7749;02
+2009;Auvergne et Rhône-Alpes;508;6.7571;84
+2009;Bourgogne et Franche-Comté;227;8.0764;27
+2009;Bretagne;286;9.0077;53
+2009;Grand Est;366;6.6171;44
+2009;Île-de-France;1848;15.7568;11
+2009;Occitanie;341;6.2299;76
+2009;Pays de la Loire;197;5.5665;52
+2009;Mayotte;;;06
+2009;Centre-Val de Loire;196;7.7208;24
+2009;Hauts-de-France;339;5.7029;32
+2009;Provence-Alpes-Côte d'Azur;344;7.0361;93
+2009;Réunion;48;5.8797;04
+2008;Bourgogne et Franche-Comté;222;7.9214;27
+2008;Centre-Val de Loire;193;7.6237;24
+2008;Occitanie;373;6.882;76
+2008;Provence-Alpes-Côte d'Azur;379;7.7618;93
+2008;Corse;25;8.2518;94
+2008;Grand Est;385;6.9728;44
+2008;Île-de-France;2086;17.8914;11
+2008;Nouvelle Aquitaine;293;5.1666;75
+2008;Guadeloupe;28;6.9689;01
+2008;Martinique;17;4.2747;02
+2008;Réunion;74;9.1556;04
+2008;Auvergne et Rhône-Alpes;577;7.7355;84
+2008;Bretagne;273;8.6675;53
+2008;Hauts-de-France;355;5.9854;32
+2008;Normandie;218;6.6199;28
+2008;Pays de la Loire;210;5.9826;52
+2008;Guyane;50;22.8034;03
+2008;Mayotte;;;06
+2007;Centre-Val de Loire;171;6.7671;24
+2007;Corse;14;4.679;94
+2007;Grand Est;373;6.7737;44
+2007;Île-de-France;2110;18.1914;11
+2007;Guyane;47;22.0625;03
+2007;Auvergne et Rhône-Alpes;517;6.9816;84
+2007;Bretagne;238;7.6275;53
+2007;Normandie;218;6.6501;28
+2007;Nouvelle Aquitaine;306;5.4374;75
+2007;Pays de la Loire;200;5.7428;52
+2007;Provence-Alpes-Côte d'Azur;389;7.9975;93
+2007;Guadeloupe;20;4.9927;01
+2007;Martinique;20;5.0285;02
+2007;Mayotte;;;06
+2007;Bourgogne et Franche-Comté;189;6.768;27
+2007;Hauts-de-France;332;5.6062;32
+2007;Occitanie;368;6.8515;76
+2007;Réunion;62;7.8075;04
+2006;Bourgogne et Franche-Comté;195;7.0157;27
+2006;Centre-Val de Loire;170;6.7472;24
+2006;Grand Est;291;5.3005;44
+2006;Nouvelle Aquitaine;283;5.0764;75
+2006;Mayotte;;;06
+2006;Auvergne et Rhône-Alpes;518;7.0406;84
+2006;Corse;16;5.44;94
+2006;Normandie;200;6.1202;28
+2006;Occitanie;302;5.6863;76
+2006;Provence-Alpes-Côte d'Azur;407;8.4523;93
+2006;Martinique;15;3.7714;02
+2006;Bretagne;259;8.3696;53
+2006;Hauts-de-France;358;6.0545;32
+2006;Île-de-France;1970;17.0823;11
+2006;Pays de la Loire;210;6.0862;52
+2006;Guadeloupe;26;6.4881;01
+2006;Guyane;54;26.2194;03
+2006;Réunion;49;6.2663;04
+2005;Auvergne et Rhône-Alpes;413;5.661;84
+2005;Centre-Val de Loire;175;6.9798;24
+2005;Occitanie;325;6.2014;76
+2005;Martinique;24;6.0609;02
+2005;Corse;15;5.1887;94
+2005;Hauts-de-France;354;5.9953;32
+2005;Île-de-France;2154;18.8251;11
+2005;Normandie;197;6.0446;28
+2005;Nouvelle Aquitaine;276;4.9937;75
+2005;Réunion;52;6.7278;04
+2005;Bourgogne et Franche-Comté;158;5.7;27
+2005;Bretagne;224;7.3045;53
+2005;Grand Est;309;5.6436;44
+2005;Pays de la Loire;195;5.7094;52
+2005;Provence-Alpes-Côte d'Azur;394;8.2624;93
+2005;Guadeloupe;34;8.5175;01
+2005;Guyane;69;34.6375;03
+2005;Mayotte;;;06
+2004;Bretagne;253;8.3304;53
+2004;Hauts-de-France;330;5.599;32
+2004;Normandie;203;6.2477;28
+2004;Nouvelle Aquitaine;254;4.638;75
+2004;Occitanie;283;5.4765;76
+2004;Guyane;51;26.402;03
+2004;Mayotte;;;06
+2004;Bourgogne et Franche-Comté;172;6.2253;27
+2004;Centre-Val de Loire;188;7.5372;24
+2004;Corse;11;3.8736;94
+2004;Grand Est;325;5.9536;44
+2004;Île-de-France;2348;20.6867;11
+2004;Réunion;51;6.6962;04
+2004;Auvergne et Rhône-Alpes;431;5.9598;84
+2004;Pays de la Loire;186;5.5033;52
+2004;Provence-Alpes-Côte d'Azur;445;9.4297;93
+2004;Guadeloupe;30;7.5568;01
+2004;Martinique;17;4.3163;02

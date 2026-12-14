@@ -1,0 +1,33 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:wvw1zecq4f4gyvonve5j0hr7",
+  "title": "Acteurs de l'économie circulaire - Que faire de mes objets et déchets",
+  "page": "https://data.ademe.fr/datasets/wvw1zecq4f4gyvonve5j0hr7",
+  "organization": "ADEME",
+  "description": "### **Description** Ce jeu de données ouvertes, proposé dans le cadre du projet numérique “[Que Faire De Mes Objets et Déchets](https://quefairedemesdechets.ademe.fr/qui-sommes-nous/)” de l'ADEME, est le jeu de données de référence qui met à disposition une liste de solutions de l’économie circulaire sur l’ensemble du territoire national. Le fichier agrège [différentes sources de données](https://quefairedemesdechets.ademe.fr/sources-donnees/) d'acteurs du réemploi, de la réparation et du tri des objets et des déchets, à destination des particuliers, tels que des éco-organismes, des organisations publiques, semi-publiques ou privées ainsi que des organisations associatives, des fédérations professionnelles et des contributions citoyennes. La première version de ce jeu de données a été mise en ligne en novembre 2024. Pour visualiser les lieux présents dans notre jeu de données ouvertes, vous pouvez consulter [cette mise en oeuvre](https://quefairedemesdechets.ademe.fr/nos-outils/donnees-ouvertes/#:~:text=Un%20exemple%20d%27exploitation%20de%20notre%20donn%C3%A9e%20%3A%20la%20visualisation%20carte/liste%20int%C3%A9gr%C3%A9e%20dans%20notre%20site%20et%20nos%20produits%20num%C3%A9riques), sous forme de carte interactive, intégrée dans “[Que Faire De Mes Objets et Déchets](https://quefairedemesdechets.ademe.fr/qui-sommes-nous/)” ou nos différents [outils numériques de réutilisation](https://quefairedemesdechets.ademe.fr/nos-outils/) mis à votre disposition. ### **Exemple de réutil",
+  "resource_title": "Acteurs de l'économie circulaire - Que faire de mes objets et déchets",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/wvw1zecq4f4gyvonve5j0hr7/lines?format=csv&size=10000",
+  "last_modified": "2026-12-14T03:30:21.382Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "acteur",
+  "query": "acteur",
+  "news": [
+    {
+      "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+      "link": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

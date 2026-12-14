@@ -1,0 +1,33 @@
+{
+  "source": "odre",
+  "dataset_id": "odre:signal-ecogaz",
+  "title": "Données du signal Ecogaz",
+  "page": "https://odre.opendatasoft.com/explore/dataset/signal-ecogaz/",
+  "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+  "description": "Ce jeu de données, rafraichi une fois par jour, présente les signaux écogaz au périmètre France (hors Corse) sur 5 jours. Ainsi, il présente les derniers signaux écogaz publiés. Le dispositif écogaz est exclusivement national. Le signal est disponible sur le site Open Data Réseaux Energies. Pour chacune des périodes de la journée sont associés une valeur et un texte. La valeur est représenté par une couleur. La signification des valeurs est la suivante : Vert (1) : Notre consommation est raisonnable. Jaune (2) : Notre consommation est élevée. Une modération de la consommation est bienvenue. Orange (3) : Le réseau de gaz est dans une situation tendue. En adaptant sa consommation, chacun peut contribuer à l’effort collectif et éviter que des grands consommateurs ne soient mis à contribution par une baisse importante de leur consommation. Rouge (4) : Le réseau de gaz est dans une situation très tendue. Des ordres de délestage pourraient être envoyés très prochainement aux acteurs concernés. Réduisons tous notre consommation pour permettre un retour à une situation normale le plus rapidement possible. Toutes les infos sur https:// myecogaz.com Les données de la journée courante, jusque J+5 sont accessibles en temps réel sur le site Ecogaz ( https:// myecogaz.com ) et peuvent évoluer d’une journée sur l’autre selon la situation de l’équilibre offre-demande, des situations de tension et de la prévision de consommation au niveau national. La mise à jour de l’indicateur se fait aux a",
+  "resource_title": "Données du signal Ecogaz",
+  "resource_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/signal-ecogaz/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-13T10:15:03+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "acteur",
+  "query": "acteur",
+  "news": [
+    {
+      "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+      "link": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,33 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:i1fyqrkz13a04d3kczc3288l",
+  "title": "Baromètre Représentations sociales du changement climatique - 2025",
+  "page": "https://data.ademe.fr/datasets/i1fyqrkz13a04d3kczc3288l",
+  "organization": "ADEME",
+  "description": "Depuis 2000, l’ADEME a initié un baromètre sur les **représentations sociales du changement climatique**. Cette enquête permet de dresser un tableau et de mesurer les évolutions de la place de l’environnement dans les préoccupations des Français, les représentations des causes et conséquences du changement climatique, l’opinion sur les solutions et mesures de politiques publiques ainsi que l’engagement individuel. Vous trouverez ici **la base de données de l'ensemble des vagues de ce baromètre depuis l’année 2000**. L’échantillon était composé d’environ 1000 répondants jusqu’à la 14ème vague puis de 1500 répondants environ pour les années suivantes. L’enquête est administrée par sondage chaque année auprès d'un échantillon représentatif de la population française âgé de 15 ans et plus selon la méthode des quotas (sexe, âge, catégorie socioprofessionnelle, catégorie d’agglomération et de région de résidence). Des origines jusqu'à l'année 2013 le mode de passation du questionnaire a été le téléphone. L'évolution généralisée des techniques d'enquête vers des enquêtes dites « en ligne » c'est à dire constituées de panels d'internautes a été décidée en 2013 suite à une expérimentation au cours de laquelle le même questionnaire a été administré pour comparaison d'un côté par une enquête téléphonique de l'autre par une enquête « en ligne ». Depuis l'année 2014 le mode « en ligne » a été définitivement choisi. Les questionnaires de ces enquêtes sont conçus par l'ADEME avec l'aide d'u",
+  "resource_title": "Baromètre Représentations sociales du changement climatique - 2025",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/i1fyqrkz13a04d3kczc3288l/lines?format=csv&size=10000",
+  "last_modified": "2025-12-02T09:06:30.732Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "était",
+  "query": "était",
+  "news": [
+    {
+      "title": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "En Serbie, après l’explosion, l’ampleur des dévastations sidère : « c’était comme une tempête orange avec des objets volants dans les airs »",
+      "link": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "« Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle » : quand le bonheur de nos proches nous fait pleurer de joie",
+      "link": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

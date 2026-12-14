@@ -1,0 +1,33 @@
+{
+  "source": "odisse",
+  "dataset_id": "odisse:cancer-incidence-et-mortalite-estimees-departement",
+  "title": "Cancer : Incidence et mortalité estimées (Département)",
+  "page": "https://odisse.santepubliquefrance.fr/explore/dataset/cancer-incidence-et-mortalite-estimees-departement/",
+  "organization": "Santé publique France",
+  "description": "Les taux d'incidence des cancers (2007-2016) et les taux de mortalité par cancer (2007-2014) standardisés sur la structure d'âge de la population mondiale, par département et par sexe ont été produits pour une étude combinant diverses sources de données, et publiée en 2019. Les taux sont exprimés pour 100 000 personnes-années. Les taux d'incidence ont été estimés à partir des données médico-administratives du Programme de médicalisation des systèmes d'information (PMSI) et des Affections longue durée (ALD) auxquelles Santé publique France accède dans le SNDS, et des données des registres de cancers du réseau Francim. Les données de mortalité sont issues du CépiDC (Inserm). Les indicateurs sont rapportés à la population française fournie par l'Insee au début de chaque année via les Estimations localisées de population (ELP, 2007 à 2017). Les taux sont assortis d'un intervalle de confiance. Précisions : Les indicateurs présentés portent sur 23 localisations cancéreuses et sur l'ensemble \"Tous cancers\", qui correspond à l'ensemble des cancers (hémopathies malignes incluses), hormis les cancers de la peau autres que les mélanomes. Les indicateurs d'incidence ne sont présentés que pour les localisations ayant une méthode de prédiction valide. Aucune méthode n’a pu être validée au niveau départemental pour estimer l’incidence des cancers du larynx, des mélanomes, des myélomes multiples et des leucémies aiguës myéloïdes. Une méthode était validée uniquement chez les hommes pour les ",
+  "resource_title": "Cancer : Incidence et mortalité estimées (Département)",
+  "resource_url": "https://odisse.santepubliquefrance.fr/api/explore/v2.1/catalog/datasets/cancer-incidence-et-mortalite-estimees-departement/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2025-02-18T10:43:09+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "homme",
+  "query": "homme",
+  "news": [
+    {
+      "title": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+      "link": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,33 @@
+{
+  "source": "odisse",
+  "dataset_id": "odisse:mpox-incidence-selon-l-age-region",
+  "title": "Mpox : Incidence selon l'âge (Région)",
+  "page": "https://odisse.santepubliquefrance.fr/explore/dataset/mpox-incidence-selon-l-age-region/",
+  "organization": "Santé publique France",
+  "description": "Les indicateurs de la surveillance de la \"variole du singe\" (infection à virus Monkeypox) sont construits à partir des informations des déclarations obligatoires (DO) des « Orthopoxviroses dont la variole », transmises aux Agences régionales de santé (ARS), puis centralisées par Santé publique France. Ces déclarations obligatoires sont remplies par les cliniciens et/ou biologistes à partir d’un formulaire dédié. Les informations concernant certains cas déclarés, notamment au début de l’épidémie, peuvent être partielles car directement transmises par les laboratoires aux ARS. Les cas sont présentés par semaine de signalement. Les indicateurs sont mis à jour chaque semaine, et disponibles à partir du 16 mai 2022. Précisions : Un cas confirmé de variole du singe est une personne avec un résultat positif de qPCR ou RT-PCR spécifique du virus Monkeypox, ou un résultat positif en qPCR générique du genre Orthopoxvirus, associé ou non à un résultat de séquençage partiel spécifique du virus Monkeypox. Seuls les cas confirmés pour lesquels la région de résidence du patient (ou à défaut la région de signalement) sont répertoriés par région. Les personnes domiciliées à l’étranger ne sont pas comptabilisées dans les indicateurs déclinés au niveau régional. De ce fait la somme des cas comptabilisés au niveau régional peut être inférieure au nombre total de cas recensés en France. Le délai de déclaration des cas peut dépasser 15 jours dans certaines situations. Pour aller plus loin : Consul",
+  "resource_title": "Mpox : Incidence selon l'âge (Région)",
+  "resource_url": "https://odisse.santepubliquefrance.fr/api/explore/v2.1/catalog/datasets/mpox-incidence-selon-l-age-region/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-09T11:12:06+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "personnes",
+  "query": "personnes",
+  "news": [
+    {
+      "title": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
+      "link": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Il faut rencontrer les personnes avec lesquelles nous sommes en désaccord\" : les Etats-Unis invitent Vladimir Poutine au sommet du G20 à Miami en décembre",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-faut-rencontrer-les-personnes-avec-lesquelles-nous-sommes-en-desaccord-les-etats-unis-invitent-vladimir-poutine-au-sommet-du-g20-a-miami-en-decembre_8206622.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Meurtre de Valentin à Nîmes : une marche non autorisée, à l’appel de groupes d’ultradroite, rassemble plusieurs centaines de personnes",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

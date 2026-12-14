@@ -1,0 +1,468 @@
+gid,millesime,code_cultu,lbl_cultur,grp_cultur,surface_ha,code_commu,lbl_commun,code_epci,code_depar,code_regio,zone_geo
+710383,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,7.51,"10212",Machy,200069250,"10",44,France mét.
+710621,2022,LUD,Luzerne déshydratée,Fourrage,3.78,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+710809,2022,BTP,Blé tendre de printemps,Blé tendre,12.53,"10230",Mergey,200069250,"10",44,France mét.
+710908,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+713960,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.60,"10142",Estissac,200069250,"10",44,France mét.
+714170,2022,BTH,Blé tendre d’hiver,Blé tendre,2.96,"10053",Bouranton,200069250,"10",44,France mét.
+714249,2022,CHV,Chanvre,Plantes à fibres,4.61,"10352",Sainte-Maure,200069250,"10",44,France mét.
+714254,2022,BTP,Blé tendre de printemps,Blé tendre,2.63,"10149",Feuges,200069250,"10",44,France mét.
+714256,2022,SNE,Surface agricole temporairement non exploitée,Divers,0.06,"10015",Aubeterre,200069250,"10",44,France mét.
+714292,2022,BTH,Blé tendre d’hiver,Blé tendre,2.93,"10100",Clérey,200069250,"10",44,France mét.
+714369,2022,SAI,Autre sainfoin,Fourrage,0.04,"10352",Sainte-Maure,200069250,"10",44,France mét.
+714484,2022,BTH,Blé tendre d’hiver,Blé tendre,2.36,"10100",Clérey,200069250,"10",44,France mét.
+714578,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,7.76,"10149",Feuges,200069250,"10",44,France mét.
+714604,2022,TRN,Tournesol,Tournesol,5.13,"10100",Clérey,200069250,"10",44,France mét.
+714609,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,8.54,"10100",Clérey,200069250,"10",44,France mét.
+714719,2022,VES,Autre vesce,Fourrage,1.69,"10100",Clérey,200069250,"10",44,France mét.
+714787,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,1.24,"10015",Aubeterre,200069250,"10",44,France mét.
+714892,2022,SRS,Sarrasin,Autres céréales,6.93,"10104",Cormost,200069250,"10",44,France mét.
+714904,2022,LUZ,Autre luzerne,Fourrage,0.21,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+714905,2022,LUZ,Autre luzerne,Fourrage,0.78,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+714908,2022,BTH,Blé tendre d’hiver,Blé tendre,7.30,"10391",Vailly,200069250,"10",44,France mét.
+714921,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.37,"10100",Clérey,200069250,"10",44,France mét.
+715014,2022,SRS,Sarrasin,Autres céréales,3.89,"10104",Cormost,200069250,"10",44,France mét.
+715113,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.34,"10149",Feuges,200069250,"10",44,France mét.
+715184,2022,LUD,Luzerne déshydratée,Fourrage,7.61,"10352",Sainte-Maure,200069250,"10",44,France mét.
+715215,2022,PTR,Autre prairie temporaire de 5 ans ou moins,Prairies temporaires,0.50,"10104",Cormost,200069250,"10",44,France mét.
+715307,2022,ANI,Anis,Autres cultures industrielles,10.47,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+715415,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,1.19,"10352",Sainte-Maure,200069250,"10",44,France mét.
+715418,2022,AVH,Avoine d’hiver,Autres céréales,11.29,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+715419,2022,LUD,Luzerne déshydratée,Fourrage,6.45,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+715514,2022,SRS,Sarrasin,Autres céréales,2.30,"10229",Maupas,200069250,"10",44,France mét.
+715541,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,3.36,"10104",Cormost,200069250,"10",44,France mét.
+715611,2022,LUZ,Autre luzerne,Fourrage,0.76,"10352",Sainte-Maure,200069250,"10",44,France mét.
+715711,2022,BOP,Bois pâturé,Estives et landes,0.33,"10229",Maupas,200069250,"10",44,France mét.
+715728,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+715731,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.01,"10352",Sainte-Maure,200069250,"10",44,France mét.
+707699,2022,BTP,Blé tendre de printemps,Blé tendre,11.79,"10142",Estissac,200069250,"10",44,France mét.
+708066,2022,ORH,Orge d'hiver,Orge,1.99,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+718986,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.90,"10229",Maupas,200069250,"10",44,France mét.
+718996,2022,CHV,Chanvre,Plantes à fibres,0.87,"10352",Sainte-Maure,200069250,"10",44,France mét.
+719060,2022,CHV,Chanvre,Plantes à fibres,7.83,"10240",Messon,200069250,"10",44,France mét.
+719648,2022,LUZ,Autre luzerne,Fourrage,0.52,"10100",Clérey,200069250,"10",44,France mét.
+719754,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,3.87,"10100",Clérey,200069250,"10",44,France mét.
+719838,2022,FVL,Féverole semée avant le 31/05,Protéagineux,1.16,"10149",Feuges,200069250,"10",44,France mét.
+709102,2022,LUZ,Autre luzerne,Fourrage,0.33,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+709269,2022,BTH,Blé tendre d’hiver,Blé tendre,4.20,"10053",Bouranton,200069250,"10",44,France mét.
+709344,2022,BTP,Blé tendre de printemps,Blé tendre,3.83,"10149",Feuges,200069250,"10",44,France mét.
+709339,2022,BTP,Blé tendre de printemps,Blé tendre,6.49,"10191",Lavau,200069250,"10",44,France mét.
+709340,2022,CHV,Chanvre,Plantes à fibres,1.09,"10352",Sainte-Maure,200069250,"10",44,France mét.
+709477,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.26,"10100",Clérey,200069250,"10",44,France mét.
+709480,2022,BTH,Blé tendre d’hiver,Blé tendre,3.15,"10100",Clérey,200069250,"10",44,France mét.
+709541,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.13,"10352",Sainte-Maure,200069250,"10",44,France mét.
+709542,2022,LUZ,Autre luzerne,Fourrage,0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+709543,2022,ORP,Orge de printemps,Orge,0.80,"10391",Vailly,200069250,"10",44,France mét.
+719875,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.47,"10100",Clérey,200069250,"10",44,France mét.
+719878,2022,BTH,Blé tendre d’hiver,Blé tendre,10.91,"10100",Clérey,200069250,"10",44,France mét.
+719956,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.19,"10149",Feuges,200069250,"10",44,France mét.
+719957,2022,MTH,Menthe,Autres cultures industrielles,0.92,"10149",Feuges,200069250,"10",44,France mét.
+720071,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,9.95,"10100",Clérey,200069250,"10",44,France mét.
+720162,2022,CHV,Chanvre,Plantes à fibres,1.77,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+720184,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.18,"10100",Clérey,200069250,"10",44,France mét.
+720186,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.11,"10100",Clérey,200069250,"10",44,France mét.
+709658,2022,TRN,Tournesol,Tournesol,3.27,"10191",Lavau,200069250,"10",44,France mét.
+709659,2022,LUD,Luzerne déshydratée,Fourrage,2.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+709660,2022,VRG,Verger,Vergers,0.68,"10149",Feuges,200069250,"10",44,France mét.
+709979,2022,OIG,Oignon / Échalote,Légumes ou fleurs,3.27,"10149",Feuges,200069250,"10",44,France mét.
+709980,2022,ROM,Romarin,Autres cultures industrielles,0.40,"10149",Feuges,200069250,"10",44,France mét.
+709998,2022,ORP,Orge de printemps,Orge,1.88,"10100",Clérey,200069250,"10",44,France mét.
+710347,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,12.63,"10100",Clérey,200069250,"10",44,France mét.
+717511,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,2.20,"10352",Sainte-Maure,200069250,"10",44,France mét.
+717609,2022,BOP,Bois pâturé,Estives et landes,0.90,"10229",Maupas,200069250,"10",44,France mét.
+717610,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.63,"10229",Maupas,200069250,"10",44,France mét.
+717619,2022,BTP,Blé tendre de printemps,Blé tendre,1.24,"10352",Sainte-Maure,200069250,"10",44,France mét.
+725597,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,5.41,"10100",Clérey,200069250,"10",44,France mét.
+732407,2022,OIG,Oignon / Échalote,Légumes ou fleurs,2.36,"10015",Aubeterre,200069250,"10",44,France mét.
+732525,2022,LUZ,Autre luzerne,Fourrage,0.33,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+732564,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.19,"10100",Clérey,200069250,"10",44,France mét.
+732628,2022,BTH,Blé tendre d’hiver,Blé tendre,3.98,"10104",Cormost,200069250,"10",44,France mét.
+717687,2022,LUD,Luzerne déshydratée,Fourrage,5.00,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+717688,2022,AVP,Avoine de printemps,Autres céréales,0.58,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+717692,2022,ORH,Orge d'hiver,Orge,1.67,"10349",Saint-Lyé,200069250,"10",44,France mét.
+717756,2022,BTP,Blé tendre de printemps,Blé tendre,4.66,"10142",Estissac,200069250,"10",44,France mét.
+717822,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.17,"10191",Lavau,200069250,"10",44,France mét.
+717823,2022,LUD,Luzerne déshydratée,Fourrage,2.93,"10352",Sainte-Maure,200069250,"10",44,France mét.
+717933,2022,ORP,Orge de printemps,Orge,0.39,"10352",Sainte-Maure,200069250,"10",44,France mét.
+717935,2022,PRL,Prairie en rotation longue (6 ans ou plus),Prairies permanentes,2.86,"10149",Feuges,200069250,"10",44,France mét.
+718234,2022,LUZ,Autre luzerne,Fourrage,1.50,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+718435,2022,TRN,Tournesol,Tournesol,0.73,"10282",Payns,200069250,"10",44,France mét.
+718561,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.04,"10340",Saint-Germain,200069250,"10",44,France mét.
+718562,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.71,"10340",Saint-Germain,200069250,"10",44,France mét.
+702934,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),1.45,"10281",Le Pavillon-Sainte-Julie,200069250,"10",44,France mét.
+703185,2022,BTH,Blé tendre d’hiver,Blé tendre,3.44,"10186",Laines-aux-Bois,200069250,"10",44,France mét.
+722542,2022,BTP,Blé tendre de printemps,Blé tendre,13.30,"10149",Feuges,200069250,"10",44,France mét.
+722545,2022,CAR,Carotte,Légumes ou fleurs,7.44,"10015",Aubeterre,200069250,"10",44,France mét.
+722935,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.25,"10340",Saint-Germain,200069250,"10",44,France mét.
+722954,2022,SRS,Sarrasin,Autres céréales,2.54,"10391",Vailly,200069250,"10",44,France mét.
+722955,2022,CML,Cameline,Autres cultures industrielles,10.33,"10391",Vailly,200069250,"10",44,France mét.
+736121,2022,PTC,Pomme de terre de consommation,Légumes ou fleurs,12.85,"10349",Saint-Lyé,200069250,"10",44,France mét.
+750773,2022,BTP,Blé tendre de printemps,Blé tendre,5.18,"10391",Vailly,200069250,"10",44,France mét.
+750774,2022,ORP,Orge de printemps,Orge,1.84,"10391",Vailly,200069250,"10",44,France mét.
+750776,2022,BTP,Blé tendre de printemps,Blé tendre,3.00,"10149",Feuges,200069250,"10",44,France mét.
+750872,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.25,"10340",Saint-Germain,200069250,"10",44,France mét.
+750873,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.23,"10340",Saint-Germain,200069250,"10",44,France mét.
+750875,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.45,"10340",Saint-Germain,200069250,"10",44,France mét.
+743904,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,7.01,"10229",Maupas,200069250,"10",44,France mét.
+743919,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+743920,2022,CHV,Chanvre,Plantes à fibres,0.92,"10352",Sainte-Maure,200069250,"10",44,France mét.
+743921,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.05,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723484,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.05,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723485,2022,BTP,Blé tendre de printemps,Blé tendre,0.92,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723593,2022,BTP,Blé tendre de printemps,Blé tendre,0.21,"10191",Lavau,200069250,"10",44,France mét.
+723594,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723597,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.01,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723599,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723600,2022,BAR,Bardane,Autres cultures industrielles,0.52,"10149",Feuges,200069250,"10",44,France mét.
+723601,2022,PTC,Pomme de terre de consommation,Légumes ou fleurs,6.70,"10015",Aubeterre,200069250,"10",44,France mét.
+723806,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.11,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723808,2022,LUZ,Autre luzerne,Fourrage,0.05,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723809,2022,ORP,Orge de printemps,Orge,2.98,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723811,2022,SAI,Autre sainfoin,Fourrage,0.09,"10352",Sainte-Maure,200069250,"10",44,France mét.
+723928,2022,MLS,Mélange de légumineuses non fourragères prépondérantes et de céréales et/ou d'oléagineux,Protéagineux,5.38,"10352",Sainte-Maure,200069250,"10",44,France mét.
+732912,2022,ORP,Orge de printemps,Orge,10.12,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+732913,2022,CZH,Colza d’hiver,Colza,12.52,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+733034,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.84,"10229",Maupas,200069250,"10",44,France mét.
+733054,2022,LUD,Luzerne déshydratée,Fourrage,25.73,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+733156,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,13.64,"10229",Maupas,200069250,"10",44,France mét.
+733157,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,10.32,"10229",Maupas,200069250,"10",44,France mét.
+733255,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+733256,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,1.20,"10352",Sainte-Maure,200069250,"10",44,France mét.
+733273,2022,SRS,Sarrasin,Autres céréales,2.80,"10229",Maupas,200069250,"10",44,France mét.
+733274,2022,BOP,Bois pâturé,Estives et landes,0.37,"10229",Maupas,200069250,"10",44,France mét.
+733374,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+733375,2022,BTP,Blé tendre de printemps,Blé tendre,0.64,"10352",Sainte-Maure,200069250,"10",44,France mét.
+733378,2022,ORP,Orge de printemps,Orge,13.09,"10149",Feuges,200069250,"10",44,France mét.
+733493,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.25,"10191",Lavau,200069250,"10",44,France mét.
+733494,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,4.46,"10352",Sainte-Maure,200069250,"10",44,France mét.
+733507,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.05,"10053",Bouranton,200069250,"10",44,France mét.
+733573,2022,ORP,Orge de printemps,Orge,0.96,"10352",Sainte-Maure,200069250,"10",44,France mét.
+733670,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,1.12,"10362",Sainte-Savine,200069250,"10",44,France mét.
+733694,2022,BTP,Blé tendre de printemps,Blé tendre,2.80,"10391",Vailly,200069250,"10",44,France mét.
+733697,2022,LUD,Luzerne déshydratée,Fourrage,8.86,"10149",Feuges,200069250,"10",44,France mét.
+733734,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.75,"10100",Clérey,200069250,"10",44,France mét.
+723931,2022,BTP,Blé tendre de printemps,Blé tendre,9.29,"10149",Feuges,200069250,"10",44,France mét.
+723932,2022,CAV,Carvi,Autres cultures industrielles,1.13,"10149",Feuges,200069250,"10",44,France mét.
+723933,2022,BTP,Blé tendre de printemps,Blé tendre,9.40,"10149",Feuges,200069250,"10",44,France mét.
+723958,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,5.22,"10142",Estissac,200069250,"10",44,France mét.
+703355,2022,BTH,Blé tendre d’hiver,Blé tendre,4.54,"10240",Messon,200069250,"10",44,France mét.
+703989,2022,MLF,Mélange de légumineuses fourragères (entre elles),Fourrage,8.06,"10142",Estissac,200069250,"10",44,France mét.
+759174,2022,BTH,Blé tendre d’hiver,Blé tendre,1.58,"10240",Messon,200069250,"10",44,France mét.
+759177,2022,LUD,Luzerne déshydratée,Fourrage,5.97,"10281",Le Pavillon-Sainte-Julie,200069250,"10",44,France mét.
+759660,2022,BTH,Blé tendre d’hiver,Blé tendre,3.13,"10142",Estissac,200069250,"10",44,France mét.
+727095,2022,TTP,Triticale de printemps,Autres céréales,7.96,"10142",Estissac,200069250,"10",44,France mét.
+729968,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.25,"10100",Clérey,200069250,"10",44,France mét.
+727347,2022,LUZ,Autre luzerne,Fourrage,4.00,"10349",Saint-Lyé,200069250,"10",44,France mét.
+727368,2022,BTP,Blé tendre de printemps,Blé tendre,1.67,"10352",Sainte-Maure,200069250,"10",44,France mét.
+727370,2022,LUD,Luzerne déshydratée,Fourrage,13.72,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+727410,2022,LUZ,Autre luzerne,Fourrage,1.28,"10100",Clérey,200069250,"10",44,France mét.
+727476,2022,SAD,Sainfoin déshydraté,Fourrage,2.74,"10352",Sainte-Maure,200069250,"10",44,France mét.
+727477,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+727478,2022,SAD,Sainfoin déshydraté,Fourrage,4.52,"10352",Sainte-Maure,200069250,"10",44,France mét.
+727484,2022,BTP,Blé tendre de printemps,Blé tendre,9.92,"10015",Aubeterre,200069250,"10",44,France mét.
+727697,2022,BTP,Blé tendre de printemps,Blé tendre,0.14,"10352",Sainte-Maure,200069250,"10",44,France mét.
+727698,2022,J6P,Jachère de 6 ans ou plus,Gel (surfaces gelées sans production),0.35,"10149",Feuges,200069250,"10",44,France mét.
+727781,2022,ORH,Orge d'hiver,Orge,1.29,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+727782,2022,AVP,Avoine de printemps,Autres céréales,1.67,"10349",Saint-Lyé,200069250,"10",44,France mét.
+727819,2022,MLS,Mélange de légumineuses non fourragères prépondérantes et de céréales et/ou d'oléagineux,Protéagineux,3.20,"10352",Sainte-Maure,200069250,"10",44,France mét.
+727820,2022,SAI,Autre sainfoin,Fourrage,0.06,"10352",Sainte-Maure,200069250,"10",44,France mét.
+727824,2022,BTP,Blé tendre de printemps,Blé tendre,1.69,"10391",Vailly,200069250,"10",44,France mét.
+727827,2022,PPA,"Autre plante à parfum, aromatique et médicinale annuelle",Autres cultures industrielles,0.57,"10149",Feuges,200069250,"10",44,France mét.
+727828,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.24,"10149",Feuges,200069250,"10",44,France mét.
+727829,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.24,"10149",Feuges,200069250,"10",44,France mét.
+727830,2022,VRG,Verger,Vergers,0.83,"10149",Feuges,200069250,"10",44,France mét.
+727972,2022,BTH,Blé tendre d’hiver,Blé tendre,7.57,"10100",Clérey,200069250,"10",44,France mét.
+728036,2022,ORP,Orge de printemps,Orge,2.13,"10149",Feuges,200069250,"10",44,France mét.
+728172,2022,J6P,Jachère de 6 ans ou plus,Gel (surfaces gelées sans production),0.56,"10149",Feuges,200069250,"10",44,France mét.
+724250,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.62,"10100",Clérey,200069250,"10",44,France mét.
+740678,2022,BTH,Blé tendre d’hiver,Blé tendre,1.82,"10142",Estissac,200069250,"10",44,France mét.
+736833,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),3.39,"10281",Le Pavillon-Sainte-Julie,200069250,"10",44,France mét.
+751172,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,2.13,"10349",Saint-Lyé,200069250,"10",44,France mét.
+751285,2022,ORP,Orge de printemps,Orge,7.92,"10349",Saint-Lyé,200069250,"10",44,France mét.
+751313,2022,LUZ,Autre luzerne,Fourrage,1.09,"10352",Sainte-Maure,200069250,"10",44,France mét.
+751317,2022,ORH,Orge d'hiver,Orge,6.29,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+751357,2022,CHV,Chanvre,Plantes à fibres,6.62,"10240",Messon,200069250,"10",44,France mét.
+751525,2022,CHV,Chanvre,Plantes à fibres,15.33,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+751632,2022,MLG,Mélange de légumineuses prépondérantes au semis et de graminées fourragères de 5 ans ou moins,Fourrage,3.08,"10229",Maupas,200069250,"10",44,France mét.
+751650,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.06,"10352",Sainte-Maure,200069250,"10",44,France mét.
+751651,2022,BTP,Blé tendre de printemps,Blé tendre,0.52,"10352",Sainte-Maure,200069250,"10",44,France mét.
+751653,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+751852,2022,LUD,Luzerne déshydratée,Fourrage,4.80,"10352",Sainte-Maure,200069250,"10",44,France mét.
+751854,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.13,"10352",Sainte-Maure,200069250,"10",44,France mét.
+751855,2022,BTP,Blé tendre de printemps,Blé tendre,8.43,"10149",Feuges,200069250,"10",44,France mét.
+751884,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,5.39,"10142",Estissac,200069250,"10",44,France mét.
+751973,2022,LUZ,Autre luzerne,Fourrage,0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+751964,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,2.85,"10402",La Vendue-Mignot,200069250,"10",44,France mét.
+751972,2022,ORP,Orge de printemps,Orge,0.24,"10352",Sainte-Maure,200069250,"10",44,France mét.
+752138,2022,CAR,Carotte,Légumes ou fleurs,11.28,"10349",Saint-Lyé,200069250,"10",44,France mét.
+737127,2022,BTH,Blé tendre d’hiver,Blé tendre,3.67,"10142",Estissac,200069250,"10",44,France mét.
+737228,2022,BTH,Blé tendre d’hiver,Blé tendre,8.69,"10142",Estissac,200069250,"10",44,France mét.
+737407,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.05,"10149",Feuges,200069250,"10",44,France mét.
+704433,2022,LUD,Luzerne déshydratée,Fourrage,14.97,"10230",Mergey,200069250,"10",44,France mét.
+704550,2022,BTH,Blé tendre d’hiver,Blé tendre,6.04,"10352",Sainte-Maure,200069250,"10",44,France mét.
+704668,2022,LUD,Luzerne déshydratée,Fourrage,5.38,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+737422,2022,PTR,Autre prairie temporaire de 5 ans ou moins,Prairies temporaires,0.55,"10100",Clérey,200069250,"10",44,France mét.
+737423,2022,BTH,Blé tendre d’hiver,Blé tendre,2.34,"10100",Clérey,200069250,"10",44,France mét.
+760430,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.29,"10340",Saint-Germain,200069250,"10",44,France mét.
+766991,2022,PRL,Prairie en rotation longue (6 ans ou plus),Prairies permanentes,1.41,"10149",Feuges,200069250,"10",44,France mét.
+704988,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.04,"10053",Bouranton,200069250,"10",44,France mét.
+705070,2022,LUZ,Autre luzerne,Fourrage,0.47,"10352",Sainte-Maure,200069250,"10",44,France mét.
+705071,2022,ORP,Orge de printemps,Orge,0.10,"10352",Sainte-Maure,200069250,"10",44,France mét.
+705298,2022,BTP,Blé tendre de printemps,Blé tendre,5.20,"10149",Feuges,200069250,"10",44,France mét.
+728372,2022,LUZ,Autre luzerne,Fourrage,1.36,"10104",Cormost,200069250,"10",44,France mét.
+728380,2022,LUZ,Autre luzerne,Fourrage,0.50,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+728384,2022,BTP,Blé tendre de printemps,Blé tendre,0.40,"10391",Vailly,200069250,"10",44,France mét.
+728458,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,3.47,"10204",Longeville-sur-Mogne,200069250,"10",44,France mét.
+728466,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.04,"10340",Saint-Germain,200069250,"10",44,France mét.
+728659,2022,CAR,Carotte,Légumes ou fleurs,10.51,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+728660,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),4.88,"10349",Saint-Lyé,200069250,"10",44,France mét.
+728853,2022,TTH,Triticale d’hiver,Autres céréales,39.23,"10281",Le Pavillon-Sainte-Julie,200069250,"10",44,France mét.
+728869,2022,ORH,Orge d'hiver,Orge,8.69,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+729041,2022,BTH,Blé tendre d’hiver,Blé tendre,3.87,"10375",Thennelières,200069250,"10",44,France mét.
+728914,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.09,"10104",Cormost,200069250,"10",44,France mét.
+728997,2022,CHV,Chanvre,Plantes à fibres,16.33,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+752307,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,2.01,"10100",Clérey,200069250,"10",44,France mét.
+752510,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.47,"10100",Clérey,200069250,"10",44,France mét.
+725074,2022,BTH,Blé tendre d’hiver,Blé tendre,2.72,"10375",Thennelières,200069250,"10",44,France mét.
+735660,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,3.31,"10142",Estissac,200069250,"10",44,France mét.
+735764,2022,TTP,Triticale de printemps,Autres céréales,4.80,"10142",Estissac,200069250,"10",44,France mét.
+735791,2022,BTH,Blé tendre d’hiver,Blé tendre,12.76,"10240",Messon,200069250,"10",44,France mét.
+705299,2022,BTH,Blé tendre d’hiver,Blé tendre,4.04,"10149",Feuges,200069250,"10",44,France mét.
+705325,2022,BTH,Blé tendre d’hiver,Blé tendre,2.21,"10100",Clérey,200069250,"10",44,France mét.
+760558,2022,ORP,Orge de printemps,Orge,0.49,"10352",Sainte-Maure,200069250,"10",44,France mét.
+760657,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,4.37,"10179",Jeugny,200069250,"10",44,France mét.
+760682,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.37,"10104",Cormost,200069250,"10",44,France mét.
+760752,2022,LUZ,Autre luzerne,Fourrage,2.20,"10352",Sainte-Maure,200069250,"10",44,France mét.
+760875,2022,CHV,Chanvre,Plantes à fibres,0.75,"10352",Sainte-Maure,200069250,"10",44,France mét.
+760979,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.56,"10229",Maupas,200069250,"10",44,France mét.
+761003,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.08,"10053",Bouranton,200069250,"10",44,France mét.
+761180,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.24,"10229",Maupas,200069250,"10",44,France mét.
+761191,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+705506,2022,BTH,Blé tendre d’hiver,Blé tendre,13.85,"10149",Feuges,200069250,"10",44,France mét.
+705529,2022,LUZ,Autre luzerne,Fourrage,1.03,"10100",Clérey,200069250,"10",44,France mét.
+705739,2022,SNE,Surface agricole temporairement non exploitée,Divers,0.02,"10015",Aubeterre,200069250,"10",44,France mét.
+705737,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.19,"10391",Vailly,200069250,"10",44,France mét.
+705738,2022,AVP,Avoine de printemps,Autres céréales,12.32,"10149",Feuges,200069250,"10",44,France mét.
+705848,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.14,"10391",Vailly,200069250,"10",44,France mét.
+761193,2022,SNE,Surface agricole temporairement non exploitée,Divers,0.03,"10149",Feuges,200069250,"10",44,France mét.
+761194,2022,DTY,Dactyle de 5 ans ou moins,Fourrage,11.53,"10149",Feuges,200069250,"10",44,France mét.
+761305,2022,BTH,Blé tendre d’hiver,Blé tendre,2.49,"10352",Sainte-Maure,200069250,"10",44,France mét.
+761306,2022,BTH,Blé tendre d’hiver,Blé tendre,1.51,"10352",Sainte-Maure,200069250,"10",44,France mét.
+761410,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.11,"10191",Lavau,200069250,"10",44,France mét.
+761411,2022,BRH,Bourrache de 5 ans ou moins,Autres cultures industrielles,7.08,"10149",Feuges,200069250,"10",44,France mét.
+761532,2022,BTP,Blé tendre de printemps,Blé tendre,10.06,"10149",Feuges,200069250,"10",44,France mét.
+761739,2022,PPA,"Autre plante à parfum, aromatique et médicinale annuelle",Autres cultures industrielles,0.27,"10149",Feuges,200069250,"10",44,France mét.
+761740,2022,VAL,Valériane,Autres cultures industrielles,0.40,"10149",Feuges,200069250,"10",44,France mét.
+761742,2022,AVP,Avoine de printemps,Autres céréales,7.99,"10015",Aubeterre,200069250,"10",44,France mét.
+761865,2022,BTP,Blé tendre de printemps,Blé tendre,6.51,"10391",Vailly,200069250,"10",44,France mét.
+745514,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.44,"10066",Bucey-en-Othe,200069250,"10",44,France mét.
+745554,2022,ORH,Orge d'hiver,Orge,1.56,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+745650,2022,PTC,Pomme de terre de consommation,Légumes ou fleurs,10.17,"10349",Saint-Lyé,200069250,"10",44,France mét.
+740909,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,16.23,"10240",Messon,200069250,"10",44,France mét.
+740947,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,3.03,"10349",Saint-Lyé,200069250,"10",44,France mét.
+741240,2022,SGH,Seigle d’hiver,Autres céréales,18.23,"10282",Payns,200069250,"10",44,France mét.
+741754,2022,SRS,Sarrasin,Autres céréales,13.72,"10281",Le Pavillon-Sainte-Julie,200069250,"10",44,France mét.
+741981,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,11.15,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+769058,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,5.89,"10362",Sainte-Savine,200069250,"10",44,France mét.
+769098,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.77,"10142",Estissac,200069250,"10",44,France mét.
+747227,2022,TRN,Tournesol,Tournesol,8.98,"10100",Clérey,200069250,"10",44,France mét.
+737549,2022,ORP,Orge de printemps,Orge,4.67,"10100",Clérey,200069250,"10",44,France mét.
+737626,2022,CHV,Chanvre,Plantes à fibres,3.74,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+737631,2022,LUD,Luzerne déshydratée,Fourrage,7.07,"10149",Feuges,200069250,"10",44,France mét.
+737758,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.15,"10100",Clérey,200069250,"10",44,France mét.
+737834,2022,CHV,Chanvre,Plantes à fibres,1.59,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+737836,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.08,"10391",Vailly,200069250,"10",44,France mét.
+737839,2022,BTP,Blé tendre de printemps,Blé tendre,0.91,"10391",Vailly,200069250,"10",44,France mét.
+737841,2022,LUD,Luzerne déshydratée,Fourrage,5.85,"10149",Feuges,200069250,"10",44,France mét.
+737919,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.62,"10340",Saint-Germain,200069250,"10",44,France mét.
+753334,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.15,"10406",Verrières,200069250,"10",44,France mét.
+753339,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.11,"10053",Bouranton,200069250,"10",44,France mét.
+747390,2022,BTP,Blé tendre de printemps,Blé tendre,2.77,"10391",Vailly,200069250,"10",44,France mét.
+747391,2022,BTP,Blé tendre de printemps,Blé tendre,0.66,"10391",Vailly,200069250,"10",44,France mét.
+747422,2022,SNE,Surface agricole temporairement non exploitée,Divers,0.03,"10100",Clérey,200069250,"10",44,France mét.
+747519,2022,FNO,Fenouil,Autres cultures industrielles,9.29,"10149",Feuges,200069250,"10",44,France mét.
+738046,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,7.93,"10015",Aubeterre,200069250,"10",44,France mét.
+738078,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.01,"10162",Fresnoy-le-Château,200069250,"10",44,France mét.
+738381,2022,PTR,Autre prairie temporaire de 5 ans ou moins,Prairies temporaires,1.87,"10363",Saint-Thibault,200069250,"10",44,France mét.
+738465,2022,CHV,Chanvre,Plantes à fibres,0.56,"10352",Sainte-Maure,200069250,"10",44,France mét.
+738467,2022,DTY,Dactyle de 5 ans ou moins,Fourrage,14.88,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+730950,2022,BTP,Blé tendre de printemps,Blé tendre,9.81,"10281",Le Pavillon-Sainte-Julie,200069250,"10",44,France mét.
+745778,2022,LUZ,Autre luzerne,Fourrage,2.60,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+731259,2022,LUD,Luzerne déshydratée,Fourrage,11.81,"10240",Messon,200069250,"10",44,France mét.
+746165,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,8.55,"10037",Bercenay-en-Othe,241000447,"10",44,France mét.
+746167,2022,TRE,Autre trèfle,Fourrage,1.83,"10240",Messon,200069250,"10",44,France mét.
+746369,2022,BTH,Blé tendre d’hiver,Blé tendre,7.32,"10240",Messon,200069250,"10",44,France mét.
+764322,2022,TRE,Autre trèfle,Fourrage,3.18,"10037",Bercenay-en-Othe,241000447,"10",44,France mét.
+753650,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.74,"10100",Clérey,200069250,"10",44,France mét.
+753652,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.21,"10100",Clérey,200069250,"10",44,France mét.
+753774,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,6.99,"10100",Clérey,200069250,"10",44,France mét.
+742327,2022,CHV,Chanvre,Plantes à fibres,12.46,"10352",Sainte-Maure,200069250,"10",44,France mét.
+742328,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,14.97,"10149",Feuges,200069250,"10",44,France mét.
+742329,2022,BTP,Blé tendre de printemps,Blé tendre,12.89,"10149",Feuges,200069250,"10",44,France mét.
+742429,2022,BTP,Blé tendre de printemps,Blé tendre,0.51,"10191",Lavau,200069250,"10",44,France mét.
+742430,2022,BTP,Blé tendre de printemps,Blé tendre,2.76,"10191",Lavau,200069250,"10",44,France mét.
+742431,2022,CHV,Chanvre,Plantes à fibres,2.58,"10352",Sainte-Maure,200069250,"10",44,France mét.
+742433,2022,BTP,Blé tendre de printemps,Blé tendre,0.39,"10352",Sainte-Maure,200069250,"10",44,France mét.
+747906,2022,CHV,Chanvre,Plantes à fibres,2.08,"10352",Sainte-Maure,200069250,"10",44,France mét.
+747909,2022,CUM,Cumin,Autres cultures industrielles,1.14,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+748015,2022,CHV,Chanvre,Plantes à fibres,1.45,"10352",Sainte-Maure,200069250,"10",44,France mét.
+748229,2022,MLG,Mélange de légumineuses prépondérantes au semis et de graminées fourragères de 5 ans ou moins,Fourrage,1.98,"10229",Maupas,200069250,"10",44,France mét.
+748244,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.04,"10352",Sainte-Maure,200069250,"10",44,France mét.
+748441,2022,BTP,Blé tendre de printemps,Blé tendre,0.24,"10352",Sainte-Maure,200069250,"10",44,France mét.
+748442,2022,SAD,Sainfoin déshydraté,Fourrage,1.29,"10352",Sainte-Maure,200069250,"10",44,France mét.
+748445,2022,ORP,Orge de printemps,Orge,0.48,"10391",Vailly,200069250,"10",44,France mét.
+748447,2022,PTC,Pomme de terre de consommation,Légumes ou fleurs,3.47,"10015",Aubeterre,200069250,"10",44,France mét.
+748448,2022,CHV,Chanvre,Plantes à fibres,15.08,"10015",Aubeterre,200069250,"10",44,France mét.
+748559,2022,ORP,Orge de printemps,Orge,0.57,"10352",Sainte-Maure,200069250,"10",44,France mét.
+748561,2022,ANE,Aneth,Autres cultures industrielles,1.13,"10149",Feuges,200069250,"10",44,France mét.
+748562,2022,LUD,Luzerne déshydratée,Fourrage,2.55,"10149",Feuges,200069250,"10",44,France mét.
+742434,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.04,"10352",Sainte-Maure,200069250,"10",44,France mét.
+742436,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+773637,2022,TRN,Tournesol,Tournesol,1.49,"10282",Payns,200069250,"10",44,France mét.
+773839,2022,TRN,Tournesol,Tournesol,5.30,"10281",Le Pavillon-Sainte-Julie,200069250,"10",44,France mét.
+742562,2022,CHV,Chanvre,Plantes à fibres,3.23,"10352",Sainte-Maure,200069250,"10",44,France mét.
+742641,2022,ORP,Orge de printemps,Orge,1.13,"10391",Vailly,200069250,"10",44,France mét.
+748668,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,2.85,"10402",La Vendue-Mignot,200069250,"10",44,France mét.
+769459,2022,OIG,Oignon / Échalote,Légumes ou fleurs,12.60,"10349",Saint-Lyé,200069250,"10",44,France mét.
+769676,2022,CAR,Carotte,Légumes ou fleurs,7.46,"10349",Saint-Lyé,200069250,"10",44,France mét.
+770199,2022,TRN,Tournesol,Tournesol,3.20,"10349",Saint-Lyé,200069250,"10",44,France mét.
+770278,2022,J6S,Jachère de 6 ans ou plus déclarée comme Surface d’intérêt écologique,Gel (surfaces gelées sans production),0.50,"10240",Messon,200069250,"10",44,France mét.
+770279,2022,BTH,Blé tendre d’hiver,Blé tendre,3.47,"10240",Messon,200069250,"10",44,France mét.
+742853,2022,LUD,Luzerne déshydratée,Fourrage,3.36,"10352",Sainte-Maure,200069250,"10",44,France mét.
+773996,2022,VRG,Verger,Vergers,2.89,"10352",Sainte-Maure,200069250,"10",44,France mét.
+774112,2022,CHV,Chanvre,Plantes à fibres,1.07,"10352",Sainte-Maure,200069250,"10",44,France mét.
+774262,2022,TRN,Tournesol,Tournesol,17.44,"10211",Macey,200069250,"10",44,France mét.
+774458,2022,SRS,Sarrasin,Autres céréales,5.46,"10308",Prunay-Belleville,241000488,"10",44,France mét.
+742854,2022,BTP,Blé tendre de printemps,Blé tendre,3.98,"10391",Vailly,200069250,"10",44,France mét.
+742857,2022,ORP,Orge de printemps,Orge,5.16,"10149",Feuges,200069250,"10",44,France mét.
+738543,2022,LUD,Luzerne déshydratée,Fourrage,5.00,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+738770,2022,CHV,Chanvre,Plantes à fibres,1.96,"10352",Sainte-Maure,200069250,"10",44,France mét.
+738771,2022,TRN,Tournesol,Tournesol,5.39,"10191",Lavau,200069250,"10",44,France mét.
+738774,2022,SAD,Sainfoin déshydraté,Fourrage,2.14,"10352",Sainte-Maure,200069250,"10",44,France mét.
+738775,2022,LUD,Luzerne déshydratée,Fourrage,8.03,"10149",Feuges,200069250,"10",44,France mét.
+738801,2022,BTH,Blé tendre d’hiver,Blé tendre,1.79,"10053",Bouranton,200069250,"10",44,France mét.
+738901,2022,ORP,Orge de printemps,Orge,0.67,"10352",Sainte-Maure,200069250,"10",44,France mét.
+738900,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.05,"10352",Sainte-Maure,200069250,"10",44,France mét.
+738902,2022,ORP,Orge de printemps,Orge,1.82,"10352",Sainte-Maure,200069250,"10",44,France mét.
+738903,2022,LUD,Luzerne déshydratée,Fourrage,4.78,"10352",Sainte-Maure,200069250,"10",44,France mét.
+770450,2022,CHV,Chanvre,Plantes à fibres,1.31,"10352",Sainte-Maure,200069250,"10",44,France mét.
+770452,2022,BTP,Blé tendre de printemps,Blé tendre,1.17,"10352",Sainte-Maure,200069250,"10",44,France mét.
+770454,2022,LUD,Luzerne déshydratée,Fourrage,14.32,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+770567,2022,LUD,Luzerne déshydratée,Fourrage,6.86,"10352",Sainte-Maure,200069250,"10",44,France mét.
+770647,2022,BTP,Blé tendre de printemps,Blé tendre,0.87,"10352",Sainte-Maure,200069250,"10",44,France mét.
+770649,2022,BTP,Blé tendre de printemps,Blé tendre,0.71,"10352",Sainte-Maure,200069250,"10",44,France mét.
+770674,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,3.46,"10256",Montsuzain,200069250,"10",44,France mét.
+755533,2022,BTH,Blé tendre d’hiver,Blé tendre,1.65,"10375",Thennelières,200069250,"10",44,France mét.
+755610,2022,LUD,Luzerne déshydratée,Fourrage,0.59,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+755627,2022,BOP,Bois pâturé,Estives et landes,1.14,"10229",Maupas,200069250,"10",44,France mét.
+755719,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+755758,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10053",Bouranton,200069250,"10",44,France mét.
+755827,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,2.33,"10229",Maupas,200069250,"10",44,France mét.
+755840,2022,BTP,Blé tendre de printemps,Blé tendre,1.59,"10352",Sainte-Maure,200069250,"10",44,France mét.
+755872,2022,SNE,Surface agricole temporairement non exploitée,Divers,0.21,"10240",Messon,200069250,"10",44,France mét.
+755873,2022,CHV,Chanvre,Plantes à fibres,2.33,"10240",Messon,200069250,"10",44,France mét.
+755910,2022,TTH,Triticale d’hiver,Autres céréales,12.43,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+755925,2022,SAD,Sainfoin déshydraté,Fourrage,6.45,"10352",Sainte-Maure,200069250,"10",44,France mét.
+755927,2022,BTH,Blé tendre d’hiver,Blé tendre,3.55,"10352",Sainte-Maure,200069250,"10",44,France mét.
+756043,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.15,"10352",Sainte-Maure,200069250,"10",44,France mét.
+756045,2022,ORP,Orge de printemps,Orge,4.27,"10352",Sainte-Maure,200069250,"10",44,France mét.
+756046,2022,SAD,Sainfoin déshydraté,Fourrage,3.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+756049,2022,ORP,Orge de printemps,Orge,4.84,"10352",Sainte-Maure,200069250,"10",44,France mét.
+764887,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.09,"10142",Estissac,200069250,"10",44,France mét.
+764992,2022,BTP,Blé tendre de printemps,Blé tendre,5.97,"10142",Estissac,200069250,"10",44,France mét.
+748797,2022,ORP,Orge de printemps,Orge,1.62,"10100",Clérey,200069250,"10",44,France mét.
+748881,2022,BTP,Blé tendre de printemps,Blé tendre,3.20,"10149",Feuges,200069250,"10",44,France mét.
+748883,2022,THY,Thym,Autres cultures industrielles,4.18,"10149",Feuges,200069250,"10",44,France mét.
+748885,2022,BTP,Blé tendre de printemps,Blé tendre,11.70,"10149",Feuges,200069250,"10",44,France mét.
+748886,2022,CMB,Courge musquée / Butternut,Légumes ou fleurs,3.44,"10015",Aubeterre,200069250,"10",44,France mét.
+742975,2022,CHV,Chanvre,Plantes à fibres,3.45,"10149",Feuges,200069250,"10",44,France mét.
+742976,2022,CHV,Chanvre,Plantes à fibres,7.17,"10015",Aubeterre,200069250,"10",44,France mét.
+742992,2022,ORP,Orge de printemps,Orge,7.47,"10100",Clérey,200069250,"10",44,France mét.
+743167,2022,LUZ,Autre luzerne,Fourrage,1.73,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+743189,2022,BTP,Blé tendre de printemps,Blé tendre,7.37,"10391",Vailly,200069250,"10",44,France mét.
+743191,2022,BTP,Blé tendre de printemps,Blé tendre,1.01,"10015",Aubeterre,200069250,"10",44,France mét.
+743300,2022,LUZ,Autre luzerne,Fourrage,5.76,"10104",Cormost,200069250,"10",44,France mét.
+743302,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.53,"10402",La Vendue-Mignot,200069250,"10",44,France mét.
+743393,2022,LUZ,Autre luzerne,Fourrage,0.54,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+743498,2022,TRN,Tournesol,Tournesol,0.93,"10352",Sainte-Maure,200069250,"10",44,France mét.
+743598,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.56,"10229",Maupas,200069250,"10",44,France mét.
+770760,2022,TRN,Tournesol,Tournesol,7.69,"10191",Lavau,200069250,"10",44,France mét.
+770761,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,3.13,"10352",Sainte-Maure,200069250,"10",44,France mét.
+770882,2022,LUD,Luzerne déshydratée,Fourrage,11.93,"10149",Feuges,200069250,"10",44,France mét.
+770883,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,10.26,"10149",Feuges,200069250,"10",44,France mét.
+771080,2022,FET,Fétuque de 5 ans ou moins,Fourrage,12.78,"10149",Feuges,200069250,"10",44,France mét.
+771117,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,3.22,"10100",Clérey,200069250,"10",44,France mét.
+771118,2022,PTR,Autre prairie temporaire de 5 ans ou moins,Prairies temporaires,0.28,"10100",Clérey,200069250,"10",44,France mét.
+771288,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,5.54,"10015",Aubeterre,200069250,"10",44,France mét.
+771396,2022,LUZ,Autre luzerne,Fourrage,8.31,"10104",Cormost,200069250,"10",44,France mét.
+771407,2022,BTP,Blé tendre de printemps,Blé tendre,3.13,"10391",Vailly,200069250,"10",44,France mét.
+771589,2022,LUZ,Autre luzerne,Fourrage,1.52,"10352",Sainte-Maure,200069250,"10",44,France mét.
+775387,2022,TTH,Triticale d’hiver,Autres céréales,11.89,"10391",Vailly,200069250,"10",44,France mét.
+765093,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,2.40,"10142",Estissac,200069250,"10",44,France mét.
+765497,2022,SNE,Surface agricole temporairement non exploitée,Divers,0.08,"10149",Feuges,200069250,"10",44,France mét.
+765498,2022,J6P,Jachère de 6 ans ou plus,Gel (surfaces gelées sans production),0.07,"10149",Feuges,200069250,"10",44,France mét.
+765499,2022,J6P,Jachère de 6 ans ou plus,Gel (surfaces gelées sans production),0.13,"10149",Feuges,200069250,"10",44,France mét.
+765500,2022,ANG,Angélique,Autres cultures industrielles,0.77,"10149",Feuges,200069250,"10",44,France mét.
+765503,2022,AVP,Avoine de printemps,Autres céréales,3.90,"10015",Aubeterre,200069250,"10",44,France mét.
+765506,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,4.83,"10256",Montsuzain,200069250,"10",44,France mét.
+765714,2022,BTP,Blé tendre de printemps,Blé tendre,4.58,"10391",Vailly,200069250,"10",44,France mét.
+775902,2022,LUD,Luzerne déshydratée,Fourrage,2.29,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+776008,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.85,"10406",Verrières,200069250,"10",44,France mét.
+758875,2022,LUD,Luzerne déshydratée,Fourrage,20.57,"10414",Villeloup,200069250,"10",44,France mét.
+776100,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.04,"10352",Sainte-Maure,200069250,"10",44,France mét.
+776101,2022,BTP,Blé tendre de printemps,Blé tendre,0.97,"10352",Sainte-Maure,200069250,"10",44,France mét.
+776102,2022,BTP,Blé tendre de printemps,Blé tendre,4.56,"10191",Lavau,200069250,"10",44,France mét.
+776103,2022,CHV,Chanvre,Plantes à fibres,1.82,"10352",Sainte-Maure,200069250,"10",44,France mét.
+776104,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.06,"10352",Sainte-Maure,200069250,"10",44,France mét.
+776105,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.04,"10352",Sainte-Maure,200069250,"10",44,France mét.
+776121,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.11,"10053",Bouranton,200069250,"10",44,France mét.
+756122,2022,SNE,Surface agricole temporairement non exploitée,Divers,0.06,"10030",Barberey-Saint-Sulpice,200069250,"10",44,France mét.
+756160,2022,ORP,Orge de printemps,Orge,0.41,"10352",Sainte-Maure,200069250,"10",44,France mét.
+756170,2022,BTH,Blé tendre d’hiver,Blé tendre,3.87,"10142",Estissac,200069250,"10",44,France mét.
+756228,2022,ORP,Orge de printemps,Orge,7.69,"10362",Sainte-Savine,200069250,"10",44,France mét.
+756474,2022,J6P,Jachère de 6 ans ou plus,Gel (surfaces gelées sans production),0.15,"10149",Feuges,200069250,"10",44,France mét.
+756553,2022,BTH,Blé tendre d’hiver,Blé tendre,6.80,"10212",Machy,200069250,"10",44,France mét.
+756593,2022,LUZ,Autre luzerne,Fourrage,0.35,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+756594,2022,CHV,Chanvre,Plantes à fibres,2.51,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+756707,2022,BTH,Blé tendre d’hiver,Blé tendre,5.82,"10104",Cormost,200069250,"10",44,France mét.
+756715,2022,CHV,Chanvre,Plantes à fibres,13.61,"10391",Vailly,200069250,"10",44,France mét.
+756751,2022,SGH,Seigle d’hiver,Autres céréales,14.87,"10349",Saint-Lyé,200069250,"10",44,France mét.
+756867,2022,BTN,Betterave non fourragère / Bette,Autres cultures industrielles,7.46,"10349",Saint-Lyé,200069250,"10",44,France mét.
+757126,2022,FNO,Fenouil,Autres cultures industrielles,10.78,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+771730,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,0.75,"10104",Cormost,200069250,"10",44,France mét.
+771929,2022,PPH,Prairie permanente - herbe prédominante (ressources fourragères ligneuses absentes ou peu présentes),Prairies permanentes,1.70,"10363",Saint-Thibault,200069250,"10",44,France mét.
+772005,2022,LEC,Lentille cultivée (non fourragère),Légumineuses à grains,1.47,"10352",Sainte-Maure,200069250,"10",44,France mét.
+772006,2022,LUD,Luzerne déshydratée,Fourrage,4.67,"10352",Sainte-Maure,200069250,"10",44,France mét.
+772008,2022,FNO,Fenouil,Autres cultures industrielles,0.61,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+772010,2022,VES,Autre vesce,Fourrage,10.79,"10230",Mergey,200069250,"10",44,France mét.
+765839,2022,AVP,Avoine de printemps,Autres céréales,13.56,"10391",Vailly,200069250,"10",44,France mét.
+766136,2022,VRG,Verger,Vergers,2.59,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766200,2022,ORP,Orge de printemps,Orge,3.29,"10349",Saint-Lyé,200069250,"10",44,France mét.
+766337,2022,CHV,Chanvre,Plantes à fibres,0.47,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766345,2022,FNO,Fenouil,Autres cultures industrielles,4.56,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+766346,2022,J6P,Jachère de 6 ans ou plus,Gel (surfaces gelées sans production),0.48,"10336",Saint-Benoît-sur-Seine,200069250,"10",44,France mét.
+766460,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.01,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766465,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.07,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766498,2022,PTR,Autre prairie temporaire de 5 ans ou moins,Prairies temporaires,4.81,"10209",Lusigny-sur-Barse,200069250,"10",44,France mét.
+766659,2022,BTP,Blé tendre de printemps,Blé tendre,0.36,"10191",Lavau,200069250,"10",44,France mét.
+766660,2022,BTP,Blé tendre de printemps,Blé tendre,2.28,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766662,2022,PPR,Pois de printemps semé avant le 31/05,Protéagineux,1.90,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766663,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.02,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766664,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.03,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766665,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.06,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766668,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.05,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766712,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.05,"10053",Bouranton,200069250,"10",44,France mét.
+766790,2022,MLS,Mélange de légumineuses non fourragères prépondérantes et de céréales et/ou d'oléagineux,Protéagineux,7.52,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766791,2022,BTP,Blé tendre de printemps,Blé tendre,0.34,"10352",Sainte-Maure,200069250,"10",44,France mét.
+766794,2022,BTP,Blé tendre de printemps,Blé tendre,11.47,"10149",Feuges,200069250,"10",44,France mét.
+766795,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,1.00,"10015",Aubeterre,200069250,"10",44,France mét.
+776219,2022,LUZ,Autre luzerne,Fourrage,0.72,"10100",Clérey,200069250,"10",44,France mét.
+776408,2022,J5M,Jachère de 5 ans ou moins,Gel (surfaces gelées sans production),0.20,"10149",Feuges,200069250,"10",44,France mét.
+776516,2022,TRE,Autre trèfle,Fourrage,3.42,"10149",Feuges,200069250,"10",44,France mét.
+776645,2022,FVL,Féverole semée avant le 31/05,Protéagineux,5.33,"10100",Clérey,200069250,"10",44,France mét.
+776720,2022,CAR,Carotte,Légumes ou fleurs,2.76,"10015",Aubeterre,200069250,"10",44,France mét.
+776721,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.29,"10015",Aubeterre,200069250,"10",44,France mét.
+757966,2022,FLA,Autre légume ou fruit annuel,Légumes ou fleurs,0.26,"10100",Clérey,200069250,"10",44,France mét.
+758081,2022,FVL,Féverole semée avant le 31/05,Protéagineux,14.79,"10100",Clérey,200069250,"10",44,France mét.
+776843,2022,CHV,Chanvre,Plantes à fibres,1.07,"10115",Creney-près-Troyes,200069250,"10",44,France mét.
+776845,2022,CHV,Chanvre,Plantes à fibres,2.63,"10115",Creney-près-Troyes,200069250,"10",44,France mét.

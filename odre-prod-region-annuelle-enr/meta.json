@@ -1,0 +1,33 @@
+{
+  "source": "odre",
+  "dataset_id": "odre:prod-region-annuelle-enr",
+  "title": "Production régionale annuelle des énergies renouvelables",
+  "page": "https://odre.opendatasoft.com/explore/dataset/prod-region-annuelle-enr/",
+  "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+  "description": "Ce jeu de données présente les productions régionales annuelles d'énergie renouvelable en France (GWh) pour l'électricité depuis 2008 et depuis 2015 pour le gaz. Pour le biométhane, il s'agit des quantités injectées dans les réseaux de gaz (réseaux de distribution et de transport) en France comptabilisée aux points d'interfaces transport/distribution puis répartie entre les régions avec des clés de répartition adéquates. Les injections sont donc affectées par ces clés de répartition et non associées exactement à celles de chaque site. Selon l'arrêté du 8 novembre 2007 pris en application de l'article 2 du décret n° 2006-1118 du 5 septembre 2006 relatif aux garanties d'origine de l'électricité produite à partir de sources d'énergie renouvelables ou par cogénération » , la partie renouvelable est calculée comme suit : Hydraulique : On soustrait 70 % de la consommation liée au pompage. Bioénergies : La production des usines d'incinération d'ordures ménagères est comptabilisée à 50%. Les autres combustibles sont comptabilisés à 100 % Eolien et solaire : La production est comptabilisée à 100 %. Suite à un recalcul de l'autoconsommation photovoltaïque, la production photovoltaïque sur les années 2022 à 2024 a augmenté. ·",
+  "resource_title": "Production régionale annuelle des énergies renouvelables",
+  "resource_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/prod-region-annuelle-enr/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-02-25T13:02:30+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "usine",
+  "query": "usine",
+  "news": [
+    {
+      "title": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,32 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "62052e21142c650419d4733f",
+  "title": "SINOE ® - Nomenclature Acteurs",
+  "page": "https://www.data.gouv.fr/datasets/sinoe-r-nomenclature-acteurs",
+  "organization": "ADEME",
+  "description": "Ce jeu de données représente la nomenclature de la typologie d'Acteurs de SINOE.\nUn acteur peut être une structure intercommunale, une collectivité territoriale, une administration, une fédération professionnelle, une entreprise de gestion des déchets.\n",
+  "resource_title": "Fichier csv",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/sinoe-(r)-nomenclature-acteurs/raw",
+  "last_modified": "2026-12-06T08:01:00+00:00",
+  "license": "lov2",
+  "origin": "actu",
+  "label": "acteur",
+  "query": "acteur",
+  "news": [
+    {
+      "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+      "link": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ]
+}

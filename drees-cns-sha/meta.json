@@ -1,0 +1,33 @@
+{
+  "source": "drees",
+  "dataset_id": "drees:cns_sha",
+  "title": "Les comptes de la santé - Système international des comptes de la santé",
+  "page": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_sha/",
+  "organization": "DREES",
+  "description": "Ce jeu de données est issu de l'édition 2026 du panorama des dépenses de santé présentant les résultats des comptes de la santé. Les comptes de la santé retracent et analysent de façon détaillée les dépenses courantes de santé au sens international (DCSi) en France et les financements correspondants, qu’ils relèvent de l’Assurance maladie, de l’État, des collectivités locales, des organismes complémentaires, des entreprises ou directement des ménages. Élaborés par la Drees, les comptes de la santé constituent l’un des comptes thématiques des comptes nationaux de l’Insee, dont ils adoptent la méthodologie. Ils servent également de base à l’élaboration des comptes de la santé présentés dans les instances internationales (système SHA de l’OCDE, d’Eurostat et de l’OMS) et permettent ainsi d’établir des comparaisons internationales sur des bases fiables et harmonisées. Ce jeu de données décline la DCSi selon les trois axes du système international des Comptes de la santé 2011 ( System of health accounts 2011 ) développé par l'OCDE, Eurostat et l'OMS : • la fonction (ICHA-HC), qui décrit les soins et biens médicaux consommés directement par la population (individuellement ou collectivement) selon leur objectif de soin ; • le fournisseur (ICHA-HP), qui décrit l'ensemble des acteurs/organisations fournissant des soins et biens médicaux ; • le financeur (ICHA-HF), qui décrit l'ensemble des acteurs/régimes impliqués dans le financement du système de santé. Il constitue un jeu de donnée",
+  "resource_title": "Les comptes de la santé - Système international des comptes de la santé",
+  "resource_url": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/cns_sha/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-01T17:22:36.677000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "acteur",
+  "query": "acteur",
+  "news": [
+    {
+      "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+      "link": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

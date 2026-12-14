@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "5e725417e06233005b060dfd",
+  "title": "Activités de Sport Santé mises en place par la Ville d'Antibes",
+  "page": "https://www.data.gouv.fr/datasets/activites-de-sport-sante-mises-en-place-par-la-ville-dantibes",
+  "organization": "Ville d'Antibes",
+  "description": "Depuis décembre 2016, le médecin traitant a la possibilité de prescrire une Activité Physique Adaptée (APA) pour les patients atteints de maladies de longue durée : cancer, AVC invalidant, insuffisance cardiaque, maladie coronaire, diabète, maladie de Parkinson, insuffisance respiratoire, etc.\nCe dispositif dit de Sport Santé a pour objectifs d'améliorer l’état de santé des personnes atteintes d’une affection de longue durée par la pratique d’une activité physique adaptée, régulière, sécurisante et progressive sur recommandation du médecin traitant.\nLa Ville d'Antibes s'y engage, aux cotés du centre hospitalier d'Antibes et de partenaires, au travers :\n\n* d'un Suivi médical ;\n\n* d'un Carnet de liaison pour suivre l’évolution ;\n\n* d'un Programme d’activité physique individualisé ;\n\n* d' Entretiens réguliers avec un éducateur sportif et/ou un professionnel de santé ;\n\n* de Bilans périodiques pour ajuster au mieux le programme.\n  Le présent jeu liste les différentes activités proposées par la Ville dans le cadre du Pass Formsanté d'une part, de l'Ecole municipale Handisport d'autre part.\n\n  Pour la réutilisation du présent jeu de données, dont les conditions (licence ouverte / open licence 2.0) sont très souples, il est en revanche obligatoire de mentionner la paternité de l’information sous la forme suivante : « Source : Ville d’Antibes, disponible sur data.gouv.fr, mise à jour du \\[indiquer la dernière date de mise à jour] ». Merci.\n",
+  "resource_title": "antibes-sport-sante.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/activites-de-sport-sante-mises-en-place-par-la-ville-dantibes/20260731-083927/antibes-sport-sante.csv",
+  "last_modified": "2026-07-31T08:39:27.777000+00:00",
+  "license": "lov2",
+  "origin": "theme",
+  "label": "Sport",
+  "query": "sport",
+  "news": []
+}

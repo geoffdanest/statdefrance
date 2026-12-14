@@ -1,0 +1,941 @@
+﻿MODELE_ACTIF;NOM_ACTIF;VECTEUR_ENERGETIQUE;ZONE;ANNEE;SCENARIO;CAPACITES_INSTALLEES_MW
+Chaudiere Bois;Chaudiere Bois;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;3.2
+Chaudiere Bois;Chaudiere Bois;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;3.2
+Chaudiere Gaz;Chaudiere Gaz 1;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;18.0
+Chaudiere Gaz;Chaudiere Gaz 2;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;15.5
+Chaudiere Mixte Gaz Fioul;Chaudiere Mixte;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;11.6
+Eolien;Eolien LUSIGNAN;Electricite;LUSIGNAN Lusignan;2013;2013;6.0
+Eolien;Eolien_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2030;S2_Volontariste;30.0
+Eolien;Eolien_ROUILLE Rouille;Electricite;ROUILLE Rouille;2030;S2_Volontariste;30.0
+Eolien;Eolien_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2021;S2_Volontariste;14.117647059
+Eolien;Eolien_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2026;S2_Volontariste;22.941176471
+Eolien;Eolien_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2030;S2_Volontariste;15.0
+Hydraulique;Petit Hydraulique;Electricite;CHAUVIGNY Pouzioux;2030;S2_Volontariste;1.2
+Panneau Photovoltaique;PV BEAUMONT;Electricite;BEAUMONT Beaumont;2013;2013;0.99717
+Panneau Photovoltaique;PV BERUGES;Electricite;BERUGES Beruges;2021;S2_Volontariste;0.0619
+Panneau Photovoltaique;PV BERUGES;Electricite;BERUGES Beruges;2026;S2_Volontariste;0.0619
+Panneau Photovoltaique;PV BERUGES;Electricite;BERUGES Beruges;2030;S2_Volontariste;0.0619
+Panneau Photovoltaique;PV BIGNOUX;Electricite;BIGNOUX Bignoux;2021;S2_Volontariste;0.03196
+Panneau Photovoltaique;PV BONNES;Electricite;BONNES Bonnes;2030;S2_Volontariste;0.13217
+Panneau Photovoltaique;PV CHASSENEUIL-DU-POITOU;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2013;2013;0.605355
+Panneau Photovoltaique;PV CHAUVIGNY;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2026;S2_Volontariste;0.99652
+Panneau Photovoltaique;PV CROUTELLE;Electricite;CROUTELLE Croutelle;2026;S2_Volontariste;0.01042
+Panneau Photovoltaique;PV CROUTELLE;Electricite;CROUTELLE Croutelle;2030;S2_Volontariste;0.01042
+Panneau Photovoltaique;PV FONTAINE-LE-COMTE;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2013;2013;0.24459
+Panneau Photovoltaique;PV JAUNAY-CLAN;Electricite;JAUNAY-CLAN Centre;2021;S2_Volontariste;0.51956
+Panneau Photovoltaique;PV JAUNAY-CLAN;Electricite;JAUNAY-CLAN Centre;2030;S2_Volontariste;0.51956
+Panneau Photovoltaique;PV LA-CHAPELLE-MOULIERE;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2030;S2_Volontariste;0.08066
+Panneau Photovoltaique;PV LAVOUX;Electricite;LAVOUX Lavoux;2021;S2_Volontariste;0.03866
+Panneau Photovoltaique;PV LIGUGE;Electricite;LIGUGE Liguge;2013;2013;0.46331
+Panneau Photovoltaique;PV LIGUGE;Electricite;LIGUGE Liguge;2021;S2_Volontariste;0.46331
+Panneau Photovoltaique;PV MARIGNY-BRIZAY;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2026;S2_Volontariste;0.09179
+Panneau Photovoltaique;PV MARIGNY-BRIZAY;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2030;S2_Volontariste;0.09179
+Panneau Photovoltaique;PV MIGNALOUX-BEAUVOIR;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2013;2013;0.75702
+Panneau Photovoltaique;PV MONTAMISE;Electricite;MONTAMISE Montamise;2013;2013;0.18282
+Panneau Photovoltaique;PV MONTAMISE;Electricite;MONTAMISE Montamise;2030;S2_Volontariste;0.18282
+Panneau Photovoltaique;PV POITIERS;Electricite;POITIERS Alienor d'Aquitaine;2021;S2_Volontariste;1.861664
+Panneau Photovoltaique;PV POITIERS;Electricite;POITIERS Alienor d'Aquitaine;2026;S2_Volontariste;1.861664
+Panneau Photovoltaique;PV POITIERS;Electricite;POITIERS Alienor d'Aquitaine;2030;S2_Volontariste;1.861664
+Panneau Photovoltaique;PV SAINT-CYR;Electricite;SAINT-CYR Saint-Cyr;2013;2013;0.14281
+Panneau Photovoltaique;PV SAINT-GEORGES-LES-BAILLARGEAUX;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2021;S2_Volontariste;0.22705
+Panneau Photovoltaique;PV SAINT-JULIEN-L'ARS;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2013;2013;0.07064
+Panneau Photovoltaique;PV SANXAY;Electricite;SANXAY Sanxay;2026;S2_Volontariste;0.41021
+Panneau Photovoltaique;PV SEVRES-ANXAUMONT;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2021;S2_Volontariste;0.22673
+Panneau Photovoltaique;PV VOUNEUIL-SOUS-BIARD;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2026;S2_Volontariste;0.32229
+Panneau Photovoltaique;PV VOUNEUIL-SOUS-BIARD;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2030;S2_Volontariste;0.32229
+Panneau Photovoltaique;PV_Ombrieres_BIARD Biard;Electricite;BIARD Biard;2026;S2_Volontariste;0.089402113
+Panneau Photovoltaique;PV_Ombrieres_BIARD Biard;Electricite;BIARD Biard;2030;S2_Volontariste;0.116910455
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2021;S2_Volontariste;1.948271372
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2021;S2_Volontariste;0.146762986
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2026;S2_Volontariste;0.238489853
+Panneau Photovoltaique;PV_Ombrieres_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2021;S2_Volontariste;0.220403447
+Panneau Photovoltaique;PV_Ombrieres_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2030;S2_Volontariste;0.468357325
+Panneau Photovoltaique;PV_Ombrieres_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2030;S2_Volontariste;0.142388746
+Panneau Photovoltaique;PV_Ombrieres_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2021;S2_Volontariste;0.057201193
+Panneau Photovoltaique;PV_Ombrieres_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2026;S2_Volontariste;0.092951939
+Panneau Photovoltaique;PV_Ombrieres_POITIERS La Republique;Electricite;POITIERS La Republique;2026;S2_Volontariste;0.382915319
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2030;S2_Volontariste;0.495317945
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2026;S2_Volontariste;0.571497929
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2030;S2_Volontariste;0.747343445
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Montmidi;Electricite;POITIERS Montmidi;2030;S2_Volontariste;0.183775869
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Touffenet;Electricite;POITIERS Touffenet;2026;S2_Volontariste;1.059133306
+Panneau Photovoltaique;PV_Ombrieres_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2021;S2_Volontariste;0.368065298
+Panneau Photovoltaique;PV_Ombrieres_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2021;S2_Volontariste;0.075345761
+Panneau Photovoltaique;PV_Ombrieres_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2030;S2_Volontariste;0.128826896
+Panneau Photovoltaique;PV_Parcs_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2026;S2_Volontariste;7.181731688
+Panneau Photovoltaique;PV_Parcs_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2021;S2_Volontariste;0.438708003
+Panneau Photovoltaique;PV_Parcs_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2030;S2_Volontariste;0.932254506
+Panneau Photovoltaique;PV_Parcs_POITIERS La Republique;Electricite;POITIERS La Republique;2021;S2_Volontariste;10.050143704
+Panneau Photovoltaique;PV_Parcs_POITIERS Les Cours;Electricite;POITIERS Les Cours;2030;S2_Volontariste;9.201826064
+Panneau Photovoltaique;PV_Parcs_POITIERS Montmidi;Electricite;POITIERS Montmidi;2030;S2_Volontariste;0.228968605
+Panneau Photovoltaique;PV_Parcs_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2030;S2_Volontariste;9.673675128
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2030;S2_Volontariste;4.618895867
+Panneau Photovoltaique;PV_Parcs_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2021;S2_Volontariste;7.201354984
+Panneau Photovoltaique;PV_Parcs_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2026;S2_Volontariste;6.204487098
+Panneau Photovoltaique;PV_RT2020_BIGNOUX Bignoux;Electricite;BIGNOUX Bignoux;2026;S2_Volontariste;0.132715656
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Centre;Electricite;BUXEROLLES Centre;2030;S2_Volontariste;0.198741506
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2026;S2_Volontariste;0.20985745
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2021;S2_Volontariste;0.273101627
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2026;S2_Volontariste;0.444720887
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2021;S2_Volontariste;0.095281445
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Centre Ville Saint-Mar;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2026;S2_Volontariste;0.093375537
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Rive Gauche;Electricite;CHAUVIGNY Rive Gauche;2026;S2_Volontariste;0.158825989
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Saint-Pierre;Electricite;CHAUVIGNY Saint-Pierre;2021;S2_Volontariste;0.144660985
+Panneau Photovoltaique;PV_RT2020_CLOUE Cloue;Electricite;CLOUE Cloue;2026;S2_Volontariste;0.015826077
+Panneau Photovoltaique;PV_RT2020_CURZAY-SUR-VONNE Curzay-sur-Vonn;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2021;S2_Volontariste;0.062483182
+Panneau Photovoltaique;PV_RT2020_DISSAY Dissay;Electricite;DISSAY Dissay;2021;S2_Volontariste;0.045668265
+Panneau Photovoltaique;PV_RT2020_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2030;S2_Volontariste;0.446495124
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2030;S2_Volontariste;0.435082915
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Quartier du Futurosc;Electricite;JAUNAY-CLAN Quartier du Futurosc;2021;S2_Volontariste;0.187161184
+Panneau Photovoltaique;PV_RT2020_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2030;S2_Volontariste;0.000980668
+Panneau Photovoltaique;PV_RT2020_LAVOUX Lavoux;Electricite;LAVOUX Lavoux;2026;S2_Volontariste;0.402247202
+Panneau Photovoltaique;PV_RT2020_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2021;S2_Volontariste;0.118438785
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2026;S2_Volontariste;0.141469785
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Nanteuil-Les Roch;Electricite;MIGNE-AUXANCES Nanteuil-Les Roch;2021;S2_Volontariste;0.24697141
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Nanteuil-Les Roch;Electricite;MIGNE-AUXANCES Nanteuil-Les Roch;2026;S2_Volontariste;0.401365457
+Panneau Photovoltaique;PV_RT2020_POITIERS Alienor d'Aquitaine;Electricite;POITIERS Alienor d'Aquitaine;2021;S2_Volontariste;0.185188283
+Panneau Photovoltaique;PV_RT2020_POITIERS Bel-Air;Electricite;POITIERS Bel-Air;2021;S2_Volontariste;0.024074556
+Panneau Photovoltaique;PV_RT2020_POITIERS Bellejouanne;Electricite;POITIERS Bellejouanne;2021;S2_Volontariste;0.022934821
+Panneau Photovoltaique;PV_RT2020_POITIERS Blossac-Saint Hilaire;Electricite;POITIERS Blossac-Saint Hilaire;2021;S2_Volontariste;0.067778188
+Panneau Photovoltaique;PV_RT2020_POITIERS Carnot;Electricite;POITIERS Carnot;2021;S2_Volontariste;0.031682778
+Panneau Photovoltaique;PV_RT2020_POITIERS Carnot;Electricite;POITIERS Carnot;2026;S2_Volontariste;0.05148999
+Panneau Photovoltaique;PV_RT2020_POITIERS Couronneries-Europe;Electricite;POITIERS Couronneries-Europe;2021;S2_Volontariste;0.031847338
+Panneau Photovoltaique;PV_RT2020_POITIERS Couronneries-Europe;Electricite;POITIERS Couronneries-Europe;2030;S2_Volontariste;0.0676787
+Panneau Photovoltaique;PV_RT2020_POITIERS Ganterie;Electricite;POITIERS Ganterie;2021;S2_Volontariste;0.145446453
+Panneau Photovoltaique;PV_RT2020_POITIERS Gare;Electricite;POITIERS Gare;2021;S2_Volontariste;0.178589011
+Panneau Photovoltaique;PV_RT2020_POITIERS Gare;Electricite;POITIERS Gare;2030;S2_Volontariste;0.379515759
+Panneau Photovoltaique;PV_RT2020_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2026;S2_Volontariste;0.053704118
+Panneau Photovoltaique;PV_RT2020_POITIERS Grand Large;Electricite;POITIERS Grand Large;2021;S2_Volontariste;0.04311033
+Panneau Photovoltaique;PV_RT2020_POITIERS Grand Large;Electricite;POITIERS Grand Large;2030;S2_Volontariste;0.091619916
+Panneau Photovoltaique;PV_RT2020_POITIERS Grand Maison;Electricite;POITIERS Grand Maison;2026;S2_Volontariste;0.004061707
+Panneau Photovoltaique;PV_RT2020_POITIERS Iassi;Electricite;POITIERS Iassi;2021;S2_Volontariste;0.001621363
+Panneau Photovoltaique;PV_RT2020_POITIERS La Plaine;Electricite;POITIERS La Plaine;2026;S2_Volontariste;0.035709352
+Panneau Photovoltaique;PV_RT2020_POITIERS La Plaine;Electricite;POITIERS La Plaine;2030;S2_Volontariste;0.046680858
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Templiers;Electricite;POITIERS Les Templiers;2026;S2_Volontariste;0.045717933
+Panneau Photovoltaique;PV_RT2020_POITIERS Mileterie;Electricite;POITIERS Mileterie;2021;S2_Volontariste;0.045610446
+Panneau Photovoltaique;PV_RT2020_POITIERS Montbernage;Electricite;POITIERS Montbernage;2021;S2_Volontariste;0.215587243
+Panneau Photovoltaique;PV_RT2020_POITIERS Montmidi;Electricite;POITIERS Montmidi;2030;S2_Volontariste;0.053900591
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;0.075345705
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;0.122435798
+Panneau Photovoltaique;PV_RT2020_POITIERS Touffenet;Electricite;POITIERS Touffenet;2030;S2_Volontariste;0.049238432
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2021;S2_Volontariste;0.08091631
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2026;S2_Volontariste;0.108628222
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2021;S2_Volontariste;0.014671932
+Panneau Photovoltaique;PV_RT2020_SAINT-CYR Saint-Cyr;Electricite;SAINT-CYR Saint-Cyr;2026;S2_Volontariste;0.102331122
+Panneau Photovoltaique;PV_RT2020_SAINTE-RADEGONDE Sainte-Radegond;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2030;S2_Volontariste;0.61731715
+Panneau Photovoltaique;PV_RT2020_SANXAY Sanxay;Electricite;SANXAY Sanxay;2026;S2_Volontariste;0.031450194
+Panneau Photovoltaique;PV_RT2020_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2026;S2_Volontariste;0.136146387
+Panneau Photovoltaique;PV_RT2020_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2030;S2_Volontariste;0.178052842
+Panneau Photovoltaique;PV_RT2020_SEVRES-ANXAUMONT Sevres-Anxaumon;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2030;S2_Volontariste;0.353134228
+Panneau Photovoltaique;PV_RT2020_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2021;S2_Volontariste;0.431453455
+Panneau Photovoltaique;PV_RT2020_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2026;S2_Volontariste;0.701159793
+Panneau Photovoltaique;PV_ToitureExistante_BERUGES Beruges;Electricite;BERUGES Beruges;2030;S2_Volontariste;1.689563407
+Panneau Photovoltaique;PV_ToitureExistante_BONNES Bonnes;Electricite;BONNES Bonnes;2026;S2_Volontariste;1.001988369
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Bizais-Pepiniere;Electricite;BUXEROLLES Bizais-Pepiniere;2026;S2_Volontariste;1.563050681
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Centre;Electricite;BUXEROLLES Centre;2026;S2_Volontariste;0.803529838
+Panneau Photovoltaique;PV_ToitureExistante_CELLE-LEVESCAULT Celle-Levescaul;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2021;S2_Volontariste;1.156747472
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Pouzioux;Electricite;CHAUVIGNY Pouzioux;2030;S2_Volontariste;0.725441376
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Saint-Pierre;Electricite;CHAUVIGNY Saint-Pierre;2026;S2_Volontariste;0.898545088
+Panneau Photovoltaique;PV_ToitureExistante_CLOUE Cloue;Electricite;CLOUE Cloue;2026;S2_Volontariste;0.764949957
+Panneau Photovoltaique;PV_ToitureExistante_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2026;S2_Volontariste;1.422381316
+Panneau Photovoltaique;PV_ToitureExistante_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2030;S2_Volontariste;1.860037105
+Panneau Photovoltaique;PV_ToitureExistante_CROUTELLE Croutelle;Electricite;CROUTELLE Croutelle;2021;S2_Volontariste;0.195168844
+Panneau Photovoltaique;PV_ToitureExistante_DISSAY Dissay;Electricite;DISSAY Dissay;2026;S2_Volontariste;2.686071728
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Centre;Electricite;JAUNAY-CLAN Centre;2026;S2_Volontariste;0.296233475
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2021;S2_Volontariste;0.341051077
+Panneau Photovoltaique;PV_ToitureExistante_LA-CHAPELLE-MOULIERE La Chapelle;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2021;S2_Volontariste;0.409490554
+Panneau Photovoltaique;PV_ToitureExistante_LAVOUX Lavoux;Electricite;LAVOUX Lavoux;2021;S2_Volontariste;0.584705525
+Panneau Photovoltaique;PV_ToitureExistante_LAVOUX Lavoux;Electricite;LAVOUX Lavoux;2030;S2_Volontariste;1.242499241
+Panneau Photovoltaique;PV_ToitureExistante_LIGUGE Liguge;Electricite;LIGUGE Liguge;2021;S2_Volontariste;1.389041204
+Panneau Photovoltaique;PV_ToitureExistante_LIGUGE Liguge;Electricite;LIGUGE Liguge;2030;S2_Volontariste;2.951712558
+Panneau Photovoltaique;PV_ToitureExistante_LINIERS Liniers;Electricite;LINIERS Liniers;2021;S2_Volontariste;0.430330471
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2026;S2_Volontariste;1.673073901
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2021;S2_Volontariste;1.600118452
+Panneau Photovoltaique;PV_ToitureExistante_MONTAMISE Montamise;Electricite;MONTAMISE Montamise;2030;S2_Volontariste;3.857278246
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Chilvert;Electricite;POITIERS Chilvert;2021;S2_Volontariste;0.564782329
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Chilvert;Electricite;POITIERS Chilvert;2030;S2_Volontariste;1.20016245
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2026;S2_Volontariste;0.117577664
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2030;S2_Volontariste;0.153755407
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Couronneries-Nimegue;Electricite;POITIERS Couronneries-Nimegue;2021;S2_Volontariste;0.247952426
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Ganterie;Electricite;POITIERS Ganterie;2021;S2_Volontariste;0.366008841
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Ganterie;Electricite;POITIERS Ganterie;2030;S2_Volontariste;0.777768787
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2030;S2_Volontariste;1.505621262
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Iassi;Electricite;POITIERS Iassi;2026;S2_Volontariste;0.553195584
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2021;S2_Volontariste;1.180475426
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2030;S2_Volontariste;2.50851028
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Republique;Electricite;POITIERS La Republique;2030;S2_Volontariste;3.62201345
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2030;S2_Volontariste;1.956754407
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Rocs;Electricite;POITIERS Les Rocs;2030;S2_Volontariste;0.887477738
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Mileterie;Electricite;POITIERS Mileterie;2026;S2_Volontariste;1.44379468
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Montmidi;Electricite;POITIERS Montmidi;2026;S2_Volontariste;1.349737787
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Montmidi;Electricite;POITIERS Montmidi;2030;S2_Volontariste;1.765041722
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2026;S2_Volontariste;1.02873223
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2021;S2_Volontariste;1.27363768
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Provence;Electricite;POITIERS Provence;2030;S2_Volontariste;0.268492468
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Cyprien;Electricite;POITIERS Saint-Cyprien;2026;S2_Volontariste;0.101070518
+Panneau Photovoltaique;PV_ToitureExistante_POUILLE Pouille;Electricite;POUILLE Pouille;2021;S2_Volontariste;0.303762792
+Panneau Photovoltaique;PV_ToitureExistante_ROUILLE Rouille;Electricite;ROUILLE Rouille;2026;S2_Volontariste;2.736254658
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2021;S2_Volontariste;1.162708056
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-CYR Saint-Cyr;Electricite;SAINT-CYR Saint-Cyr;2030;S2_Volontariste;0.924532995
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2030;S2_Volontariste;2.894446017
+Panneau Photovoltaique;PV_ToitureExistante_SAINTE-RADEGONDE Sainte-Radegond;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2030;S2_Volontariste;0.560217776
+Panneau Photovoltaique;PV_ToitureExistante_SANXAY Sanxay;Electricite;SANXAY Sanxay;2030;S2_Volontariste;1.059027362
+Panneau Photovoltaique;PV_ToitureExistante_TERCE Terce;Electricite;TERCE Terce;2021;S2_Volontariste;0.718681351
+Panneau Photovoltaique;PV_ToitureExistante_TERCE Terce;Electricite;TERCE Terce;2026;S2_Volontariste;1.167857195
+Panneau Photovoltaique;PV_ToitureExistante_TERCE Terce;Electricite;TERCE Terce;2030;S2_Volontariste;1.52719787
+Biogaz;Biogaz;Electricite;SAINT-SAUVANT Saint-Sauvant;2021;S2_Volontariste;2.042352941
+Biogaz;Biogaz;Electricite;SAINT-SAUVANT Saint-Sauvant;2026;S2_Volontariste;3.318823529
+Chaudiere Bois;Chaudiere Bois;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2013;2013;3.2
+Chaudiere Mixte Gaz Fioul;Chaudiere Mixte;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2013;2013;11.6
+Eolien;Eolien LUSIGNAN;Electricite;LUSIGNAN Lusignan;2021;S2_Volontariste;6.0
+Eolien;Eolien LUSIGNAN;Electricite;LUSIGNAN Lusignan;2026;S2_Volontariste;6.0
+Eolien;Eolien ROUILLE;Electricite;ROUILLE Rouille;2013;2013;0.33
+Eolien;Eolien_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2021;S2_Volontariste;14.117647059
+Eolien;Eolien_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2021;S2_Volontariste;7.058823529
+Eolien;Eolien_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2030;S2_Volontariste;15.0
+Eolien;Eolien_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2026;S2_Volontariste;11.470588235
+Eolien;Eolien_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2021;S2_Volontariste;7.058823529
+Hydraulique;Petit Hydraulique;Electricite;CHAUVIGNY Pouzioux;2026;S2_Volontariste;0.917647059
+Panneau Photovoltaique;PV BIARD;Electricite;BIARD Biard;2021;S2_Volontariste;0.0408
+Panneau Photovoltaique;PV BIARD;Electricite;BIARD Biard;2026;S2_Volontariste;0.0408
+Panneau Photovoltaique;PV CHASSENEUIL-DU-POITOU;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2021;S2_Volontariste;0.605355
+Panneau Photovoltaique;PV CHASSENEUIL-DU-POITOU;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2026;S2_Volontariste;0.605355
+Panneau Photovoltaique;PV CHASSENEUIL-DU-POITOU;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2030;S2_Volontariste;0.605355
+Panneau Photovoltaique;PV JARDRES;Electricite;JARDRES Jardres;2026;S2_Volontariste;0.16769
+Panneau Photovoltaique;PV JARDRES;Electricite;JARDRES Jardres;2030;S2_Volontariste;0.16769
+Panneau Photovoltaique;PV LA-CHAPELLE-MOULIERE;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2013;2013;0.08066
+Panneau Photovoltaique;PV LA-CHAPELLE-MOULIERE;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2026;S2_Volontariste;0.08066
+Panneau Photovoltaique;PV LUSIGNAN;Electricite;LUSIGNAN Lusignan;2013;2013;1.04011
+Panneau Photovoltaique;PV MARIGNY-BRIZAY;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2013;2013;0.09179
+Panneau Photovoltaique;PV MARIGNY-BRIZAY;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2021;S2_Volontariste;0.09179
+Panneau Photovoltaique;PV MIGNALOUX-BEAUVOIR;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2030;S2_Volontariste;0.75702
+Panneau Photovoltaique;PV ROUILLE;Electricite;ROUILLE Rouille;2021;S2_Volontariste;1.18403
+Panneau Photovoltaique;PV SAINT-BENOIT;Electricite;SAINT-BENOIT Bourg;2013;2013;0.62015
+Panneau Photovoltaique;PV SAINT-CYR;Electricite;SAINT-CYR Saint-Cyr;2030;S2_Volontariste;0.14281
+Panneau Photovoltaique;PV SAINT-JULIEN-L'ARS;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2021;S2_Volontariste;0.07064
+Panneau Photovoltaique;PV SAINT-SAUVANT;Electricite;SAINT-SAUVANT Saint-Sauvant;2013;2013;0.85161
+Panneau Photovoltaique;PV SAINTE-RADEGONDE;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2026;S2_Volontariste;0.003
+Panneau Photovoltaique;PV SEVRES-ANXAUMONT;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2013;2013;0.22673
+Panneau Photovoltaique;PV VOUNEUIL-SOUS-BIARD;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2013;2013;0.32229
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2026;S2_Volontariste;3.16594098
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2030;S2_Volontariste;4.140076666
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2026;S2_Volontariste;1.226250631
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2030;S2_Volontariste;0.311871346
+Panneau Photovoltaique;PV_Ombrieres_JARDRES Jardres;Electricite;JARDRES Jardres;2030;S2_Volontariste;0.12519061
+Panneau Photovoltaique;PV_Ombrieres_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2026;S2_Volontariste;0.105325173
+Panneau Photovoltaique;PV_Ombrieres_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2021;S2_Volontariste;0.097519934
+Panneau Photovoltaique;PV_Ombrieres_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2030;S2_Volontariste;0.170501483
+Panneau Photovoltaique;PV_Ombrieres_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2021;S2_Volontariste;0.155776538
+Panneau Photovoltaique;PV_Ombrieres_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2030;S2_Volontariste;0.331025143
+Panneau Photovoltaique;PV_Ombrieres_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2026;S2_Volontariste;0.108885512
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2021;S2_Volontariste;0.36633647
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2030;S2_Volontariste;0.778464999
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2026;S2_Volontariste;0.223132521
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Grand Large;Electricite;POITIERS Grand Large;2021;S2_Volontariste;0.060987096
+Panneau Photovoltaique;PV_Ombrieres_POITIERS La Republique;Electricite;POITIERS La Republique;2021;S2_Volontariste;0.235640196
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Montmidi;Electricite;POITIERS Montmidi;2021;S2_Volontariste;0.086482762
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2021;S2_Volontariste;0.611265424
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2030;S2_Volontariste;1.298939027
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;0.116047309
+Panneau Photovoltaique;PV_Ombrieres_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2026;S2_Volontariste;0.122436862
+Panneau Photovoltaique;PV_Parcs_BIARD Biard;Electricite;BIARD Biard;2021;S2_Volontariste;23.18518168
+Panneau Photovoltaique;PV_Parcs_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2030;S2_Volontariste;9.391495284
+Panneau Photovoltaique;PV_Parcs_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2026;S2_Volontariste;9.210886306
+Panneau Photovoltaique;PV_Parcs_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2030;S2_Volontariste;2.354821734
+Panneau Photovoltaique;PV_Parcs_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2026;S2_Volontariste;14.256661892
+Panneau Photovoltaique;PV_Parcs_POITIERS Chilvert;Electricite;POITIERS Chilvert;2026;S2_Volontariste;0.13981998
+Panneau Photovoltaique;PV_Parcs_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2026;S2_Volontariste;0.037455282
+Panneau Photovoltaique;PV_Parcs_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2030;S2_Volontariste;0.048979984
+Panneau Photovoltaique;PV_Parcs_POITIERS La Republique;Electricite;POITIERS La Republique;2030;S2_Volontariste;21.35655537
+Panneau Photovoltaique;PV_Parcs_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2026;S2_Volontariste;6.017553864
+Panneau Photovoltaique;PV_Parcs_POITIERS Les Cours;Electricite;POITIERS Les Cours;2026;S2_Volontariste;7.03669052
+Panneau Photovoltaique;PV_Parcs_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2026;S2_Volontariste;7.397516274
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2021;S2_Volontariste;4.253912395
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2026;S2_Volontariste;6.912607642
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2026;S2_Volontariste;3.532096839
+Panneau Photovoltaique;PV_RT2020_BEAUMONT Beaumont;Electricite;BEAUMONT Beaumont;2030;S2_Volontariste;0.257305522
+Panneau Photovoltaique;PV_RT2020_BERUGES Beruges;Electricite;BERUGES Beruges;2030;S2_Volontariste;0.215878175
+Panneau Photovoltaique;PV_RT2020_BIARD Biard;Electricite;BIARD Biard;2021;S2_Volontariste;0.143384924
+Panneau Photovoltaique;PV_RT2020_BIGNOUX Bignoux;Electricite;BIGNOUX Bignoux;2030;S2_Volontariste;0.173005472
+Panneau Photovoltaique;PV_RT2020_BONNES Bonnes;Electricite;BONNES Bonnes;2021;S2_Volontariste;0.124893132
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Bizais-Pepiniere;Electricite;BUXEROLLES Bizais-Pepiniere;2030;S2_Volontariste;0.184613222
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2030;S2_Volontariste;0.341378198
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2021;S2_Volontariste;0.129134263
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2030;S2_Volontariste;0.274444284
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2030;S2_Volontariste;0.805157295
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Pouzioux;Electricite;CHAUVIGNY Pouzioux;2026;S2_Volontariste;0.109880861
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Rive Gauche;Electricite;CHAUVIGNY Rive Gauche;2030;S2_Volontariste;0.20770706
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Saint-Pierre;Electricite;CHAUVIGNY Saint-Pierre;2026;S2_Volontariste;0.235067362
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Saint-Pierre;Electricite;CHAUVIGNY Saint-Pierre;2030;S2_Volontariste;0.307389072
+Panneau Photovoltaique;PV_RT2020_DISSAY Dissay;Electricite;DISSAY Dissay;2026;S2_Volontariste;0.07421094
+Panneau Photovoltaique;PV_RT2020_DISSAY Dissay;Electricite;DISSAY Dissay;2030;S2_Volontariste;0.097045079
+Panneau Photovoltaique;PV_RT2020_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2021;S2_Volontariste;0.210102179
+Panneau Photovoltaique;PV_RT2020_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2026;S2_Volontariste;0.341427705
+Panneau Photovoltaique;PV_RT2020_JARDRES Jardres;Electricite;JARDRES Jardres;2026;S2_Volontariste;0.488912765
+Panneau Photovoltaique;PV_RT2020_LIGUGE Liguge;Electricite;LIGUGE Liguge;2021;S2_Volontariste;0.05547712
+Panneau Photovoltaique;PV_RT2020_LIGUGE Liguge;Electricite;LIGUGE Liguge;2030;S2_Volontariste;0.117872947
+Panneau Photovoltaique;PV_RT2020_LINIERS Liniers;Electricite;LINIERS Liniers;2030;S2_Volontariste;0.210103421
+Panneau Photovoltaique;PV_RT2020_MARIGNY-BRIZAY Marigny-Brizay;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2030;S2_Volontariste;0.674014297
+Panneau Photovoltaique;PV_RT2020_MIGNALOUX-BEAUVOIR Mignaloux-Bea;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2021;S2_Volontariste;0.123810214
+Panneau Photovoltaique;PV_RT2020_MIGNALOUX-BEAUVOIR Mignaloux-Bea;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2030;S2_Volontariste;0.263053899
+Panneau Photovoltaique;PV_RT2020_POITIERS Alienor d'Aquitaine;Electricite;POITIERS Alienor d'Aquitaine;2030;S2_Volontariste;0.393528644
+Panneau Photovoltaique;PV_RT2020_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2021;S2_Volontariste;0.142405038
+Panneau Photovoltaique;PV_RT2020_POITIERS Chilvert;Electricite;POITIERS Chilvert;2021;S2_Volontariste;0.022077266
+Panneau Photovoltaique;PV_RT2020_POITIERS Chilvert;Electricite;POITIERS Chilvert;2026;S2_Volontariste;0.035875929
+Panneau Photovoltaique;PV_RT2020_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2021;S2_Volontariste;0.030739862
+Panneau Photovoltaique;PV_RT2020_POITIERS Couronneries-Nimegue;Electricite;POITIERS Couronneries-Nimegue;2021;S2_Volontariste;0.053367641
+Panneau Photovoltaique;PV_RT2020_POITIERS Couronneries-Nimegue;Electricite;POITIERS Couronneries-Nimegue;2026;S2_Volontariste;0.086729156
+Panneau Photovoltaique;PV_RT2020_POITIERS Gare;Electricite;POITIERS Gare;2026;S2_Volontariste;0.290213106
+Panneau Photovoltaique;PV_RT2020_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2021;S2_Volontariste;0.033042647
+Panneau Photovoltaique;PV_RT2020_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2030;S2_Volontariste;0.070219012
+Panneau Photovoltaique;PV_RT2020_POITIERS Grand Maison;Electricite;POITIERS Grand Maison;2021;S2_Volontariste;0.002499283
+Panneau Photovoltaique;PV_RT2020_POITIERS Hotel de Ville;Electricite;POITIERS Hotel de Ville;2030;S2_Volontariste;0.628632758
+Panneau Photovoltaique;PV_RT2020_POITIERS Iassi;Electricite;POITIERS Iassi;2026;S2_Volontariste;0.002634818
+Panneau Photovoltaique;PV_RT2020_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2021;S2_Volontariste;0.034060139
+Panneau Photovoltaique;PV_RT2020_POITIERS La Republique;Electricite;POITIERS La Republique;2021;S2_Volontariste;0.192492576
+Panneau Photovoltaique;PV_RT2020_POITIERS Le Breuil-Mingot;Electricite;POITIERS Le Breuil-Mingot;2026;S2_Volontariste;0.025788805
+Panneau Photovoltaique;PV_RT2020_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2026;S2_Volontariste;0.021614858
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Cours;Electricite;POITIERS Les Cours;2021;S2_Volontariste;0.006753149
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2021;S2_Volontariste;0.067589018
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Feuillants;Electricite;POITIERS Les Feuillants;2021;S2_Volontariste;0.026332444
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Rocs;Electricite;POITIERS Les Rocs;2021;S2_Volontariste;0.035042174
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Templiers;Electricite;POITIERS Les Templiers;2021;S2_Volontariste;0.028114428
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Templiers;Electricite;POITIERS Les Templiers;2030;S2_Volontariste;0.059722715
+Panneau Photovoltaique;PV_RT2020_POITIERS Montbernage;Electricite;POITIERS Montbernage;2026;S2_Volontariste;0.350343196
+Panneau Photovoltaique;PV_RT2020_POITIERS Montbernage;Electricite;POITIERS Montbernage;2030;S2_Volontariste;0.458115925
+Panneau Photovoltaique;PV_RT2020_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2026;S2_Volontariste;0.120323601
+Panneau Photovoltaique;PV_RT2020_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2026;S2_Volontariste;0.148289817
+Panneau Photovoltaique;PV_RT2020_POITIERS Touffenet;Electricite;POITIERS Touffenet;2021;S2_Volontariste;0.023176352
+Panneau Photovoltaique;PV_RT2020_POITIERS Trois Quartiers;Electricite;POITIERS Trois Quartiers;2030;S2_Volontariste;0.215504674
+Panneau Photovoltaique;PV_RT2020_POUILLE Pouille;Electricite;POUILLE Pouille;2026;S2_Volontariste;0.025782878
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2026;S2_Volontariste;0.141794732
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2030;S2_Volontariste;0.185361813
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2026;S2_Volontariste;0.131492429
+Panneau Photovoltaique;PV_RT2020_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2026;S2_Volontariste;0.347640375
+Panneau Photovoltaique;PV_RT2020_SAINT-JULIEN-L'ARS Saint-Julien-;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2021;S2_Volontariste;0.014989716
+Panneau Photovoltaique;PV_RT2020_TERCE Terce;Electricite;TERCE Terce;2021;S2_Volontariste;0.070472181
+Panneau Photovoltaique;PV_ToitureExistante_BIARD Biard;Electricite;BIARD Biard;2021;S2_Volontariste;1.189619578
+Panneau Photovoltaique;PV_ToitureExistante_BIGNOUX Bignoux;Electricite;BIGNOUX Bignoux;2021;S2_Volontariste;0.517796898
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Centre;Electricite;BUXEROLLES Centre;2021;S2_Volontariste;0.4944799
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2026;S2_Volontariste;2.192546546
+Panneau Photovoltaique;PV_ToitureExistante_CELLE-LEVESCAULT Celle-Levescaul;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2030;S2_Volontariste;2.458088378
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Centre Ville Saint-Mar;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2021;S2_Volontariste;1.352301317
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Saint-Pierre;Electricite;CHAUVIGNY Saint-Pierre;2021;S2_Volontariste;0.552950824
+Panneau Photovoltaique;PV_ToitureExistante_CLOUE Cloue;Electricite;CLOUE Cloue;2021;S2_Volontariste;0.470738435
+Panneau Photovoltaique;PV_ToitureExistante_CURZAY-SUR-VONNE Curzay-sur-Vonn;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2026;S2_Volontariste;0.510424085
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Quartier du Futurosc;Electricite;JAUNAY-CLAN Quartier du Futurosc;2021;S2_Volontariste;0.845663285
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Quartier du Futurosc;Electricite;JAUNAY-CLAN Quartier du Futurosc;2026;S2_Volontariste;1.374202838
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Quartier du Futurosc;Electricite;JAUNAY-CLAN Quartier du Futurosc;2030;S2_Volontariste;1.79703448
+Panneau Photovoltaique;PV_ToitureExistante_LAVOUX Lavoux;Electricite;LAVOUX Lavoux;2026;S2_Volontariste;0.950146478
+Panneau Photovoltaique;PV_ToitureExistante_LIGUGE Liguge;Electricite;LIGUGE Liguge;2026;S2_Volontariste;2.257191956
+Panneau Photovoltaique;PV_ToitureExistante_LINIERS Liniers;Electricite;LINIERS Liniers;2026;S2_Volontariste;0.699287015
+Panneau Photovoltaique;PV_ToitureExistante_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2026;S2_Volontariste;2.468981422
+Panneau Photovoltaique;PV_ToitureExistante_MIGNALOUX-BEAUVOIR Mignaloux-Bea;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2021;S2_Volontariste;2.305727523
+Panneau Photovoltaique;PV_ToitureExistante_MIGNALOUX-BEAUVOIR Mignaloux-Bea;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2026;S2_Volontariste;3.746807225
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Nanteuil-Les Roch;Electricite;MIGNE-AUXANCES Nanteuil-Les Roch;2026;S2_Volontariste;1.105833512
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Nanteuil-Les Roch;Electricite;MIGNE-AUXANCES Nanteuil-Les Roch;2030;S2_Volontariste;1.446089977
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Alienor d'Aquitaine;Electricite;POITIERS Alienor d'Aquitaine;2026;S2_Volontariste;0.347686165
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2026;S2_Volontariste;1.092063167
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Bel-Air;Electricite;POITIERS Bel-Air;2021;S2_Volontariste;0.334639402
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Couronneries-Europe;Electricite;POITIERS Couronneries-Europe;2021;S2_Volontariste;0.341846243
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Couronneries-Europe;Electricite;POITIERS Couronneries-Europe;2026;S2_Volontariste;0.555500145
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Republique;Electricite;POITIERS La Republique;2021;S2_Volontariste;1.704476918
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Republique;Electricite;POITIERS La Republique;2026;S2_Volontariste;2.769774991
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Le Breuil-Mingot;Electricite;POITIERS Le Breuil-Mingot;2021;S2_Volontariste;0.422228357
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Le Breuil-Mingot;Electricite;POITIERS Le Breuil-Mingot;2030;S2_Volontariste;0.897235259
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2026;S2_Volontariste;1.496341605
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Rocs;Electricite;POITIERS Les Rocs;2021;S2_Volontariste;0.417636583
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Templiers;Electricite;POITIERS Les Templiers;2021;S2_Volontariste;0.348024083
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Montbernage;Electricite;POITIERS Montbernage;2021;S2_Volontariste;0.503238522
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Montmidi;Electricite;POITIERS Montmidi;2021;S2_Volontariste;0.830607869
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2021;S2_Volontariste;0.633065988
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2030;S2_Volontariste;1.345265224
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Provence;Electricite;POITIERS Provence;2021;S2_Volontariste;0.126349397
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Cyprien;Electricite;POITIERS Saint-Cyprien;2021;S2_Volontariste;0.062197242
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;0.765022025
+Panneau Photovoltaique;PV_ToitureExistante_POUILLE Pouille;Electricite;POUILLE Pouille;2026;S2_Volontariste;0.493614537
+Panneau Photovoltaique;PV_ToitureExistante_POUILLE Pouille;Electricite;POUILLE Pouille;2030;S2_Volontariste;0.645495933
+Panneau Photovoltaique;PV_ToitureExistante_ROUILLE Rouille;Electricite;ROUILLE Rouille;2021;S2_Volontariste;1.68384902
+Panneau Photovoltaique;PV_ToitureExistante_ROUILLE Rouille;Electricite;ROUILLE Rouille;2030;S2_Volontariste;3.578179168
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2026;S2_Volontariste;0.833081969
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2030;S2_Volontariste;0.326459125
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2030;S2_Volontariste;0.326640706
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2026;S2_Volontariste;3.223212912
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2030;S2_Volontariste;4.214970731
+Panneau Photovoltaique;PV_ToitureExistante_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2021;S2_Volontariste;0.736313502
+Panneau Photovoltaique;PV_ToitureExistante_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2026;S2_Volontariste;1.196509441
+Panneau Photovoltaique;PV_ToitureExistante_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2030;S2_Volontariste;1.564666192
+Panneau Photovoltaique;PV_ToitureExistante_SEVRES-ANXAUMONT Sevres-Anxaumon;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2021;S2_Volontariste;0.900793174
+Panneau Photovoltaique;PV_ToitureExistante_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2026;S2_Volontariste;4.702087695
+UIOM;UIOM;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;8.0
+Chaudiere Gaz;Chaudiere Gaz 1;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;18.0
+Chaudiere Gaz;Chaudiere Gaz 1;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;18.0
+Chaudiere Mixte Gaz Fioul;Chaudiere Mixte;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;11.6
+Eolien;Eolien LUSIGNAN;Electricite;LUSIGNAN Lusignan;2030;S2_Volontariste;6.0
+Chaudiere Bois;Chaudiere Bois;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;3.2
+Eolien;Eolien ROUILLE;Electricite;ROUILLE Rouille;2030;S2_Volontariste;0.33
+Chaudiere Gaz;Chaudiere Gaz 2;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;15.5
+Eolien;Eolien_ROUILLE Rouille;Electricite;ROUILLE Rouille;2021;S2_Volontariste;14.117647059
+Chaudiere Mixte Gaz Fioul;Chaudiere Mixte;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;11.6
+Panneau Photovoltaique;PV BEAUMONT;Electricite;BEAUMONT Beaumont;2021;S2_Volontariste;0.99717
+Eolien;Eolien_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2026;S2_Volontariste;22.941176471
+Panneau Photovoltaique;PV BERUGES;Electricite;BERUGES Beruges;2013;2013;0.0619
+Eolien;Eolien_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2026;S2_Volontariste;11.470588235
+Panneau Photovoltaique;PV BIARD;Electricite;BIARD Biard;2013;2013;0.0408
+Eolien;Eolien_ROUILLE Rouille;Electricite;ROUILLE Rouille;2026;S2_Volontariste;22.941176471
+Panneau Photovoltaique;PV BONNES;Electricite;BONNES Bonnes;2013;2013;0.13217
+Eolien;Eolien_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2030;S2_Volontariste;15.0
+Panneau Photovoltaique;PV BONNES;Electricite;BONNES Bonnes;2021;S2_Volontariste;0.13217
+Eolien;Eolien_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2030;S2_Volontariste;30.0
+Panneau Photovoltaique;PV BONNES;Electricite;BONNES Bonnes;2026;S2_Volontariste;0.13217
+Panneau Photovoltaique;PV BEAUMONT;Electricite;BEAUMONT Beaumont;2030;S2_Volontariste;0.99717
+Panneau Photovoltaique;PV BUXEROLLES;Electricite;BUXEROLLES Nord;2030;S2_Volontariste;0.15648
+Panneau Photovoltaique;PV BIARD;Electricite;BIARD Biard;2030;S2_Volontariste;0.0408
+Panneau Photovoltaique;PV CELLE-LEVESCAULT;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2026;S2_Volontariste;0.74967
+Panneau Photovoltaique;PV BIGNOUX;Electricite;BIGNOUX Bignoux;2026;S2_Volontariste;0.03196
+Panneau Photovoltaique;PV CELLE-LEVESCAULT;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2030;S2_Volontariste;0.74967
+Panneau Photovoltaique;PV BIGNOUX;Electricite;BIGNOUX Bignoux;2030;S2_Volontariste;0.03196
+Panneau Photovoltaique;PV CHAUVIGNY;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2013;2013;0.99652
+Panneau Photovoltaique;PV BUXEROLLES;Electricite;BUXEROLLES Nord;2021;S2_Volontariste;0.15648
+Panneau Photovoltaique;PV CHAUVIGNY;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2021;S2_Volontariste;0.99652
+Panneau Photovoltaique;PV CELLE-LEVESCAULT;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2013;2013;0.74967
+Panneau Photovoltaique;PV CLOUE;Electricite;CLOUE Cloue;2030;S2_Volontariste;0.68749
+Panneau Photovoltaique;PV CLOUE;Electricite;CLOUE Cloue;2013;2013;0.68749
+Panneau Photovoltaique;PV CURZAY-SUR-VONNE;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2026;S2_Volontariste;0.0001
+Panneau Photovoltaique;PV CLOUE;Electricite;CLOUE Cloue;2021;S2_Volontariste;0.68749
+Panneau Photovoltaique;PV DISSAY;Electricite;DISSAY Dissay;2013;2013;0.251956
+Panneau Photovoltaique;PV CLOUE;Electricite;CLOUE Cloue;2026;S2_Volontariste;0.68749
+Panneau Photovoltaique;PV DISSAY;Electricite;DISSAY Dissay;2026;S2_Volontariste;0.251956
+Panneau Photovoltaique;PV COULOMBIERS;Electricite;COULOMBIERS Coulombiers;2030;S2_Volontariste;0.01442
+Panneau Photovoltaique;PV FONTAINE-LE-COMTE;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2021;S2_Volontariste;0.24459
+Panneau Photovoltaique;PV CROUTELLE;Electricite;CROUTELLE Croutelle;2013;2013;0.01042
+Panneau Photovoltaique;PV FONTAINE-LE-COMTE;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2026;S2_Volontariste;0.24459
+Panneau Photovoltaique;PV CURZAY-SUR-VONNE;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2013;2013;0.0001
+Panneau Photovoltaique;PV JARDRES;Electricite;JARDRES Jardres;2021;S2_Volontariste;0.16769
+Panneau Photovoltaique;PV CURZAY-SUR-VONNE;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2021;S2_Volontariste;0.0001
+Panneau Photovoltaique;PV JAZENEUIL;Electricite;JAZENEUIL Jazeneuil;2013;2013;0.40254
+Panneau Photovoltaique;PV CURZAY-SUR-VONNE;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2030;S2_Volontariste;0.0001
+Panneau Photovoltaique;PV JAZENEUIL;Electricite;JAZENEUIL Jazeneuil;2021;S2_Volontariste;0.40254
+Panneau Photovoltaique;PV FONTAINE-LE-COMTE;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2030;S2_Volontariste;0.24459
+Panneau Photovoltaique;PV JAZENEUIL;Electricite;JAZENEUIL Jazeneuil;2030;S2_Volontariste;0.40254
+Panneau Photovoltaique;PV JARDRES;Electricite;JARDRES Jardres;2013;2013;0.16769
+Panneau Photovoltaique;PV LA-CHAPELLE-MOULIERE;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2021;S2_Volontariste;0.08066
+Panneau Photovoltaique;PV JAUNAY-CLAN;Electricite;JAUNAY-CLAN Centre;2013;2013;0.51956
+Panneau Photovoltaique;PV LA-PUYE;Electricite;LA-PUYE La Puye;2021;S2_Volontariste;0.12903
+Panneau Photovoltaique;PV JAZENEUIL;Electricite;JAZENEUIL Jazeneuil;2026;S2_Volontariste;0.40254
+Panneau Photovoltaique;PV LAVOUX;Electricite;LAVOUX Lavoux;2026;S2_Volontariste;0.03866
+Panneau Photovoltaique;PV LA-PUYE;Electricite;LA-PUYE La Puye;2030;S2_Volontariste;0.12903
+Panneau Photovoltaique;PV LIGUGE;Electricite;LIGUGE Liguge;2026;S2_Volontariste;0.46331
+Panneau Photovoltaique;PV LUSIGNAN;Electricite;LUSIGNAN Lusignan;2026;S2_Volontariste;1.04011
+Panneau Photovoltaique;PV LINIERS;Electricite;LINIERS Liniers;2013;2013;0.02704
+Panneau Photovoltaique;PV MIGNALOUX-BEAUVOIR;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2021;S2_Volontariste;0.75702
+Panneau Photovoltaique;PV LINIERS;Electricite;LINIERS Liniers;2021;S2_Volontariste;0.02704
+Panneau Photovoltaique;PV MIGNALOUX-BEAUVOIR;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2026;S2_Volontariste;0.75702
+Panneau Photovoltaique;PV LINIERS;Electricite;LINIERS Liniers;2026;S2_Volontariste;0.02704
+Panneau Photovoltaique;PV MIGNE-AUXANCES;Electricite;MIGNE-AUXANCES Auxances;2013;2013;0.69832
+Panneau Photovoltaique;PV LUSIGNAN;Electricite;LUSIGNAN Lusignan;2021;S2_Volontariste;1.04011
+Panneau Photovoltaique;PV MIGNE-AUXANCES;Electricite;MIGNE-AUXANCES Auxances;2026;S2_Volontariste;0.69832
+Panneau Photovoltaique;PV LUSIGNAN;Electricite;LUSIGNAN Lusignan;2030;S2_Volontariste;1.04011
+Panneau Photovoltaique;PV MIGNE-AUXANCES;Electricite;MIGNE-AUXANCES Auxances;2030;S2_Volontariste;0.69832
+Panneau Photovoltaique;PV MIGNE-AUXANCES;Electricite;MIGNE-AUXANCES Auxances;2021;S2_Volontariste;0.69832
+Panneau Photovoltaique;PV POUILLE;Electricite;POUILLE Pouille;2026;S2_Volontariste;0.17216
+Panneau Photovoltaique;PV POITIERS;Electricite;POITIERS Alienor d'Aquitaine;2013;2013;1.861664
+Panneau Photovoltaique;PV POUILLE;Electricite;POUILLE Pouille;2030;S2_Volontariste;0.17216
+Panneau Photovoltaique;PV POUILLE;Electricite;POUILLE Pouille;2021;S2_Volontariste;0.17216
+Panneau Photovoltaique;PV ROUILLE;Electricite;ROUILLE Rouille;2013;2013;1.18403
+Panneau Photovoltaique;PV SAINT-CYR;Electricite;SAINT-CYR Saint-Cyr;2026;S2_Volontariste;0.14281
+Panneau Photovoltaique;PV SAINT-BENOIT;Electricite;SAINT-BENOIT Bourg;2026;S2_Volontariste;0.62015
+Panneau Photovoltaique;PV SAINT-GEORGES-LES-BAILLARGEAUX;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2013;2013;0.22705
+Panneau Photovoltaique;PV SAINT-BENOIT;Electricite;SAINT-BENOIT Bourg;2030;S2_Volontariste;0.62015
+Panneau Photovoltaique;PV SAINT-GEORGES-LES-BAILLARGEAUX;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2026;S2_Volontariste;0.22705
+Panneau Photovoltaique;PV SAINT-CYR;Electricite;SAINT-CYR Saint-Cyr;2021;S2_Volontariste;0.14281
+Panneau Photovoltaique;PV SAINT-JULIEN-L'ARS;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2026;S2_Volontariste;0.07064
+Panneau Photovoltaique;PV SAINT-GEORGES-LES-BAILLARGEAUX;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2030;S2_Volontariste;0.22705
+Panneau Photovoltaique;PV SAINT-JULIEN-L'ARS;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2030;S2_Volontariste;0.07064
+Panneau Photovoltaique;PV SAINT-SAUVANT;Electricite;SAINT-SAUVANT Saint-Sauvant;2030;S2_Volontariste;0.85161
+Panneau Photovoltaique;PV SAINTE-RADEGONDE;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2013;2013;0.003
+Panneau Photovoltaique;PV SAINTE-RADEGONDE;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2021;S2_Volontariste;0.003
+Panneau Photovoltaique;PV SAINTE-RADEGONDE;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2030;S2_Volontariste;0.003
+Panneau Photovoltaique;PV SANXAY;Electricite;SANXAY Sanxay;2030;S2_Volontariste;0.41021
+Panneau Photovoltaique;PV SAVIGNY-LEVESCAULT;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2013;2013;0.03028
+Panneau Photovoltaique;PV SAVIGNY-LEVESCAULT;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2026;S2_Volontariste;0.03028
+Panneau Photovoltaique;PV SAVIGNY-LEVESCAULT;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2030;S2_Volontariste;0.03028
+Panneau Photovoltaique;PV SEVRES-ANXAUMONT;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2026;S2_Volontariste;0.22673
+Panneau Photovoltaique;PV TERCE;Electricite;TERCE Terce;2021;S2_Volontariste;0.28052
+Panneau Photovoltaique;PV SEVRES-ANXAUMONT;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2030;S2_Volontariste;0.22673
+Panneau Photovoltaique;PV TERCE;Electricite;TERCE Terce;2030;S2_Volontariste;0.28052
+Panneau Photovoltaique;PV TERCE;Electricite;TERCE Terce;2026;S2_Volontariste;0.28052
+Panneau Photovoltaique;PV VOUNEUIL-SOUS-BIARD;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2021;S2_Volontariste;0.32229
+Panneau Photovoltaique;PV_Ombrieres_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2021;S2_Volontariste;0.118289492
+Panneau Photovoltaique;PV_Ombrieres_BIARD Biard;Electricite;BIARD Biard;2021;S2_Volontariste;0.055016685
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2021;S2_Volontariste;0.754615773
+Panneau Photovoltaique;PV_Ombrieres_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2026;S2_Volontariste;0.192220424
+Panneau Photovoltaique;PV_Ombrieres_JARDRES Jardres;Electricite;JARDRES Jardres;2026;S2_Volontariste;0.095733996
+Panneau Photovoltaique;PV_Ombrieres_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2030;S2_Volontariste;1.603558517
+Panneau Photovoltaique;PV_Ombrieres_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2021;S2_Volontariste;0.064815491
+Panneau Photovoltaique;PV_Ombrieres_JARDRES Jardres;Electricite;JARDRES Jardres;2021;S2_Volontariste;0.058913228
+Panneau Photovoltaique;PV_Ombrieres_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2021;S2_Volontariste;0.080235992
+Panneau Photovoltaique;PV_Ombrieres_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2030;S2_Volontariste;0.137732919
+Panneau Photovoltaique;PV_Ombrieres_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2026;S2_Volontariste;0.130383487
+Panneau Photovoltaique;PV_Ombrieres_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2030;S2_Volontariste;0.207229859
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2030;S2_Volontariste;0.291788681
+Panneau Photovoltaique;PV_Ombrieres_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2026;S2_Volontariste;0.253136874
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Grand Large;Electricite;POITIERS Grand Large;2030;S2_Volontariste;0.129597578
+Panneau Photovoltaique;PV_Ombrieres_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2021;S2_Volontariste;0.067006469
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2021;S2_Volontariste;0.233090798
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2021;S2_Volontariste;0.13731232
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2021;S2_Volontariste;0.351691033
+Panneau Photovoltaique;PV_Ombrieres_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2030;S2_Volontariste;0.121552535
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Mileterie;Electricite;POITIERS Mileterie;2026;S2_Volontariste;0.712313662
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Montbernage;Electricite;POITIERS Montbernage;2026;S2_Volontariste;0.211084813
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Mileterie;Electricite;POITIERS Mileterie;2030;S2_Volontariste;0.931487096
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2026;S2_Volontariste;0.993306315
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Montbernage;Electricite;POITIERS Montbernage;2021;S2_Volontariste;0.129898346
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2021;S2_Volontariste;0.45654031
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Montbernage;Electricite;POITIERS Montbernage;2030;S2_Volontariste;0.276033986
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Touffenet;Electricite;POITIERS Touffenet;2021;S2_Volontariste;0.651774342
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Montmidi;Electricite;POITIERS Montmidi;2026;S2_Volontariste;0.140534488
+Panneau Photovoltaique;PV_Parcs_BIARD Biard;Electricite;BIARD Biard;2030;S2_Volontariste;49.26851107
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2030;S2_Volontariste;0.970148158
+Panneau Photovoltaique;PV_Parcs_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2030;S2_Volontariste;12.04500517
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;0.054610498
+Panneau Photovoltaique;PV_Parcs_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2026;S2_Volontariste;1.800746032
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;0.08874206
+Panneau Photovoltaique;PV_Parcs_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2026;S2_Volontariste;0.712900505
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Touffenet;Electricite;POITIERS Touffenet;2030;S2_Volontariste;1.385020477
+Panneau Photovoltaique;PV_Parcs_POITIERS Chilvert;Electricite;POITIERS Chilvert;2021;S2_Volontariste;0.086043064
+Panneau Photovoltaique;PV_Ombrieres_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2030;S2_Volontariste;0.782138759
+Panneau Photovoltaique;PV_Parcs_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2021;S2_Volontariste;3.70311007
+Panneau Photovoltaique;PV_Ombrieres_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2026;S2_Volontariste;0.098514685
+Panneau Photovoltaique;PV_Parcs_POITIERS Montmidi;Electricite;POITIERS Montmidi;2026;S2_Volontariste;0.175093639
+Panneau Photovoltaique;PV_Ombrieres_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2021;S2_Volontariste;0.092453572
+Panneau Photovoltaique;PV_Parcs_ROUILLE Rouille;Electricite;ROUILLE Rouille;2026;S2_Volontariste;0.213725527
+Panneau Photovoltaique;PV_Ombrieres_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2026;S2_Volontariste;0.150237054
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2021;S2_Volontariste;0.681526237
+Panneau Photovoltaique;PV_Ombrieres_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2030;S2_Volontariste;0.19646384
+Panneau Photovoltaique;PV_Parcs_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2030;S2_Volontariste;15.30287934
+Panneau Photovoltaique;PV_Parcs_BIARD Biard;Electricite;BIARD Biard;2026;S2_Volontariste;37.67592023
+Panneau Photovoltaique;PV_Parcs_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2021;S2_Volontariste;3.818145906
+Panneau Photovoltaique;PV_Parcs_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2021;S2_Volontariste;4.419527192
+Panneau Photovoltaique;PV_RT2020_BIARD Biard;Electricite;BIARD Biard;2026;S2_Volontariste;0.233018301
+Panneau Photovoltaique;PV_Parcs_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2021;S2_Volontariste;5.668237727
+Panneau Photovoltaique;PV_RT2020_CELLE-LEVESCAULT Celle-Levescaul;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2026;S2_Volontariste;0.133867753
+Panneau Photovoltaique;PV_Parcs_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2030;S2_Volontariste;18.64332709
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2030;S2_Volontariste;0.202452156
+Panneau Photovoltaique;PV_Parcs_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2021;S2_Volontariste;0.023049404
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Centre Ville Saint-Mar;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2030;S2_Volontariste;0.12298648
+Panneau Photovoltaique;PV_Parcs_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2030;S2_Volontariste;7.869108899
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Rive Gauche;Electricite;CHAUVIGNY Rive Gauche;2021;S2_Volontariste;0.097732468
+Panneau Photovoltaique;PV_Parcs_POITIERS Montmidi;Electricite;POITIERS Montmidi;2021;S2_Volontariste;0.107749932
+Panneau Photovoltaique;PV_RT2020_CLOUE Cloue;Electricite;CLOUE Cloue;2030;S2_Volontariste;0.020698197
+Panneau Photovoltaique;PV_Parcs_ROUILLE Rouille;Electricite;ROUILLE Rouille;2030;S2_Volontariste;0.279487227
+Panneau Photovoltaique;PV_RT2020_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2021;S2_Volontariste;0.037227618
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2030;S2_Volontariste;9.039563839
+Panneau Photovoltaique;PV_RT2020_CURZAY-SUR-VONNE Curzay-sur-Vonn;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2026;S2_Volontariste;0.101351602
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2030;S2_Volontariste;1.448243254
+Panneau Photovoltaique;PV_RT2020_JARDRES Jardres;Electricite;JARDRES Jardres;2021;S2_Volontariste;0.300839002
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2021;S2_Volontariste;2.173598055
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Centre;Electricite;JAUNAY-CLAN Centre;2021;S2_Volontariste;0.136242539
+Panneau Photovoltaique;PV_Parcs_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2030;S2_Volontariste;8.113560051
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Centre;Electricite;JAUNAY-CLAN Centre;2030;S2_Volontariste;0.289516494
+Panneau Photovoltaique;PV_RT2020_BEAUMONT Beaumont;Electricite;BEAUMONT Beaumont;2021;S2_Volontariste;0.121065756
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2026;S2_Volontariste;0.332694361
+Panneau Photovoltaique;PV_RT2020_BEAUMONT Beaumont;Electricite;BEAUMONT Beaumont;2026;S2_Volontariste;0.196749056
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Quartier du Futurosc;Electricite;JAUNAY-CLAN Quartier du Futurosc;2030;S2_Volontariste;0.397730967
+Panneau Photovoltaique;PV_RT2020_BONNES Bonnes;Electricite;BONNES Bonnes;2030;S2_Volontariste;0.26541631
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2030;S2_Volontariste;0.291113479
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Bizais-Pepiniere;Electricite;BUXEROLLES Bizais-Pepiniere;2026;S2_Volontariste;0.14119065
+Panneau Photovoltaique;PV_RT2020_LA-CHAPELLE-MOULIERE La Chapelle;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2021;S2_Volontariste;0.023257618
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Centre;Electricite;BUXEROLLES Centre;2021;S2_Volontariste;0.093524752
+Panneau Photovoltaique;PV_RT2020_LA-PUYE La Puye;Electricite;LA-PUYE La Puye;2030;S2_Volontariste;0.156935465
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Centre;Electricite;BUXEROLLES Centre;2026;S2_Volontariste;0.15197834
+Panneau Photovoltaique;PV_RT2020_LAVOUX Lavoux;Electricite;LAVOUX Lavoux;2021;S2_Volontariste;0.247543318
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2021;S2_Volontariste;0.160484782
+Panneau Photovoltaique;PV_RT2020_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2030;S2_Volontariste;0.251670981
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2030;S2_Volontariste;0.582594182
+Panneau Photovoltaique;PV_RT2020_MARIGNY-BRIZAY Marigny-Brizay;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2026;S2_Volontariste;0.515387679
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2021;S2_Volontariste;0.378813101
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2021;S2_Volontariste;0.125464082
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Centre Ville Saint-Mar;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2021;S2_Volontariste;0.057401458
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2030;S2_Volontariste;0.266603958
+Panneau Photovoltaique;PV_RT2020_CLOUE Cloue;Electricite;CLOUE Cloue;2021;S2_Volontariste;0.009737641
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2021;S2_Volontariste;0.087045059
+Panneau Photovoltaique;PV_RT2020_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2026;S2_Volontariste;0.060496777
+Panneau Photovoltaique;PV_RT2020_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2026;S2_Volontariste;0.231412144
+Panneau Photovoltaique;PV_RT2020_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2030;S2_Volontariste;0.079113188
+Panneau Photovoltaique;PV_RT2020_POITIERS Bel-Air;Electricite;POITIERS Bel-Air;2030;S2_Volontariste;0.051157008
+Panneau Photovoltaique;PV_RT2020_CROUTELLE Croutelle;Electricite;CROUTELLE Croutelle;2026;S2_Volontariste;0.114973969
+Panneau Photovoltaique;PV_RT2020_POITIERS Bellejouanne;Electricite;POITIERS Bellejouanne;2026;S2_Volontariste;0.032190835
+Panneau Photovoltaique;PV_RT2020_CROUTELLE Croutelle;Electricite;CROUTELLE Croutelle;2030;S2_Volontariste;0.150350103
+Panneau Photovoltaique;PV_RT2020_POITIERS Bellejouanne;Electricite;POITIERS Bellejouanne;2030;S2_Volontariste;0.042314439
+Panneau Photovoltaique;PV_RT2020_JARDRES Jardres;Electricite;JARDRES Jardres;2030;S2_Volontariste;0.639399864
+Panneau Photovoltaique;PV_RT2020_POITIERS Blossac-Saint Hilaire;Electricite;POITIERS Blossac-Saint Hilaire;2030;S2_Volontariste;0.144006147
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Centre;Electricite;JAUNAY-CLAN Centre;2026;S2_Volontariste;0.221393998
+Panneau Photovoltaique;PV_RT2020_POITIERS Cathedrale;Electricite;POITIERS Cathedrale;2021;S2_Volontariste;0.025418623
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Quartier du Futurosc;Electricite;JAUNAY-CLAN Quartier du Futurosc;2026;S2_Volontariste;0.304142583
+Panneau Photovoltaique;PV_RT2020_POITIERS Cathedrale;Electricite;POITIERS Cathedrale;2026;S2_Volontariste;0.04130699
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2021;S2_Volontariste;0.136994578
+Panneau Photovoltaique;PV_RT2020_POITIERS Couronneries-Nimegue;Electricite;POITIERS Couronneries-Nimegue;2030;S2_Volontariste;0.113404915
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2026;S2_Volontariste;0.22261619
+Panneau Photovoltaique;PV_RT2020_POITIERS Ganterie;Electricite;POITIERS Ganterie;2026;S2_Volontariste;0.236392293
+Panneau Photovoltaique;PV_RT2020_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2021;S2_Volontariste;0.000461491
+Panneau Photovoltaique;PV_RT2020_POITIERS Grand Maison;Electricite;POITIERS Grand Maison;2030;S2_Volontariste;0.005311851
+Panneau Photovoltaique;PV_RT2020_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2026;S2_Volontariste;0.000749923
+Panneau Photovoltaique;PV_RT2020_POITIERS Hotel de Ville;Electricite;POITIERS Hotel de Ville;2026;S2_Volontariste;0.48071926
+Panneau Photovoltaique;PV_RT2020_LA-CHAPELLE-MOULIERE La Chapelle;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2026;S2_Volontariste;0.036262368
+Panneau Photovoltaique;PV_RT2020_POITIERS La Plaine;Electricite;POITIERS La Plaine;2021;S2_Volontariste;0.021971742
+Panneau Photovoltaique;PV_RT2020_LA-CHAPELLE-MOULIERE La Chapelle;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2030;S2_Volontariste;0.047420799
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Rocs;Electricite;POITIERS Les Rocs;2030;S2_Volontariste;0.074465054
+Panneau Photovoltaique;PV_RT2020_LA-PUYE La Puye;Electricite;LA-PUYE La Puye;2021;S2_Volontariste;0.073853896
+Panneau Photovoltaique;PV_RT2020_POITIERS Montmidi;Electricite;POITIERS Montmidi;2026;S2_Volontariste;0.041332609
+Panneau Photovoltaique;PV_RT2020_LAVOUX Lavoux;Electricite;LAVOUX Lavoux;2030;S2_Volontariste;0.526004203
+Panneau Photovoltaique;PV_RT2020_POITIERS Provence;Electricite;POITIERS Provence;2021;S2_Volontariste;0.042395213
+Panneau Photovoltaique;PV_RT2020_LIGUGE Liguge;Electricite;LIGUGE Liguge;2026;S2_Volontariste;0.090185663
+Panneau Photovoltaique;PV_RT2020_POITIERS Provence;Electricite;POITIERS Provence;2026;S2_Volontariste;0.068897101
+Panneau Photovoltaique;PV_RT2020_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2026;S2_Volontariste;0.192458245
+Panneau Photovoltaique;PV_RT2020_POITIERS Quatre Roues-Les Dunes;Electricite;POITIERS Quatre Roues-Les Dunes;2026;S2_Volontariste;0.102759074
+Panneau Photovoltaique;PV_RT2020_MONTAMISE Montamise;Electricite;MONTAMISE Montamise;2026;S2_Volontariste;0.064233856
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Cyprien;Electricite;POITIERS Saint-Cyprien;2021;S2_Volontariste;0.017629003
+Panneau Photovoltaique;PV_RT2020_POITIERS Alienor d'Aquitaine;Electricite;POITIERS Alienor d'Aquitaine;2026;S2_Volontariste;0.300936962
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;0.160110343
+Panneau Photovoltaique;PV_RT2020_POITIERS Blossac-Saint Hilaire;Electricite;POITIERS Blossac-Saint Hilaire;2026;S2_Volontariste;0.110216773
+Panneau Photovoltaique;PV_RT2020_POITIERS Touffenet;Electricite;POITIERS Touffenet;2026;S2_Volontariste;0.037680708
+Panneau Photovoltaique;PV_RT2020_POITIERS Carnot;Electricite;POITIERS Carnot;2030;S2_Volontariste;0.067335387
+Panneau Photovoltaique;PV_RT2020_ROUILLE Rouille;Electricite;ROUILLE Rouille;2030;S2_Volontariste;0.361672391
+Panneau Photovoltaique;PV_RT2020_POITIERS Cathedrale;Electricite;POITIERS Cathedrale;2030;S2_Volontariste;0.054013666
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2021;S2_Volontariste;0.08725142
+Panneau Photovoltaique;PV_RT2020_POITIERS Chilvert;Electricite;POITIERS Chilvert;2030;S2_Volontariste;0.046915024
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2030;S2_Volontariste;0.171940067
+Panneau Photovoltaique;PV_RT2020_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2026;S2_Volontariste;0.049978257
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2021;S2_Volontariste;0.06683862
+Panneau Photovoltaique;PV_RT2020_POITIERS Couronneries-Europe;Electricite;POITIERS Couronneries-Europe;2026;S2_Volontariste;0.051753272
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2030;S2_Volontariste;0.142059098
+Panneau Photovoltaique;PV_RT2020_POITIERS Grand Large;Electricite;POITIERS Grand Large;2026;S2_Volontariste;0.070059757
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2021;S2_Volontariste;0.127899115
+Panneau Photovoltaique;PV_RT2020_POITIERS Hotel de Ville;Electricite;POITIERS Hotel de Ville;2021;S2_Volontariste;0.295827246
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2030;S2_Volontariste;0.27174844
+Panneau Photovoltaique;PV_RT2020_POITIERS Iassi;Electricite;POITIERS Iassi;2030;S2_Volontariste;0.00344559
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2026;S2_Volontariste;0.023841905
+Panneau Photovoltaique;PV_RT2020_POITIERS Le Breuil-Mingot;Electricite;POITIERS Le Breuil-Mingot;2021;S2_Volontariste;0.015871681
+Panneau Photovoltaique;PV_RT2020_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2030;S2_Volontariste;0.454551713
+Panneau Photovoltaique;PV_RT2020_POITIERS Le Breuil-Mingot;Electricite;POITIERS Le Breuil-Mingot;2030;S2_Volontariste;0.034322591
+Panneau Photovoltaique;PV_RT2020_SAINTE-RADEGONDE Sainte-Radegond;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2021;S2_Volontariste;0.290475113
+Panneau Photovoltaique;PV_RT2020_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2021;S2_Volontariste;0.013301151
+Panneau Photovoltaique;PV_RT2020_SANXAY Sanxay;Electricite;SANXAY Sanxay;2021;S2_Volontariste;0.019353363
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Cours;Electricite;POITIERS Les Cours;2030;S2_Volontariste;0.014352273
+Panneau Photovoltaique;PV_RT2020_SEVRES-ANXAUMONT Sevres-Anxaumon;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2026;S2_Volontariste;0.270092262
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2026;S2_Volontariste;0.109833077
+Panneau Photovoltaique;PV_ToitureExistante_BEAUMONT Beaumont;Electricite;BEAUMONT Beaumont;2021;S2_Volontariste;0.935775144
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Feuillants;Electricite;POITIERS Les Feuillants;2026;S2_Volontariste;0.042586897
+Panneau Photovoltaique;PV_ToitureExistante_BIGNOUX Bignoux;Electricite;BIGNOUX Bignoux;2026;S2_Volontariste;0.84141996
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Rocs;Electricite;POITIERS Les Rocs;2026;S2_Volontariste;0.056943744
+Panneau Photovoltaique;PV_ToitureExistante_BONNES Bonnes;Electricite;BONNES Bonnes;2030;S2_Volontariste;1.310292482
+Panneau Photovoltaique;PV_RT2020_POITIERS Mileterie;Electricite;POITIERS Mileterie;2026;S2_Volontariste;0.074126324
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2030;S2_Volontariste;2.867176252
+Panneau Photovoltaique;PV_RT2020_POITIERS Montmidi;Electricite;POITIERS Montmidi;2021;S2_Volontariste;0.025435271
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2021;S2_Volontariste;1.429123858
+Panneau Photovoltaique;PV_RT2020_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2021;S2_Volontariste;0.074044466
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2026;S2_Volontariste;2.322326269
+Panneau Photovoltaique;PV_RT2020_POITIERS Pointe a Miteau;Electricite;POITIERS Pointe a Miteau;2030;S2_Volontariste;0.157344363
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Centre Ville Saint-Mar;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2030;S2_Volontariste;2.873640298
+Panneau Photovoltaique;PV_RT2020_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2021;S2_Volontariste;0.091235706
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Pouzioux;Electricite;CHAUVIGNY Pouzioux;2026;S2_Volontariste;0.554749288
+Panneau Photovoltaique;PV_RT2020_POITIERS Provence;Electricite;POITIERS Provence;2030;S2_Volontariste;0.090093356
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Rive Gauche;Electricite;CHAUVIGNY Rive Gauche;2030;S2_Volontariste;2.223879541
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Cyprien;Electricite;POITIERS Saint-Cyprien;2026;S2_Volontariste;0.028654433
+Panneau Photovoltaique;PV_ToitureExistante_CROUTELLE Croutelle;Electricite;CROUTELLE Croutelle;2030;S2_Volontariste;0.414733793
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Cyprien;Electricite;POITIERS Saint-Cyprien;2030;S2_Volontariste;0.037459005
+Panneau Photovoltaique;PV_ToitureExistante_DISSAY Dissay;Electricite;DISSAY Dissay;2021;S2_Volontariste;1.652967217
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Eloi-Mandela;Electricite;POITIERS Saint-Eloi-Mandela;2021;S2_Volontariste;0.029485031
+Panneau Photovoltaique;PV_ToitureExistante_DISSAY Dissay;Electricite;DISSAY Dissay;2030;S2_Volontariste;3.512555336
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Eloi-Mandela;Electricite;POITIERS Saint-Eloi-Mandela;2030;S2_Volontariste;0.062658496
+Panneau Photovoltaique;PV_ToitureExistante_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2030;S2_Volontariste;3.741072157
+Panneau Photovoltaique;PV_RT2020_POITIERS Sainte-Croix;Electricite;POITIERS Sainte-Croix;2030;S2_Volontariste;0.581860185
+Panneau Photovoltaique;PV_ToitureExistante_JARDRES Jardres;Electricite;JARDRES Jardres;2030;S2_Volontariste;1.684891926
+Panneau Photovoltaique;PV_RT2020_POUILLE Pouille;Electricite;POUILLE Pouille;2030;S2_Volontariste;0.033717446
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Centre;Electricite;JAUNAY-CLAN Centre;2021;S2_Volontariste;0.182297523
+Panneau Photovoltaique;PV_RT2020_ROUILLE Rouille;Electricite;ROUILLE Rouille;2026;S2_Volontariste;0.276576583
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Centre;Electricite;JAUNAY-CLAN Centre;2030;S2_Volontariste;0.387382237
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2030;S2_Volontariste;0.031177884
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2030;S2_Volontariste;2.071709582
+Panneau Photovoltaique;PV_RT2020_SAINT-CYR Saint-Cyr;Electricite;SAINT-CYR Saint-Cyr;2021;S2_Volontariste;0.064138157
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2026;S2_Volontariste;0.554208
+Panneau Photovoltaique;PV_RT2020_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2021;S2_Volontariste;0.213909545
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2030;S2_Volontariste;0.724733539
+Panneau Photovoltaique;PV_RT2020_SAINT-JULIEN-L'ARS Saint-Julien-;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2026;S2_Volontariste;0.024358986
+Panneau Photovoltaique;PV_ToitureExistante_LA-PUYE La Puye;Electricite;LA-PUYE La Puye;2021;S2_Volontariste;0.607767389
+Panneau Photovoltaique;PV_RT2020_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2021;S2_Volontariste;0.041977644
+Panneau Photovoltaique;PV_ToitureExistante_LA-PUYE La Puye;Electricite;LA-PUYE La Puye;2026;S2_Volontariste;0.987622007
+Panneau Photovoltaique;PV_RT2020_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2026;S2_Volontariste;0.068211099
+Panneau Photovoltaique;PV_ToitureExistante_MIGNALOUX-BEAUVOIR Mignaloux-Bea;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2030;S2_Volontariste;4.899670986
+Panneau Photovoltaique;PV_RT2020_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2030;S2_Volontariste;0.08919641
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2030;S2_Volontariste;2.187865871
+Panneau Photovoltaique;PV_RT2020_SAINTE-RADEGONDE Sainte-Radegond;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2026;S2_Volontariste;0.472046365
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Nanteuil-Les Roch;Electricite;MIGNE-AUXANCES Nanteuil-Les Roch;2021;S2_Volontariste;0.68051293
+Panneau Photovoltaique;PV_RT2020_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2030;S2_Volontariste;0.916828927
+Panneau Photovoltaique;PV_ToitureExistante_MONTAMISE Montamise;Electricite;MONTAMISE Montamise;2021;S2_Volontariste;1.815189763
+Panneau Photovoltaique;PV_ToitureExistante_BEAUMONT Beaumont;Electricite;BEAUMONT Beaumont;2030;S2_Volontariste;1.988522181
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2021;S2_Volontariste;0.672038872
+Panneau Photovoltaique;PV_ToitureExistante_BERUGES Beruges;Electricite;BERUGES Beruges;2026;S2_Volontariste;1.292019076
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Bel-Air;Electricite;POITIERS Bel-Air;2026;S2_Volontariste;0.543789028
+Panneau Photovoltaique;PV_ToitureExistante_BIARD Biard;Electricite;BIARD Biard;2026;S2_Volontariste;1.933131814
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Bellejouanne;Electricite;POITIERS Bellejouanne;2021;S2_Volontariste;0.351074147
+Panneau Photovoltaique;PV_ToitureExistante_BIARD Biard;Electricite;BIARD Biard;2030;S2_Volontariste;2.527941603
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2021;S2_Volontariste;0.072355486
+Panneau Photovoltaique;PV_ToitureExistante_BONNES Bonnes;Electricite;BONNES Bonnes;2021;S2_Volontariste;0.616608227
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Ganterie;Electricite;POITIERS Ganterie;2026;S2_Volontariste;0.594764367
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Bizais-Pepiniere;Electricite;BUXEROLLES Bizais-Pepiniere;2021;S2_Volontariste;0.961877342
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2021;S2_Volontariste;0.708527653
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Bizais-Pepiniere;Electricite;BUXEROLLES Bizais-Pepiniere;2030;S2_Volontariste;2.043989352
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Gibauderie;Electricite;POITIERS Gibauderie;2026;S2_Volontariste;1.151357436
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2021;S2_Volontariste;1.349259413
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Grand Large;Electricite;POITIERS Grand Large;2030;S2_Volontariste;0.839842627
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2026;S2_Volontariste;0.739072748
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Grand Maison;Electricite;POITIERS Grand Maison;2026;S2_Volontariste;0.481498726
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2026;S2_Volontariste;3.051774656
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Le Breuil-Mingot;Electricite;POITIERS Le Breuil-Mingot;2026;S2_Volontariste;0.68612108
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2030;S2_Volontariste;3.990782242
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Cours;Electricite;POITIERS Les Cours;2021;S2_Volontariste;0.373767786
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Centre Ville Saint-Mar;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2026;S2_Volontariste;2.19748964
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Cours;Electricite;POITIERS Les Cours;2026;S2_Volontariste;0.607372652
+Panneau Photovoltaique;PV_ToitureExistante_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2021;S2_Volontariste;0.875311579
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2030;S2_Volontariste;2.34126386
+Panneau Photovoltaique;PV_ToitureExistante_CROUTELLE Croutelle;Electricite;CROUTELLE Croutelle;2026;S2_Volontariste;0.317149371
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Rocs;Electricite;POITIERS Les Rocs;2026;S2_Volontariste;0.678659447
+Panneau Photovoltaique;PV_ToitureExistante_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2030;S2_Volontariste;1.327960037
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Montbernage;Electricite;POITIERS Montbernage;2030;S2_Volontariste;1.06938186
+Panneau Photovoltaique;PV_ToitureExistante_LA-CHAPELLE-MOULIERE La Chapelle;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2026;S2_Volontariste;0.66542215
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2026;S2_Volontariste;2.06966123
+Panneau Photovoltaique;PV_ToitureExistante_LA-CHAPELLE-MOULIERE La Chapelle;Electricite;LA-CHAPELLE-MOULIERE La Chapelle;2030;S2_Volontariste;0.870167427
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2030;S2_Volontariste;2.70648007
+Panneau Photovoltaique;PV_ToitureExistante_LA-PUYE La Puye;Electricite;LA-PUYE La Puye;2030;S2_Volontariste;1.291505701
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Provence;Electricite;POITIERS Provence;2026;S2_Volontariste;0.20531777
+Panneau Photovoltaique;PV_ToitureExistante_LINIERS Liniers;Electricite;LINIERS Liniers;2030;S2_Volontariste;0.914452251
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Quatre Roues-Les Dunes;Electricite;POITIERS Quatre Roues-Les Dunes;2030;S2_Volontariste;0.149035697
+Panneau Photovoltaique;PV_ToitureExistante_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2030;S2_Volontariste;3.228668013
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Touffenet;Electricite;POITIERS Touffenet;2021;S2_Volontariste;0.598331307
+Panneau Photovoltaique;PV_ToitureExistante_MARIGNY-BRIZAY Marigny-Brizay;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2026;S2_Volontariste;0.941404317
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2021;S2_Volontariste;0.512665827
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2030;S2_Volontariste;3.40025171
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2030;S2_Volontariste;1.098518869
+Panneau Photovoltaique;PV_ToitureExistante_MONTAMISE Montamise;Electricite;MONTAMISE Montamise;2026;S2_Volontariste;2.949683365
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2030;S2_Volontariste;2.470754619
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Alienor d'Aquitaine;Electricite;POITIERS Alienor d'Aquitaine;2021;S2_Volontariste;0.213960717
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-CYR Saint-Cyr;Electricite;SAINT-CYR Saint-Cyr;2021;S2_Volontariste;0.435074351
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Bel-Air;Electricite;POITIERS Bel-Air;2030;S2_Volontariste;0.711108729
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-JULIEN-L'ARS Saint-Julien-;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2021;S2_Volontariste;1.214971051
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Couronneries-Europe;Electricite;POITIERS Couronneries-Europe;2030;S2_Volontariste;0.726423266
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-JULIEN-L'ARS Saint-Julien-;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2030;S2_Volontariste;2.581813484
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Couronneries-Nimegue;Electricite;POITIERS Couronneries-Nimegue;2026;S2_Volontariste;0.402922692
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2026;S2_Volontariste;2.213399895
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Couronneries-Nimegue;Electricite;POITIERS Couronneries-Nimegue;2030;S2_Volontariste;0.526898905
+Panneau Photovoltaique;PV_ToitureExistante_SANXAY Sanxay;Electricite;SANXAY Sanxay;2021;S2_Volontariste;0.498365817
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Grand Maison;Electricite;POITIERS Grand Maison;2021;S2_Volontariste;0.296306908
+Panneau Photovoltaique;PV_ToitureExistante_SANXAY Sanxay;Electricite;SANXAY Sanxay;2026;S2_Volontariste;0.809844453
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Grand Maison;Electricite;POITIERS Grand Maison;2030;S2_Volontariste;0.62965218
+Panneau Photovoltaique;PV_ToitureExistante_SEVRES-ANXAUMONT Sevres-Anxaumon;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2026;S2_Volontariste;1.463788908
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Iassi;Electricite;POITIERS Iassi;2021;S2_Volontariste;0.340428052
+Panneau Photovoltaique;PV_ToitureExistante_SEVRES-ANXAUMONT Sevres-Anxaumon;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2030;S2_Volontariste;1.914185495
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Iassi;Electricite;POITIERS Iassi;2030;S2_Volontariste;0.72340961
+UIOM;UIOM;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2013;2013;8.0
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2026;S2_Volontariste;1.918272567
+UIOM;UIOM;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2021;S2_Volontariste;8.0
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Plaine;Electricite;POITIERS La Plaine;2021;S2_Volontariste;0.177314307
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Cours;Electricite;POITIERS Les Cours;2030;S2_Volontariste;0.794256545
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2021;S2_Volontariste;1.101771228
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Templiers;Electricite;POITIERS Les Templiers;2030;S2_Volontariste;0.739551177
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Mileterie;Electricite;POITIERS Mileterie;2021;S2_Volontariste;0.888489034
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Mileterie;Electricite;POITIERS Mileterie;2030;S2_Volontariste;1.888039197
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Montbernage;Electricite;POITIERS Montbernage;2026;S2_Volontariste;0.817762599
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Quatre Roues-Les Dunes;Electricite;POITIERS Quatre Roues-Les Dunes;2021;S2_Volontariste;0.070134446
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Cyprien;Electricite;POITIERS Saint-Cyprien;2030;S2_Volontariste;0.132169139
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;1.243160791
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Eloi-Fraternite;Electricite;POITIERS Saint-Eloi-Fraternite;2030;S2_Volontariste;1.625671804
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Eloi-Mandela;Electricite;POITIERS Saint-Eloi-Mandela;2026;S2_Volontariste;1.023918553
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Eloi-Mandela;Electricite;POITIERS Saint-Eloi-Mandela;2030;S2_Volontariste;1.338970416
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Bourg;Electricite;SAINT-BENOIT Bourg;2030;S2_Volontariste;1.089414882
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2026;S2_Volontariste;0.840043841
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2021;S2_Volontariste;0.153627824
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Ermitage;Electricite;SAINT-BENOIT Ermitage;2026;S2_Volontariste;0.249645213
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2026;S2_Volontariste;1.889400591
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2021;S2_Volontariste;0.153713273
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2026;S2_Volontariste;0.249784069
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-CYR Saint-Cyr;Electricite;SAINT-CYR Saint-Cyr;2026;S2_Volontariste;0.70699582
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2021;S2_Volontariste;1.983515638
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-JULIEN-L'ARS Saint-Julien-;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2026;S2_Volontariste;1.974327958
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-SAUVANT Saint-Sauvant;Electricite;SAINT-SAUVANT Saint-Sauvant;2021;S2_Volontariste;1.362092243
+Panneau Photovoltaique;PV_ToitureExistante_SAINTE-RADEGONDE Sainte-Radegond;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2021;S2_Volontariste;0.263631895
+Panneau Photovoltaique;PV_ToitureExistante_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2021;S2_Volontariste;2.893592428
+Biogaz;Biogaz;Electricite;SAINT-SAUVANT Saint-Sauvant;2030;S2_Volontariste;4.34
+Chaudiere Gaz;Chaudiere Gaz 1;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2013;2013;18.0
+Chaudiere Gaz;Chaudiere Gaz 2;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2013;2013;15.5
+Chaudiere Gaz;Chaudiere Gaz 2;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;15.5
+Eolien;Eolien ROUILLE;Electricite;ROUILLE Rouille;2021;S2_Volontariste;0.33
+Eolien;Eolien ROUILLE;Electricite;ROUILLE Rouille;2026;S2_Volontariste;0.33
+Eolien;Eolien_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2021;S2_Volontariste;7.058823529
+Eolien;Eolien_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2026;S2_Volontariste;11.470588235
+Eolien;Eolien_COULOMBIERS Coulombiers;Electricite;COULOMBIERS Coulombiers;2030;S2_Volontariste;15.0
+Eolien;Eolien_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2021;S2_Volontariste;7.058823529
+Eolien;Eolien_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2026;S2_Volontariste;11.470588235
+Hydraulique;Petit Hydraulique;Electricite;CHAUVIGNY Pouzioux;2021;S2_Volontariste;0.564705882
+Panneau Photovoltaique;PV BEAUMONT;Electricite;BEAUMONT Beaumont;2026;S2_Volontariste;0.99717
+Panneau Photovoltaique;PV BIGNOUX;Electricite;BIGNOUX Bignoux;2013;2013;0.03196
+Panneau Photovoltaique;PV BUXEROLLES;Electricite;BUXEROLLES Nord;2013;2013;0.15648
+Panneau Photovoltaique;PV BUXEROLLES;Electricite;BUXEROLLES Nord;2026;S2_Volontariste;0.15648
+Panneau Photovoltaique;PV CELLE-LEVESCAULT;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2021;S2_Volontariste;0.74967
+Panneau Photovoltaique;PV CHAUVIGNY;Electricite;CHAUVIGNY Centre Ville Saint-Mar;2030;S2_Volontariste;0.99652
+Panneau Photovoltaique;PV COULOMBIERS;Electricite;COULOMBIERS Coulombiers;2013;2013;0.01442
+Panneau Photovoltaique;PV COULOMBIERS;Electricite;COULOMBIERS Coulombiers;2021;S2_Volontariste;0.01442
+Panneau Photovoltaique;PV COULOMBIERS;Electricite;COULOMBIERS Coulombiers;2026;S2_Volontariste;0.01442
+Panneau Photovoltaique;PV CROUTELLE;Electricite;CROUTELLE Croutelle;2021;S2_Volontariste;0.01042
+Panneau Photovoltaique;PV DISSAY;Electricite;DISSAY Dissay;2021;S2_Volontariste;0.251956
+Panneau Photovoltaique;PV DISSAY;Electricite;DISSAY Dissay;2030;S2_Volontariste;0.251956
+Panneau Photovoltaique;PV JAUNAY-CLAN;Electricite;JAUNAY-CLAN Centre;2026;S2_Volontariste;0.51956
+Panneau Photovoltaique;PV LA-PUYE;Electricite;LA-PUYE La Puye;2013;2013;0.12903
+Panneau Photovoltaique;PV LA-PUYE;Electricite;LA-PUYE La Puye;2026;S2_Volontariste;0.12903
+Panneau Photovoltaique;PV LAVOUX;Electricite;LAVOUX Lavoux;2013;2013;0.03866
+Panneau Photovoltaique;PV LAVOUX;Electricite;LAVOUX Lavoux;2030;S2_Volontariste;0.03866
+Panneau Photovoltaique;PV LIGUGE;Electricite;LIGUGE Liguge;2030;S2_Volontariste;0.46331
+Panneau Photovoltaique;PV LINIERS;Electricite;LINIERS Liniers;2030;S2_Volontariste;0.02704
+Panneau Photovoltaique;PV MONTAMISE;Electricite;MONTAMISE Montamise;2021;S2_Volontariste;0.18282
+Panneau Photovoltaique;PV MONTAMISE;Electricite;MONTAMISE Montamise;2026;S2_Volontariste;0.18282
+Panneau Photovoltaique;PV POUILLE;Electricite;POUILLE Pouille;2013;2013;0.17216
+Panneau Photovoltaique;PV ROUILLE;Electricite;ROUILLE Rouille;2026;S2_Volontariste;1.18403
+Panneau Photovoltaique;PV ROUILLE;Electricite;ROUILLE Rouille;2030;S2_Volontariste;1.18403
+Panneau Photovoltaique;PV SAINT-BENOIT;Electricite;SAINT-BENOIT Bourg;2021;S2_Volontariste;0.62015
+Panneau Photovoltaique;PV SAINT-SAUVANT;Electricite;SAINT-SAUVANT Saint-Sauvant;2021;S2_Volontariste;0.85161
+Panneau Photovoltaique;PV SAINT-SAUVANT;Electricite;SAINT-SAUVANT Saint-Sauvant;2026;S2_Volontariste;0.85161
+Panneau Photovoltaique;PV SANXAY;Electricite;SANXAY Sanxay;2013;2013;0.41021
+Panneau Photovoltaique;PV SANXAY;Electricite;SANXAY Sanxay;2021;S2_Volontariste;0.41021
+Panneau Photovoltaique;PV SAVIGNY-LEVESCAULT;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2021;S2_Volontariste;0.03028
+Panneau Photovoltaique;PV TERCE;Electricite;TERCE Terce;2013;2013;0.28052
+Panneau Photovoltaique;PV_Ombrieres_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2030;S2_Volontariste;0.25136517
+Panneau Photovoltaique;PV_Ombrieres_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2026;S2_Volontariste;0.358155601
+Panneau Photovoltaique;PV_Ombrieres_JAUNAY-CLAN Zone d'Activites Fut;Electricite;JAUNAY-CLAN Zone d'Activites Fut;2026;S2_Volontariste;0.158469892
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2026;S2_Volontariste;0.595296764
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Grand Large;Electricite;POITIERS Grand Large;2026;S2_Volontariste;0.09910403
+Panneau Photovoltaique;PV_Ombrieres_POITIERS La Republique;Electricite;POITIERS La Republique;2030;S2_Volontariste;0.500735417
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2026;S2_Volontariste;0.378772546
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Mileterie;Electricite;POITIERS Mileterie;2021;S2_Volontariste;0.438346869
+Panneau Photovoltaique;PV_Ombrieres_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2026;S2_Volontariste;0.741878003
+Panneau Photovoltaique;PV_Ombrieres_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2026;S2_Volontariste;0.59810611
+Panneau Photovoltaique;PV_Ombrieres_SAINT-BENOIT Za du Grand Large;Electricite;SAINT-BENOIT Za du Grand Large;2030;S2_Volontariste;0.160109742
+Panneau Photovoltaique;PV_Ombrieres_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2021;S2_Volontariste;0.060624422
+Panneau Photovoltaique;PV_Parcs_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2021;S2_Volontariste;1.108151404
+Panneau Photovoltaique;PV_Parcs_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2021;S2_Volontariste;8.773330395
+Panneau Photovoltaique;PV_Parcs_POITIERS Chilvert;Electricite;POITIERS Chilvert;2030;S2_Volontariste;0.182841512
+Panneau Photovoltaique;PV_Parcs_POITIERS La Republique;Electricite;POITIERS La Republique;2026;S2_Volontariste;16.331483518
+Panneau Photovoltaique;PV_Parcs_POITIERS Les Cours;Electricite;POITIERS Les Cours;2021;S2_Volontariste;4.330271089
+Panneau Photovoltaique;PV_Parcs_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2021;S2_Volontariste;4.552317707
+Panneau Photovoltaique;PV_Parcs_ROUILLE Rouille;Electricite;ROUILLE Rouille;2021;S2_Volontariste;0.131523401
+Panneau Photovoltaique;PV_Parcs_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2026;S2_Volontariste;1.107480135
+Panneau Photovoltaique;PV_Parcs_SAINT-GEORGES-LES-BAILLARGEAUX S;Electricite;SAINT-GEORGES-LES-BAILLARGEAUX S;2026;S2_Volontariste;11.702201848
+Panneau Photovoltaique;PV_RT2020_BERUGES Beruges;Electricite;BERUGES Beruges;2021;S2_Volontariste;0.101597771
+Panneau Photovoltaique;PV_RT2020_BERUGES Beruges;Electricite;BERUGES Beruges;2026;S2_Volontariste;0.173479954
+Panneau Photovoltaique;PV_RT2020_BIARD Biard;Electricite;BIARD Biard;2030;S2_Volontariste;0.304666455
+Panneau Photovoltaique;PV_RT2020_BIGNOUX Bignoux;Electricite;BIGNOUX Bignoux;2021;S2_Volontariste;0.081388025
+Panneau Photovoltaique;PV_RT2020_BONNES Bonnes;Electricite;BONNES Bonnes;2026;S2_Volontariste;0.202959107
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Bizais-Pepiniere;Electricite;BUXEROLLES Bizais-Pepiniere;2021;S2_Volontariste;0.08687781
+Panneau Photovoltaique;PV_RT2020_BUXEROLLES Nord;Electricite;BUXEROLLES Nord;2026;S2_Volontariste;0.260805707
+Panneau Photovoltaique;PV_RT2020_CELLE-LEVESCAULT Celle-Levescaul;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2021;S2_Volontariste;0.081346043
+Panneau Photovoltaique;PV_RT2020_CELLE-LEVESCAULT Celle-Levescaul;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2030;S2_Volontariste;0.172889284
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2026;S2_Volontariste;0.615643405
+Panneau Photovoltaique;PV_RT2020_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2026;S2_Volontariste;0.154867909
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Pouzioux;Electricite;CHAUVIGNY Pouzioux;2021;S2_Volontariste;0.067625134
+Panneau Photovoltaique;PV_RT2020_CHAUVIGNY Pouzioux;Electricite;CHAUVIGNY Pouzioux;2030;S2_Volontariste;0.143679764
+Panneau Photovoltaique;PV_RT2020_CROUTELLE Croutelle;Electricite;CROUTELLE Croutelle;2021;S2_Volontariste;0.070753486
+Panneau Photovoltaique;PV_RT2020_CURZAY-SUR-VONNE Curzay-sur-Vonn;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2030;S2_Volontariste;0.132530195
+Panneau Photovoltaique;PV_RT2020_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2021;S2_Volontariste;0.204722856
+Panneau Photovoltaique;PV_RT2020_LA-PUYE La Puye;Electricite;LA-PUYE La Puye;2026;S2_Volontariste;0.120061867
+Panneau Photovoltaique;PV_RT2020_LINIERS Liniers;Electricite;LINIERS Liniers;2021;S2_Volontariste;0.098855893
+Panneau Photovoltaique;PV_RT2020_LINIERS Liniers;Electricite;LINIERS Liniers;2026;S2_Volontariste;0.160655449
+Panneau Photovoltaique;PV_RT2020_MARIGNY-BRIZAY Marigny-Brizay;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2021;S2_Volontariste;0.317135027
+Panneau Photovoltaique;PV_RT2020_MIGNALOUX-BEAUVOIR Mignaloux-Bea;Electricite;MIGNALOUX-BEAUVOIR Mignaloux-Bea;2026;S2_Volontariste;0.2012452
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2026;S2_Volontariste;0.203876025
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2030;S2_Volontariste;0.184971376
+Panneau Photovoltaique;PV_RT2020_MIGNE-AUXANCES Nanteuil-Les Roch;Electricite;MIGNE-AUXANCES Nanteuil-Les Roch;2030;S2_Volontariste;0.524884039
+Panneau Photovoltaique;PV_RT2020_MONTAMISE Montamise;Electricite;MONTAMISE Montamise;2021;S2_Volontariste;0.039514725
+Panneau Photovoltaique;PV_RT2020_MONTAMISE Montamise;Electricite;MONTAMISE Montamise;2030;S2_Volontariste;0.083957215
+Panneau Photovoltaique;PV_RT2020_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2030;S2_Volontariste;0.302617814
+Panneau Photovoltaique;PV_RT2020_POITIERS Bel-Air;Electricite;POITIERS Bel-Air;2026;S2_Volontariste;0.039128957
+Panneau Photovoltaique;PV_RT2020_POITIERS Clos-Gauthier Les Sable;Electricite;POITIERS Clos-Gauthier Les Sable;2030;S2_Volontariste;0.065307396
+Panneau Photovoltaique;PV_RT2020_POITIERS Ganterie;Electricite;POITIERS Ganterie;2030;S2_Volontariste;0.309173099
+Panneau Photovoltaique;PV_RT2020_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2026;S2_Volontariste;0.054420466
+Panneau Photovoltaique;PV_RT2020_POITIERS La Demi-Lune;Electricite;POITIERS La Demi-Lune;2030;S2_Volontariste;0.0711662
+Panneau Photovoltaique;PV_RT2020_POITIERS La Republique;Electricite;POITIERS La Republique;2026;S2_Volontariste;0.312806165
+Panneau Photovoltaique;PV_RT2020_POITIERS La Republique;Electricite;POITIERS La Republique;2030;S2_Volontariste;0.40906035
+Panneau Photovoltaique;PV_RT2020_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2030;S2_Volontariste;0.028266175
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Cours;Electricite;POITIERS Les Cours;2026;S2_Volontariste;0.01097464
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2030;S2_Volontariste;0.14362864
+Panneau Photovoltaique;PV_RT2020_POITIERS Les Feuillants;Electricite;POITIERS Les Feuillants;2030;S2_Volontariste;0.055690569
+Panneau Photovoltaique;PV_RT2020_POITIERS Mileterie;Electricite;POITIERS Mileterie;2030;S2_Volontariste;0.096886531
+Panneau Photovoltaique;PV_RT2020_POITIERS Pres-Mignons;Electricite;POITIERS Pres-Mignons;2030;S2_Volontariste;0.193953962
+Panneau Photovoltaique;PV_RT2020_POITIERS Quatre Roues-Les Dunes;Electricite;POITIERS Quatre Roues-Les Dunes;2021;S2_Volontariste;0.063087196
+Panneau Photovoltaique;PV_RT2020_POITIERS Quatre Roues-Les Dunes;Electricite;POITIERS Quatre Roues-Les Dunes;2030;S2_Volontariste;0.13390162
+Panneau Photovoltaique;PV_RT2020_POITIERS Saint-Eloi-Mandela;Electricite;POITIERS Saint-Eloi-Mandela;2026;S2_Volontariste;0.047914464
+Panneau Photovoltaique;PV_RT2020_POITIERS Sainte-Croix;Electricite;POITIERS Sainte-Croix;2021;S2_Volontariste;0.273370734
+Panneau Photovoltaique;PV_RT2020_POITIERS Sainte-Croix;Electricite;POITIERS Sainte-Croix;2026;S2_Volontariste;0.444621108
+Panneau Photovoltaique;PV_RT2020_POITIERS Trois Quartiers;Electricite;POITIERS Trois Quartiers;2021;S2_Volontariste;0.101425695
+Panneau Photovoltaique;PV_RT2020_POITIERS Trois Quartiers;Electricite;POITIERS Trois Quartiers;2026;S2_Volontariste;0.164845425
+Panneau Photovoltaique;PV_RT2020_POUILLE Pouille;Electricite;POUILLE Pouille;2021;S2_Volontariste;0.01586559
+Panneau Photovoltaique;PV_RT2020_ROUILLE Rouille;Electricite;ROUILLE Rouille;2021;S2_Volontariste;0.170189244
+Panneau Photovoltaique;PV_RT2020_SAINT-BENOIT Gibauderie-Fontarna;Electricite;SAINT-BENOIT Gibauderie-Fontarna;2026;S2_Volontariste;0.207821
+Panneau Photovoltaique;PV_RT2020_SAINT-CYR Saint-Cyr;Electricite;SAINT-CYR Saint-Cyr;2030;S2_Volontariste;0.133830198
+Panneau Photovoltaique;PV_RT2020_SAINT-JULIEN-L'ARS Saint-Julien-;Electricite;SAINT-JULIEN-L'ARS Saint-Julien-;2030;S2_Volontariste;0.031854668
+Panneau Photovoltaique;PV_RT2020_SANXAY Sanxay;Electricite;SANXAY Sanxay;2030;S2_Volontariste;0.041128215
+Panneau Photovoltaique;PV_RT2020_SAVIGNY-LEVESCAULT Savigny-Leves;Electricite;SAVIGNY-LEVESCAULT Savigny-Leves;2021;S2_Volontariste;0.08377356
+Panneau Photovoltaique;PV_RT2020_SEVRES-ANXAUMONT Sevres-Anxaumon;Electricite;SEVRES-ANXAUMONT Sevres-Anxaumon;2021;S2_Volontariste;0.16618514
+Panneau Photovoltaique;PV_RT2020_TERCE Terce;Electricite;TERCE Terce;2026;S2_Volontariste;0.114522011
+Panneau Photovoltaique;PV_RT2020_TERCE Terce;Electricite;TERCE Terce;2030;S2_Volontariste;0.149764561
+Panneau Photovoltaique;PV_ToitureExistante_BEAUMONT Beaumont;Electricite;BEAUMONT Beaumont;2026;S2_Volontariste;1.520634609
+Panneau Photovoltaique;PV_ToitureExistante_BERUGES Beruges;Electricite;BERUGES Beruges;2021;S2_Volontariste;0.795088662
+Panneau Photovoltaique;PV_ToitureExistante_BIGNOUX Bignoux;Electricite;BIGNOUX Bignoux;2030;S2_Volontariste;1.100318409
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Centre;Electricite;BUXEROLLES Centre;2030;S2_Volontariste;1.050769788
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2021;S2_Volontariste;0.454813999
+Panneau Photovoltaique;PV_ToitureExistante_BUXEROLLES Planty-Amandiers;Electricite;BUXEROLLES Planty-Amandiers;2030;S2_Volontariste;0.966479747
+Panneau Photovoltaique;PV_ToitureExistante_CELLE-LEVESCAULT Celle-Levescaul;Electricite;CELLE-LEVESCAULT Celle-Levescaul;2026;S2_Volontariste;1.879714642
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2021;S2_Volontariste;0.944547499
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2026;S2_Volontariste;1.534889686
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Futuroscop;Electricite;CHASSENEUIL-DU-POITOU Futuroscop;2030;S2_Volontariste;2.007163435
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Les Portes;Electricite;CHASSENEUIL-DU-POITOU Les Portes;2030;S2_Volontariste;3.036888198
+Panneau Photovoltaique;PV_ToitureExistante_CHASSENEUIL-DU-POITOU Zone Urbai;Electricite;CHASSENEUIL-DU-POITOU Zone Urbai;2021;S2_Volontariste;1.878015173
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Pouzioux;Electricite;CHAUVIGNY Pouzioux;2021;S2_Volontariste;0.341384177
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Rive Gauche;Electricite;CHAUVIGNY Rive Gauche;2021;S2_Volontariste;1.046531549
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Rive Gauche;Electricite;CHAUVIGNY Rive Gauche;2026;S2_Volontariste;1.700613767
+Panneau Photovoltaique;PV_ToitureExistante_CHAUVIGNY Saint-Pierre;Electricite;CHAUVIGNY Saint-Pierre;2030;S2_Volontariste;1.1750205
+Panneau Photovoltaique;PV_ToitureExistante_CLOUE Cloue;Electricite;CLOUE Cloue;2030;S2_Volontariste;1.000319175
+Panneau Photovoltaique;PV_ToitureExistante_CURZAY-SUR-VONNE Curzay-sur-Vonn;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2021;S2_Volontariste;0.314107129
+Panneau Photovoltaique;PV_ToitureExistante_CURZAY-SUR-VONNE Curzay-sur-Vonn;Electricite;CURZAY-SUR-VONNE Curzay-sur-Vonn;2030;S2_Volontariste;0.667477649
+Panneau Photovoltaique;PV_ToitureExistante_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2021;S2_Volontariste;1.760504544
+Panneau Photovoltaique;PV_ToitureExistante_FONTAINE-LE-COMTE Fontaine-le-Co;Electricite;FONTAINE-LE-COMTE Fontaine-le-Co;2026;S2_Volontariste;2.860819885
+Panneau Photovoltaique;PV_ToitureExistante_JARDRES Jardres;Electricite;JARDRES Jardres;2021;S2_Volontariste;0.792890318
+Panneau Photovoltaique;PV_ToitureExistante_JARDRES Jardres;Electricite;JARDRES Jardres;2026;S2_Volontariste;1.288446767
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2021;S2_Volontariste;0.974922156
+Panneau Photovoltaique;PV_ToitureExistante_JAUNAY-CLAN Ecarts;Electricite;JAUNAY-CLAN Ecarts;2026;S2_Volontariste;1.584248504
+Panneau Photovoltaique;PV_ToitureExistante_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2021;S2_Volontariste;0.62492237
+Panneau Photovoltaique;PV_ToitureExistante_JAZENEUIL Jazeneuil;Electricite;JAZENEUIL Jazeneuil;2026;S2_Volontariste;1.015498852
+Panneau Photovoltaique;PV_ToitureExistante_LUSIGNAN Lusignan;Electricite;LUSIGNAN Lusignan;2021;S2_Volontariste;1.519373183
+Panneau Photovoltaique;PV_ToitureExistante_MARIGNY-BRIZAY Marigny-Brizay;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2021;S2_Volontariste;0.579325734
+Panneau Photovoltaique;PV_ToitureExistante_MARIGNY-BRIZAY Marigny-Brizay;Electricite;MARIGNY-BRIZAY Marigny-Brizay;2030;S2_Volontariste;1.231067184
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Auxances;Electricite;MIGNE-AUXANCES Auxances;2021;S2_Volontariste;1.029583939
+Panneau Photovoltaique;PV_ToitureExistante_MIGNE-AUXANCES Limbre-Moulinet;Electricite;MIGNE-AUXANCES Limbre-Moulinet;2026;S2_Volontariste;2.600192484
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Alienor d'Aquitaine;Electricite;POITIERS Alienor d'Aquitaine;2030;S2_Volontariste;0.454666524
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Beaulieu;Electricite;POITIERS Beaulieu;2030;S2_Volontariste;1.428082603
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Bellejouanne;Electricite;POITIERS Bellejouanne;2026;S2_Volontariste;0.570495489
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Bellejouanne;Electricite;POITIERS Bellejouanne;2030;S2_Volontariste;0.746032562
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Chilvert;Electricite;POITIERS Chilvert;2026;S2_Volontariste;0.917771285
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Grand Large;Electricite;POITIERS Grand Large;2021;S2_Volontariste;0.39522006
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Grand Large;Electricite;POITIERS Grand Large;2026;S2_Volontariste;0.642232597
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Plaine;Electricite;POITIERS La Plaine;2026;S2_Volontariste;0.288135749
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS La Plaine;Electricite;POITIERS La Plaine;2030;S2_Volontariste;0.376792903
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Le Porteau;Electricite;POITIERS Le Porteau;2021;S2_Volontariste;0.920825603
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Facultes;Electricite;POITIERS Les Facultes;2026;S2_Volontariste;1.790378246
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Les Templiers;Electricite;POITIERS Les Templiers;2026;S2_Volontariste;0.565539135
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Quatre Roues-Les Dunes;Electricite;POITIERS Quatre Roues-Les Dunes;2026;S2_Volontariste;0.113968474
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Saint-Eloi-Mandela;Electricite;POITIERS Saint-Eloi-Mandela;2021;S2_Volontariste;0.630103725
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Touffenet;Electricite;POITIERS Touffenet;2026;S2_Volontariste;0.972288374
+Panneau Photovoltaique;PV_ToitureExistante_POITIERS Touffenet;Electricite;POITIERS Touffenet;2030;S2_Volontariste;1.271454027
+Panneau Photovoltaique;PV_ToitureExistante_SAINT-BENOIT Chantejeau;Electricite;SAINT-BENOIT Chantejeau;2021;S2_Volontariste;0.516950056
+Panneau Photovoltaique;PV_ToitureExistante_SAINTE-RADEGONDE Sainte-Radegond;Electricite;SAINTE-RADEGONDE Sainte-Radegond;2026;S2_Volontariste;0.428401829
+Panneau Photovoltaique;PV_ToitureExistante_VOUNEUIL-SOUS-BIARD Vouneuil-sou;Electricite;VOUNEUIL-SOUS-BIARD Vouneuil-sou;2030;S2_Volontariste;6.148883909
+UIOM;UIOM;Chauffage Urbain;POITIERS Saint-Eloi-Fraternite;2026;S2_Volontariste;8.0

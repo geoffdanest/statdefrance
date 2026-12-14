@@ -1,0 +1,17 @@
+{
+  "source": "odisse",
+  "dataset_id": "odisse:ira-hospit-casgraves",
+  "title": "IRA National - Hospitalier - Cas graves",
+  "page": "https://odisse.santepubliquefrance.fr/explore/dataset/ira-hospit-casgraves/",
+  "organization": "Santé publique France",
+  "description": "Le réseau de services de réanimation sentinelles recueille et déclare les cas graves d'infections respiratoires aiguës (dont la grippe, la COVID-19, les infections à VRS et la bronchiolite), c'est-à-dire les cas admis en service de réanimation. La bronchiolite concerne les cas de moins de 2 ans, déclarés par les services de réanimation pédiatrique. Les cellules régionales de Santé publique France réceptionne les déclarations des services de réanimation. Elles sont ensuite traitées et agrégées au niveau national par l'unité REV (Maladies respiratoires et Vaccination). En 2025, 121 services de réanimation et 30 services de réanimation pédiatrique ont participé à la surveillance de ces cas graves. Les données de la semaine en cours ne sont pas consolidées. Les données sont agrégées en fonction des variables d'intérêt : pathogène identifié, genre, classe d'âge, statut vaccinal, syndrome de détresse respiratoire, comorbidités, assistance ou aide ventilatoire.",
+  "resource_title": "IRA National - Hospitalier - Cas graves",
+  "resource_url": "https://odisse.santepubliquefrance.fr/api/explore/v2.1/catalog/datasets/ira-hospit-casgraves/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-09T14:18:05+00:00",
+  "license": "Licence ouverte",
+  "origin": "theme",
+  "label": "Santé",
+  "query": "grippe",
+  "news": [],
+  "lecture": "CSV séparé par « ; »."
+}

@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "6b128edf38fe8d4218c49ced",
+  "title": "Compétences transférées à Morbihan Énergies",
+  "page": "https://www.data.gouv.fr/datasets/competences-transferees-a-morbihan-energies",
+  "organization": "Morbihan énergies",
+  "description": "Ce jeu de données recense les compétences transférées à Morbihan Énergies par les communes et les établissements publics de coopération intercommunale (EPCI) membres du syndicat.\n\nIl distingue la compétence obligatoire d’autorité organisatrice de la distribution publique d’électricité (AODE), transférée par l’ensemble des communes membres, et les compétences optionnelles relatives à la distribution publique de gaz, à la maintenance de l’éclairage public, à la maîtrise d’ouvrage des travaux d’éclairage public et aux infrastructures de recharge pour les véhicules électriques et hybrides.\n\nChaque enregistrement correspond à une compétence transférée par une collectivité. Les codes INSEE et les numéros SIREN permettent de croiser ces informations avec le jeu de données relatif aux membres de Morbihan Énergies et avec d’autres données territoriales.\n\nCe jeu de données permet de connaître le périmètre d’exercice des compétences de Morbihan Énergies sur son territoire et d’en suivre les évolutions.\n\nLes données sont actualisées en fonction des modifications des transferts de compétences.\n",
+  "resource_title": "competences-transferees-morbihan-energies.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/competences-transferees-a-morbihan-energies/244700cb-8bcb-4cb0-9516-93fb9a52f6ed/20261204-095856/competences-transferees-morbihan-energies.csv",
+  "last_modified": "2026-12-04T09:59:03.633000+00:00",
+  "license": "lov2",
+  "origin": "theme",
+  "label": "Énergie",
+  "query": "énergie",
+  "news": []
+}

@@ -1,0 +1,18 @@
+{
+  "source": "insee",
+  "dataset_id": "insee:DD_CNA_ECH_EXT",
+  "title": "Échanges extérieurs",
+  "page": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DD_CNA_ECH_EXT",
+  "organization": "Insee",
+  "description": "Données annuelles sur les échanges extérieurs de la France comme les importations, exportations ou leur solde (solde des échanges extérieurs), détaillés par produit jusqu'au niveau de 88 postes. Y figure aussi le taux de couverture et les échanges extérieurs par grande zone géographique.\n\nCes données suivent les concepts et méthodes des comptes nationaux en base 2020 (première publication fin mai 2024). ",
+  "resource_title": "DD_CNA_ECH_EXT",
+  "resource_url": "https://api.insee.fr/melodi/file/DD_CNA_ECH_EXT/DD_CNA_ECH_EXT_CSV_FR",
+  "last_modified": "2026-09-25T10:00:14.357938018",
+  "license": "Licence ouverte Etalab",
+  "num_observations": 74771,
+  "origin": "theme",
+  "label": "Récents",
+  "query": "Récents",
+  "news": [],
+  "lecture": "CSV séparé par « ; ». Valeur = OBS_VALUE. Les colonnes contiennent des codes : leurs libellés sont dans labels.csv (COD_VAR/LIB_VAR pour les colonnes, COD_MOD/LIB_MOD pour les valeurs)."
+}

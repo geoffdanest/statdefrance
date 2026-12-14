@@ -1,0 +1,16 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "66b4d421adbdd5c7e416a17d",
+  "title": "Parcelles en Agriculture Biologique (AB) déclarées à la PAC de Troyes Champagne Métropole",
+  "page": "https://www.data.gouv.fr/datasets/parcelles-en-agriculture-biologique-ab-declarees-a-la-pac-de-troyes-champagne-metropole",
+  "organization": "Troyes Champagne Métropole",
+  "description": "Les données diffusées correspondent aux parcelles déclarées en agriculture biologique et en conversion lors des demandes d'aides de la Politique Agricole Commune (PAC) au titre des campagnes 2019, 2020, 2021 et 2022 - dans leur situation connue et arrêtée par l'administration en fin d’instruction, après le 30 juin de l'année N+1. Ces données comprennent 80 à 85% du total des parcelles conduites selon le mode de production biologique, toutes les parcelles conduites en bio ne faisant pas l’objet d’une demande d’aide PAC.\n\nIl s’agit de données anonymisées, c’est-à-dire que les informations concernant la personne physique ou morale qui cultive ces parcelles sont absentes. Les productions cultivées sur ces parcelles sont renseignées.\n\n\n\n**Ci-après les libellés des champs** :\nMILLESIME : Année de déclaration PAC\nBIO : Vaut “1” (utile pour recombiner avec le RPG classique), présent avant le millésime 2021\nCODE_CULTU : Code culture de la parcelle (cf. Liste des cultures et précisions (Métropole et DOM), PDF, 372Ko)\nLBL_CULTU : Libellé associé au code culture\nGRP_CULTU : Groupe de culture\nSURFACE_HA : Surface graphique de la parcelle (en hectares)\nCODE_COMMUNE_INSEE : Code INSEE de la commune rattachée à la parcelle (à partir du millésime 2021)\nLBL_COMMUNE : Libellé de la commune rattachée à la parcelle (à partir du millésime 2021)\nCODE_EPCI : Code EPCI de la commune rattachée à la parcelle (à partir du millésime 2021)\nCODE_DEPARTEMENT : Code du département rattaché à la parcelle (à p",
+  "resource_title": "d-9.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/parcelles-en-agriculture-biologique-ab-declarees-a-la-pac-de-troyes-champagne-metropole/20240808-142028/d-9.csv",
+  "last_modified": "2024-08-08T16:20:28.150000+00:00",
+  "license": "lov2",
+  "origin": "theme",
+  "label": "Agriculture",
+  "query": "agriculture",
+  "news": []
+}

@@ -1,0 +1,33 @@
+{
+  "source": "sncf",
+  "dataset_id": "sncf:codes-organisation",
+  "title": "Codes organisation SNCF Voyageurs (périmètre France)",
+  "page": "https://ressources.data.sncf.com/explore/dataset/codes-organisation/",
+  "organization": "SNCF",
+  "description": "Extrait des codes organisation (\"Organisation Codes\") relatifs aux opérateurs de transport SNCF Voyageurs (périmètre France) issus du registre des codes organisation (OCR) publié par l'ERA (European Railway Agency). Les codes organisation identifient de façon unique les acteurs opérant dans le domaine ferroviaire au sein de l'Union Européenne.",
+  "resource_title": "Codes organisation SNCF Voyageurs (périmètre France)",
+  "resource_url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/codes-organisation/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-10-13T13:22:50+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "acteur",
+  "query": "acteur",
+  "news": [
+    {
+      "title": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "link": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+      "link": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}
