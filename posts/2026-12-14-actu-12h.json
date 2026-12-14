@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Budget",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 14.12",
+  "une": [
+    "Budget 2027 : quatre motions de censure.",
+    "Déposées par la gauche, elles sont examinées ce lundi."
+  ],
+  "photo": "posts/photos/2026-12-14-actu-12h.jpg",
+  "photo_credit": "Photo : Mbzt, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=15309361",
+  "photo_focus": 0.5,
+  "source": "franceinfo, Le Monde (14/12/2026)",
+  "source_url": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
+  "dataset_id": null,
+  "calc": "Pas de donnée publique pertinente. Info retenue : examen à l'Assemblée, lundi 14/12, de quatre motions de censure déposées par la gauche sur le budget 2027 (LCP annonçait vendredi des 49.3 sur la Sécu et la 1re partie du budget de l'État, suivis de motions examinées lundi ; non repris dans le texte) ; sujet dominant du matin (direct franceinfo « Sébastien Lecornu doit affronter quatre motions de censure de la gauche lundi », direct Le Monde « quatre motions de censure déposées par la gauche », 20 Minutes, réactions Ciotti, Zucman, Mutualité). Présidentielle (consultation des partis par Laurent Nuñez mardi sur les dates du scrutin) écartée de la priorité : suite d'une annonce du 9/12, deux titres seulement ce matin, sans chiffre électoral collecté. Collectes avec « dette publique ; déficit public ; élection présidentielle ; participation ; sécurité sociale ; régularité » puis « finances publiques ; administrations publiques ; dette ; ponctualité ; transilien ; abstention » : aucun jeu Insee de dette ou de déficit ; seul candidat DREES « skyline » (dépenses publiques en % du PIB potentiel vs 11 pays, 2023), déjà écarté le 08/12 (jargon, cadrage comparatif orienté en plein débat budgétaire) ; projection ADEME de dette 2050 (prospective, pas un constat) ; horaires Transilien, agents SNCF, Euroscol : sans lien. Issue des votes non connue à la rédaction : aucun pronostic. Sujets écartés : séisme en Chine, explosions en Serbie (drames), Ukraine, procès de Nice, violences dans le périscolaire parisien (affaire judiciaire), Miss France, sport, décès de Gérard Filoche. Photo : cour d'honneur du Palais-Bourbon (Assemblée nationale), Wikimedia Commons, CC BY, silhouettes lointaines non reconnaissables.",
+  "news_topic": "Budget 2027 : l'Assemblée examine quatre motions de censure déposées par la gauche contre le gouvernement Lecornu",
+  "news_links": [
+    "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
+    "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html",
+    "https://lcp.fr/actualites/budget-2027-horaires-motions-de-censure-493-le-programme-d-une-journee-decisive-a-l"
+  ],
+  "caption": "Le gouvernement de nouveau face à la censure.\n\nCe lundi, les députés examinent quatre motions de censure déposées par la gauche contre le gouvernement de Sébastien Lecornu. Elles visent les textes du budget 2027. Pour faire tomber le gouvernement, une motion doit réunir la majorité absolue des députés.\n\nSource : franceinfo, Le Monde\nhttps://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html\nPhoto : Mbzt, CC BY\n\n#statdefrance #actu #budget2027 #assembleenationale #politique #censure"
+}
