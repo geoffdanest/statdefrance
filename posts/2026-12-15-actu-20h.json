@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-15",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "compare",
+  "num": "ACTU · 15.12",
+  "une": [
+    "Présidentielle : les dates du vote en discussion.",
+    "Le 18 avril, toute la métropole sera en vacances scolaires."
+  ],
+  "photo": "posts/photos/2026-12-15-actu-20h.jpg",
+  "photo_credit": "Photo : Marie-Lan Nguyen, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Grande_salle_ENC_n1.jpg",
+  "photo_focus": 0.5,
+  "title": "Le 18 avril, jour prévu du premier tour, les 25 académies de métropole seront en vacances.",
+  "per_dot": 1,
+  "dot_unit": "académie en vacances",
+  "rows": [
+    {
+      "name": "18 avril : 1er tour prévu",
+      "value": 25,
+      "highlight": true
+    },
+    {
+      "name": "2 mai : 2nd tour prévu",
+      "value": 11
+    },
+    {
+      "name": "11 avril : 1er tour, autre option",
+      "value": 14
+    },
+    {
+      "name": "25 avril : 2nd tour, autre option",
+      "value": 20
+    }
+  ],
+  "question": "Tu seras en vacances le 18 avril ?",
+  "source": "Éducation nationale, calendrier 2026-2027",
+  "source_url": "https://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/",
+  "dataset_id": "education:fr-en-calendrier-scolaire",
+  "calc": "CSV fr-en-calendrier-scolaire, annee_scolaire 2026-2027, description « Vacances de Printemps », dates UTC converties en heure de Paris, location distinctes de métropole (zones A : 8, B : 11, C : 5, plus Corse : 1 = 25) dont la période [start_date, end_date[ contient le dimanche. Zone A et Corse : 10 au 26 avril 2027 (reprise le 26) ; zone B : 17 avril au 3 mai ; zone C : 3 au 19 avril. 18 avril : 8+11+5+1 = 25 ; 2 mai : zone B = 11 ; 11 avril : 8+5+1 = 14 ; 25 avril : 8+11+1 = 20. Recoupé avec parlons-politique.fr (mêmes zones pour les quatre dates). Outre-mer exclu : calendriers propres. Les deux calendriers en débat sont montrés à égalité, sans lien affirmé avec l'abstention. Le sujet des dates a déjà été traité sans donnée les 22/11 et 09/12 ; fait nouveau du jour : réunion des partis à 17h30 au ministère de l'Intérieur. Réserve : décès supérieurs aux naissances (chiffres Insee déjà proches de posts publiés).",
+  "news_topic": "Présidentielle 2027 : les partis reçus au ministère de l'Intérieur pour une consultation sur les dates du scrutin",
+  "news_links": [
+    "https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html",
+    "https://www.varactu.fr/presidentielle-2027-les-dates-du-scrutin-pourraient-changer-une-reunion-prevue-ce-mardi-a-17h30/",
+    "https://www.parlons-politique.fr/elections/presidentielle-2027-le-choix-des-dates-peut-il-eviter-a-la-fois-les-vacances-scolaires-et-les-tensions-du-1er-mai_33048/"
+  ],
+  "caption": "Présidentielle 2027 : avec l'un ou l'autre calendrier, une partie de la France votera pendant les vacances.\n\nLes partis étaient invités ce mardi au ministère de l'Intérieur pour reparler du calendrier. Aujourd'hui, le premier tour est prévu le 18 avril : ce jour-là, les 25 académies de métropole seront toutes en vacances de printemps. Au second tour, le 2 mai, il en restera 11.\n\nL'autre option, une semaine plus tôt (11 et 25 avril), tomberait elle aussi pendant les congés d'une partie des académies.\n\nÀ noter : l'outre-mer a ses propres calendriers scolaires, non comptés ici.\n\nTu seras en vacances le 18 avril ?\n\nSource : Ministère de l'Éducation nationale, « Le calendrier scolaire »\nhttps://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/\nPhoto : Marie-Lan Nguyen, CC BY\n\n#statdefrance #opendata #presidentielle2027 #election #vacancesscolaires #vote #france"
+}
