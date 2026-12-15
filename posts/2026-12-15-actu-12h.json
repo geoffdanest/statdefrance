@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "slot": "actu12",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Santé",
   "palette": "nuit",
@@ -51,5 +51,8 @@
     "https://www.santematin.fr/triple-epidemie-grippe-covid-bronchiolite-noel-2026",
     "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261209.pdf"
   ],
-  "caption": "Bronchiolite : son poids aux urgences fait plus que doubler d'une région à l'autre.\n\nGrippe, Covid, bronchiolite : les trois progressent à l'approche des fêtes. Début décembre 2026, en Île-de-France, la bronchiolite représentait 18 % des passages aux urgences des moins d'un an. Dans le Grand Est, 7 %. Trois régions de l'Hexagone sont déjà en épidémie de bronchiolite : l'Île-de-France, la Normandie et les Hauts-de-France.\n\nÀ noter : le visuel montre les trois régions les plus hautes et les deux plus basses de l'Hexagone. En outre-mer, la part monte jusqu'à 25 %, à La Réunion.\n\nChez toi, tout le monde tousse ?\n\nSource : Santé publique France, « Bronchiolite : Passages aux urgences et Actes SOS Médecins (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/bronchiolite-passages-aux-urgences-et-actes-sos-medecins-region/\nPhoto : Shixart1985, CC BY\n\n#statdefrance #opendata #sante #bronchiolite #grippe #urgences #hiver"
+  "caption": "Bronchiolite : son poids aux urgences fait plus que doubler d'une région à l'autre.\n\nGrippe, Covid, bronchiolite : les trois progressent à l'approche des fêtes. Début décembre 2026, en Île-de-France, la bronchiolite représentait 18 % des passages aux urgences des moins d'un an. Dans le Grand Est, 7 %. Trois régions de l'Hexagone sont déjà en épidémie de bronchiolite : l'Île-de-France, la Normandie et les Hauts-de-France.\n\nÀ noter : le visuel montre les trois régions les plus hautes et les deux plus basses de l'Hexagone. En outre-mer, la part monte jusqu'à 25 %, à La Réunion.\n\nChez toi, tout le monde tousse ?\n\nSource : Santé publique France, « Bronchiolite : Passages aux urgences et Actes SOS Médecins (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/bronchiolite-passages-aux-urgences-et-actes-sos-medecins-region/\nPhoto : Shixart1985, CC BY\n\n#statdefrance #opendata #sante #bronchiolite #grippe #urgences #hiver",
+  "ig_media_id": "18126335348070471",
+  "ig_permalink": "https://www.instagram.com/p/Dg94Hp3F33T/",
+  "published_at": "2026-12-15T12:03:00.913683+01:00"
 }
