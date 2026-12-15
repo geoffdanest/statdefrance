@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 118",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Travail",
   "template": "compare",
   "title": "Accidents du travail : deux fois plus fréquents en Languedoc qu’en Île-de-France.",
@@ -33,5 +33,8 @@
   "dataset_id": "ameli:risques-professionnels-sinistralite-par-region-carsat-maj",
   "question": "Déjà eu un accident au travail ?",
   "calc": "risques-professionnels-sinistralite-par-region-carsat-maj, annee = 2025, risque = « Accidents du travail », indice_frequence (accidents avec arrêt pour 1 000 salariés du régime général) : Languedoc-Roussillon 34,1 (24 533 / 719 698 salariés, le plus élevé) ; Aquitaine 33,5 ; Bretagne 33,3 ; FRANCE 26,4 (551 225 accidents) ; Île-de-France (CRAMIF) 15,4 (le plus bas de métropole). 34,1 / 15,4 = 2,2 → « deux fois plus ».",
-  "caption": "Ton risque d’accident au travail dépend aussi de ta région.\n\nEn 2025, on a compté 34 accidents du travail pour 1 000 salariés en Languedoc-Roussillon, le taux le plus élevé de France. En Île-de-France : 15, deux fois moins. Au total, plus de 550 000 accidents dans l’année.\n\nÀ noter : salariés du régime général, régions de l’Assurance maladie (anciennes régions) ; les métiers exercés ne sont pas les mêmes d’une région à l’autre.\n\nDéjà eu un accident au travail ?\n\nSource : Assurance Maladie, « Risques professionnels : sinistralité par région Carsat »\nhttps://data.ameli.fr/explore/dataset/risques-professionnels-sinistralite-par-region-carsat-maj/\n\n#statdefrance #opendata #travail #accidentdutravail #sante #regions"
+  "caption": "Ton risque d’accident au travail dépend aussi de ta région.\n\nEn 2025, on a compté 34 accidents du travail pour 1 000 salariés en Languedoc-Roussillon, le taux le plus élevé de France. En Île-de-France : 15, deux fois moins. Au total, plus de 550 000 accidents dans l’année.\n\nÀ noter : salariés du régime général, régions de l’Assurance maladie (anciennes régions) ; les métiers exercés ne sont pas les mêmes d’une région à l’autre.\n\nDéjà eu un accident au travail ?\n\nSource : Assurance Maladie, « Risques professionnels : sinistralité par région Carsat »\nhttps://data.ameli.fr/explore/dataset/risques-professionnels-sinistralite-par-region-carsat-maj/\n\n#statdefrance #opendata #travail #accidentdutravail #sante #regions",
+  "ig_media_id": "17987866418900569",
+  "ig_permalink": "https://www.instagram.com/p/Dg-hT2RAEyV/",
+  "published_at": "2026-12-15T18:03:05.636911+01:00"
 }
