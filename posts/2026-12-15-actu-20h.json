@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "slot": "actu20",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Élections",
   "palette": "nuit",
@@ -48,5 +48,8 @@
     "https://www.varactu.fr/presidentielle-2027-les-dates-du-scrutin-pourraient-changer-une-reunion-prevue-ce-mardi-a-17h30/",
     "https://www.parlons-politique.fr/elections/presidentielle-2027-le-choix-des-dates-peut-il-eviter-a-la-fois-les-vacances-scolaires-et-les-tensions-du-1er-mai_33048/"
   ],
-  "caption": "Présidentielle 2027 : avec l'un ou l'autre calendrier, une partie de la France votera pendant les vacances.\n\nLes partis étaient invités ce mardi au ministère de l'Intérieur pour reparler du calendrier. Aujourd'hui, le premier tour est prévu le 18 avril : ce jour-là, les 25 académies de métropole seront toutes en vacances de printemps. Au second tour, le 2 mai, il en restera 11.\n\nL'autre option, une semaine plus tôt (11 et 25 avril), tomberait elle aussi pendant les congés d'une partie des académies.\n\nÀ noter : l'outre-mer a ses propres calendriers scolaires, non comptés ici.\n\nTu seras en vacances le 18 avril ?\n\nSource : Ministère de l'Éducation nationale, « Le calendrier scolaire »\nhttps://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/\nPhoto : Marie-Lan Nguyen, CC BY\n\n#statdefrance #opendata #presidentielle2027 #election #vacancesscolaires #vote #france"
+  "caption": "Présidentielle 2027 : avec l'un ou l'autre calendrier, une partie de la France votera pendant les vacances.\n\nLes partis étaient invités ce mardi au ministère de l'Intérieur pour reparler du calendrier. Aujourd'hui, le premier tour est prévu le 18 avril : ce jour-là, les 25 académies de métropole seront toutes en vacances de printemps. Au second tour, le 2 mai, il en restera 11.\n\nL'autre option, une semaine plus tôt (11 et 25 avril), tomberait elle aussi pendant les congés d'une partie des académies.\n\nÀ noter : l'outre-mer a ses propres calendriers scolaires, non comptés ici.\n\nTu seras en vacances le 18 avril ?\n\nSource : Ministère de l'Éducation nationale, « Le calendrier scolaire »\nhttps://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/\nPhoto : Marie-Lan Nguyen, CC BY\n\n#statdefrance #opendata #presidentielle2027 #election #vacancesscolaires #vote #france",
+  "ig_media_id": "17957205993313280",
+  "ig_permalink": "https://www.instagram.com/p/Dg-vFwXjcDU/",
+  "published_at": "2026-12-15T20:03:22.637031+01:00"
 }
