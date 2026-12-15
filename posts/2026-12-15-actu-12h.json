@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Santé",
+  "palette": "nuit",
+  "template": "compare",
+  "num": "ACTU · 15.12",
+  "une": [
+    "Virus de l'hiver : une triple épidémie redoutée à Noël.",
+    "Bronchiolite : 18 % des urgences de bébés en Île-de-France."
+  ],
+  "photo": "posts/photos/2026-12-15-actu-12h.jpg",
+  "photo_credit": "Photo : Shixart1985, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=196293180",
+  "photo_focus": 0.3,
+  "title": "Île-de-France : 18 % des passages de bébés aux urgences sont pour une bronchiolite.",
+  "per_dot": 1,
+  "dot_unit": "passage sur 100",
+  "rows": [
+    {
+      "name": "Île-de-France",
+      "value": 18,
+      "highlight": true
+    },
+    {
+      "name": "Normandie",
+      "value": 14
+    },
+    {
+      "name": "Hauts-de-France",
+      "value": 14
+    },
+    {
+      "name": "Bourgogne-Franche-Comté",
+      "value": 9
+    },
+    {
+      "name": "Grand Est",
+      "value": 7
+    }
+  ],
+  "question": "Chez toi, tout le monde tousse ?",
+  "source": "Santé publique France, bronchiolite (déc. 2026)",
+  "source_url": "https://odisse.santepubliquefrance.fr/explore/dataset/bronchiolite-passages-aux-urgences-et-actes-sos-medecins-region/",
+  "dataset_id": "odisse:bronchiolite-passages-aux-urgences-et-actes-sos-medecins-region",
+  "calc": "CSV Odissé, semaine 2026-S49 (30 nov.-6 déc. 2026), classe d'âge « 0 an », colonne taux_passages_bronchio_sau (pour 100 000 passages avec diagnostic renseigné) / 1 000 = %. Île-de-France 17 927,17 → 17,9 % ; Grand Est 7 285,43 → 7,3 % ; rapport 2,46. Visuel : les 3 parts les plus hautes et les 2 plus basses des 12 régions de l'Hexagone (arrondies à l'unité : 18, 14, 14, 9, 7). Corse écartée (5,3 %, effectifs minuscules) ; outre-mer signalé en légende (La Réunion 24 742,27 → 24,7 %). Cohérent avec le bulletin SpF du 09/12/2026 : Île-de-France en épidémie depuis S47, Normandie S48, Hauts-de-France S49 ; recours aux soins encore au niveau de base au niveau national. Sujet dominant du matin, les dates de la présidentielle : deux collectes sans donnée exploitable (seuls les temps de parole 2022, exclus) et sujet déjà traité les 22/11 et 09/12 ; réserves 2G et ventes immobilières sans donnée.",
+  "news_topic": "Grippe, Covid-19, bronchiolite : crainte d'une triple épidémie pendant les fêtes",
+  "news_links": [
+    "https://www.santematin.fr/triple-epidemie-grippe-covid-bronchiolite-noel-2026",
+    "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261209.pdf"
+  ],
+  "caption": "Bronchiolite : son poids aux urgences fait plus que doubler d'une région à l'autre.\n\nGrippe, Covid, bronchiolite : les trois progressent à l'approche des fêtes. Début décembre 2026, en Île-de-France, la bronchiolite représentait 18 % des passages aux urgences des moins d'un an. Dans le Grand Est, 7 %. Trois régions de l'Hexagone sont déjà en épidémie de bronchiolite : l'Île-de-France, la Normandie et les Hauts-de-France.\n\nÀ noter : le visuel montre les trois régions les plus hautes et les deux plus basses de l'Hexagone. En outre-mer, la part monte jusqu'à 25 %, à La Réunion.\n\nChez toi, tout le monde tousse ?\n\nSource : Santé publique France, « Bronchiolite : Passages aux urgences et Actes SOS Médecins (Région) »\nhttps://odisse.santepubliquefrance.fr/explore/dataset/bronchiolite-passages-aux-urgences-et-actes-sos-medecins-region/\nPhoto : Shixart1985, CC BY\n\n#statdefrance #opendata #sante #bronchiolite #grippe #urgences #hiver"
+}
