@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "slot": "actu20",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Santé",
   "palette": "nuit",
@@ -44,5 +44,8 @@
     "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
     "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-446924"
   ],
-  "caption": "Budget de la Sécu rejeté au Sénat. Et chez le dentiste, qui paie vraiment ?\n\nEn 2025, sur 100 € de soins dentaires en France, les mutuelles en ont payé 46 et la Sécu 39. Les 15 € restants sont sortis de la poche des patients.\n\nCe mercredi, les sénateurs ont rejeté le budget 2027 de la Sécu. Le texte retourne à l'Assemblée nationale, qui aura le dernier mot.\n\nÀ noter : c'est une moyenne, prothèses comprises. « Mutuelles » désigne toutes les complémentaires santé.\n\nTa mutuelle couvre bien tes dents ?\n\nSource : Drees, « Les comptes de la santé - Système international des comptes de la santé »\nhttps://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_sha/\nPhoto : Shixart1985, CC BY (recadrée, assombrie)\n\n#statdefrance #opendata #secu #mutuelle #dentiste #sante #budget2027"
+  "caption": "Budget de la Sécu rejeté au Sénat. Et chez le dentiste, qui paie vraiment ?\n\nEn 2025, sur 100 € de soins dentaires en France, les mutuelles en ont payé 46 et la Sécu 39. Les 15 € restants sont sortis de la poche des patients.\n\nCe mercredi, les sénateurs ont rejeté le budget 2027 de la Sécu. Le texte retourne à l'Assemblée nationale, qui aura le dernier mot.\n\nÀ noter : c'est une moyenne, prothèses comprises. « Mutuelles » désigne toutes les complémentaires santé.\n\nTa mutuelle couvre bien tes dents ?\n\nSource : Drees, « Les comptes de la santé - Système international des comptes de la santé »\nhttps://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_sha/\nPhoto : Shixart1985, CC BY (recadrée, assombrie)\n\n#statdefrance #opendata #secu #mutuelle #dentiste #sante #budget2027",
+  "ig_media_id": "18159353209497297",
+  "ig_permalink": "https://www.instagram.com/p/DhBT3KKIUWO/",
+  "published_at": "2026-12-16T20:03:17.508985+01:00"
 }
