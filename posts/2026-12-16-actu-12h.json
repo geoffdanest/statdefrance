@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Élections",
+  "palette": "nuit",
+  "template": "une",
+  "num": "ACTU · 16.12",
+  "une": [
+    "Présidentielle 2027 : un vote plus cher qu'en 2022.",
+    "Près de 290 millions d'euros prévus, environ 20 % de plus."
+  ],
+  "photo": "posts/photos/2026-12-16-actu-12h.jpg",
+  "photo_credit": "Photo : Jamain, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=116808675",
+  "photo_focus": 0.5,
+  "source": "Sénat, L'Express (11/12/2026)",
+  "source_url": "https://www.senat.fr/rap/l26-156-32/l26-156-32_mono.html",
+  "dataset_id": null,
+  "calc": "Pas de jeu de données exploitable. Quatre collectes par mots-clés (présidentielle, comptes de campagne, coût des élections, projet de loi de finances 2027, dépenses de l'État, salaires, négociation collective…) : seulement résultats de Soissons (local), temps de parole (exclu), candidats au 2nd tour des législatives 2024, effort financier aux associations. Les chiffres viennent du rapport du Sénat sur le budget 2027 (mission Administration générale et territoriale de l'État), pas d'un CSV : 286,9 M€ prévus en 2027 + 1,4 M€ payés en 2028 = 288,3 M€ ; coût 2022 : 237,1 M€. 286,9/237,1 = +21,0 % ; 288,3/237,1 = +21,6 % (le Sénat écrit « plus de 20 % », et près de 9 % en euros constants). Arrondi : près de 290 M€, 20 % de plus. Prévision du projet de budget, non adopté. Repris par L'Express (via Orange, 11/12) et LeJDD (03/12). Info retenue : titre franceinfo du matin « Pourquoi l'élection présidentielle 2027 va coûter plus cher que les précédentes » (titre lu dans le flux, article non accessible). Écartés : dates du scrutin (déjà traité le 15/12 à 20h), motions de censure (14/12), prix du gaz (10/12), négociations salariales (aucune donnée collectée), Ukraine, affaires judiciaires, décès de Ginette Kolinka.",
+  "news_topic": "Présidentielle 2027 : l'organisation du scrutin coûtera plus cher qu'en 2022",
+  "news_links": [
+    "https://www.senat.fr/rap/l26-156-32/l26-156-32_mono.html",
+    "https://actu.orange.fr/france/l-election-presidentielle-de-2027-pourrait-couter-288-3-millions-d-euros-un-record-l-express-via-6medias-CNT000002ugvhk.html",
+    "https://www.lejdd.fr/politique/287-millions-deuros-la-facture-de-la-presidentielle-2027-senvole-190383"
+  ],
+  "caption": "Élire un président, combien ça coûte ?\n\nPour la présidentielle de 2027, le projet de budget de l'État prévoit près de 290 millions d'euros, environ 20 % de plus qu'en 2022. Une fois l'inflation retirée, la hausse est d'environ 9 %. Le Sénat l'explique notamment par des tarifs postaux en hausse et davantage de candidats attendus.\n\nSource : Sénat, rapport sur le projet de budget 2027 ; L'Express\nhttps://www.senat.fr/rap/l26-156-32/l26-156-32_mono.html\nPhoto : Jamain, CC BY\n\n#statdefrance #actu #presidentielle2027 #election #budget #vote #france"
+}
