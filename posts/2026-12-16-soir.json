@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 120",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Économie",
   "template": "colonnes",
   "title": "Créations d’entreprises dans le transport : 11 fois plus qu’en 2012.",
@@ -40,5 +40,8 @@
   "dataset_id": "insee:DS_SIDE_CREA_DEP_REG_NAT",
   "question": "Tu connais quelqu’un qui s’est lancé ?",
   "calc": "DS_SIDE_CREA_DEP_REG_NAT, GEO_OBJECT = FRANCE, SIDE_MEASURE = BURE (nouvelles unités légales), LEGAL_FORM = _T, ACTIVITY = H (« Transports et entreposage ») : 2012 = 10 261 ; 2015 = 21 645 ; 2018 = 69 766 ; 2021 = 125 709 (pic) ; 2023 = 85 446 ; 2025 = 112 800. 112 800 / 10 261 = 11,0. Toutes activités : 567 298 (2012) → 1 165 795 (2025), ×2,1.",
-  "caption": "Chauffeurs, coursiers, transporteurs : le boom des créations d’entreprises.\n\nEn 2025, 112 800 entreprises ont été créées dans le transport, contre 10 300 en 2012 : 11 fois plus. Sur la même période, l’ensemble des créations d’entreprises a seulement doublé.\n\nÀ noter : secteur « transports et entreposage » de l’Insee, qui comprend aussi la livraison de colis ; micro-entrepreneurs compris.\n\nTu connais quelqu’un qui s’est lancé ?\n\nSource : Insee, « Créations d’entreprises et d’établissements au niveau départemental, régional et national par secteur d’activité (A21) et forme légale »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_SIDE_CREA_DEP_REG_NAT\n\n#statdefrance #opendata #economie #entreprises #transport #livraison"
+  "caption": "Chauffeurs, coursiers, transporteurs : le boom des créations d’entreprises.\n\nEn 2025, 112 800 entreprises ont été créées dans le transport, contre 10 300 en 2012 : 11 fois plus. Sur la même période, l’ensemble des créations d’entreprises a seulement doublé.\n\nÀ noter : secteur « transports et entreposage » de l’Insee, qui comprend aussi la livraison de colis ; micro-entrepreneurs compris.\n\nTu connais quelqu’un qui s’est lancé ?\n\nSource : Insee, « Créations d’entreprises et d’établissements au niveau départemental, régional et national par secteur d’activité (A21) et forme légale »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_SIDE_CREA_DEP_REG_NAT\n\n#statdefrance #opendata #economie #entreprises #transport #livraison",
+  "ig_media_id": "18123024226951918",
+  "ig_permalink": "https://www.instagram.com/p/DhBGGKsDRjQ/",
+  "published_at": "2026-12-16T18:03:00.019652+01:00"
 }
