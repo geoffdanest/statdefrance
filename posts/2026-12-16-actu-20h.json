@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Santé",
+  "palette": "nuit",
+  "template": "compare",
+  "num": "ACTU · 16.12",
+  "une": [
+    "Le Sénat dit non au budget de la Sécu.",
+    "Chez le dentiste, elle paie moins que les mutuelles."
+  ],
+  "photo": "posts/photos/2026-12-16-actu-20h.jpg",
+  "photo_credit": "Photo : Shixart1985, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=196715621",
+  "photo_focus": 0.5,
+  "title": "Chez le dentiste, la Sécu paie 39 € sur 100. Les mutuelles, 46 €.",
+  "per_dot": 1,
+  "dot_unit": "euro",
+  "rows": [
+    {
+      "name": "Les mutuelles",
+      "value": 46
+    },
+    {
+      "name": "La Sécu",
+      "value": 39,
+      "highlight": true
+    },
+    {
+      "name": "Les patients",
+      "value": 15
+    }
+  ],
+  "question": "Ta mutuelle couvre bien tes dents ?",
+  "source": "Drees, comptes de la santé (2025)",
+  "source_url": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_sha/",
+  "dataset_id": "drees:cns_sha",
+  "calc": "CSV drees:cns_sha (édition 2026), annee 2025, hc HC_132 (soins dentaires ambulatoires), hp HP_0 (tous fournisseurs), montants par financeur. Total HF_0 : 15 947,6 M€. Sécu = HF_121 (assurance sociale) : 6 191,3 M€ = 38,8 %, arrondi 39. Complémentaires (mutuelles, assureurs, institutions de prévoyance) = HF_122 + HF_21 : 4 435,8 + 2 923,5 = 7 359,3 M€ = 46,1 %, arrondi 46. Ménages = HF_3 : 2 362,6 M€ = 14,8 %, arrondi 15. Reste : État (HF_11) 34,4 M€ = 0,2 %. Recoupé avec le rapport Drees « Les dépenses de santé en 2025 » : complémentaires 45,7 % des soins et prothèses dentaires (périmètre voisin) ; édition 2025, cabinets libéraux 2024 : Sécu 36 %, complémentaires 48,5 %, ménages 15,5 % (même ordre). Jeu distinct de drees:cns_financement (post du 12/11, toutes dépenses de santé : Sécu 71 €). Réserves : production agricole 2026, divorces.",
+  "news_topic": "Budget de la Sécu 2027 : rejet du Sénat en nouvelle lecture, retour à l'Assemblée",
+  "news_links": [
+    "https://www.publicsenat.fr/actualites/politique/nous-sommes-loin-du-compte-le-senat-rejette-en-nouvelle-lecture-le-projet-de-budget-2027-de-la-secu",
+    "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
+    "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-446924"
+  ],
+  "caption": "Budget de la Sécu rejeté au Sénat. Et chez le dentiste, qui paie vraiment ?\n\nEn 2025, sur 100 € de soins dentaires en France, les mutuelles en ont payé 46 et la Sécu 39. Les 15 € restants sont sortis de la poche des patients.\n\nCe mercredi, les sénateurs ont rejeté le budget 2027 de la Sécu. Le texte retourne à l'Assemblée nationale, qui aura le dernier mot.\n\nÀ noter : c'est une moyenne, prothèses comprises. « Mutuelles » désigne toutes les complémentaires santé.\n\nTa mutuelle couvre bien tes dents ?\n\nSource : Drees, « Les comptes de la santé - Système international des comptes de la santé »\nhttps://data.drees.solidarites-sante.gouv.fr/explore/dataset/cns_sha/\nPhoto : Shixart1985, CC BY (recadrée, assombrie)\n\n#statdefrance #opendata #secu #mutuelle #dentiste #sante #budget2027"
+}
