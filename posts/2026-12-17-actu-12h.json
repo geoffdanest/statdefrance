@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-17",
+  "slot": "actu12",
+  "status": "validated",
+  "auto": true,
+  "theme": "Éducation",
+  "palette": "nuit",
+  "template": "classement",
+  "num": "ACTU · 17.12",
+  "une": [
+    "Parcoursup dévoile ses formations ce jeudi.",
+    "En droit, Nîmes est 9 fois plus accessible que Paris 1."
+  ],
+  "photo": "posts/photos/2026-12-17-actu-12h.jpg",
+  "photo_credit": "Photo : Open Ed, CC BY",
+  "photo_source": "https://commons.wikimedia.org/w/index.php?curid=52284507",
+  "photo_focus": 0.5,
+  "title": "Même licence de droit : 11 % d’accès à Paris 1, 99 % à Nîmes.",
+  "axis_label": "Candidats assez bien classés pour avoir une place, 2025",
+  "range": [
+    0,
+    100
+  ],
+  "step": 25,
+  "decimals": 0,
+  "value_suffix": " %",
+  "rows": [
+    {
+      "name": "Paris 1",
+      "value": 11,
+      "highlight": true
+    },
+    {
+      "name": "Nice",
+      "value": 35
+    },
+    {
+      "name": "Strasbourg",
+      "value": 42
+    },
+    {
+      "name": "Dijon",
+      "value": 57
+    },
+    {
+      "name": "Reims",
+      "value": 76
+    },
+    {
+      "name": "Nîmes",
+      "value": 99
+    }
+  ],
+  "question": "Ta fac, c’était ton premier choix ?",
+  "source": "Enseignement supérieur, Parcoursup (2025)",
+  "source_url": "https://www.data.gouv.fr/datasets/5da141da06e3e726b029a305",
+  "dataset_id": "education:fr-esr-parcoursup",
+  "calc": "CSV fr-esr-parcoursup (session 2025), colonne taux_acces_ens lue telle quelle, sans agrégat. Filtre : fili = Licence, fil_lib_voe_acc = Droit, contrat_etab = Public, detail_forma vide (licence classique, hors doubles licences, parcours internationaux et cours à distance). Codes cod_aff_form : Paris 1 Panthéon-Sorbonne 9200 = 11 ; Nice Côte d'Azur 15232 = 35 ; Strasbourg 8064 = 42 ; Dijon 3275 = 57 ; Reims 6119 = 76 ; Nîmes 4017 = 99. 99/11 = 9. ATTENTION : le fichier collecté est tronqué à 12 Mo (13 899 lignes complètes sur 14 252). Les six lignes utilisées sont complètes ; aucun total, moyenne ni superlatif national n'est donc affirmé. Recoupements : Paris 1 à 11 % (L'Étudiant, 02/06/2026) ; tranches de sélectivité Thotis cohérentes pour Paris 1, Nice, Strasbourg, Dijon, Reims et Nîmes. Définition (note méthodologique du ministère) : candidats dont le rang est inférieur ou égal à celui du dernier appelé / candidats ayant validé un vœu en phase principale. Réserves : budget 2027, logements vacants à Lyon. Écartés : hommage à Ginette Kolinka (décès), recours de Marine Le Pen (affaire judiciaire).",
+  "news_topic": "Parcoursup 2027 : ouverture de la carte des formations le 17 décembre",
+  "news_links": [
+    "https://www.education.gouv.fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-507411",
+    "https://www.letudiant.fr/etudes/parcoursup/en-pleine-mobilisation-lyceenne-parcoursup-2027-ouvre-ce-jeudi-avec-son-lot-de-promesses.html",
+    "https://www.sudradio.fr/societe/parcoursup-la-carte-des-formations-devoilee-jeudi-les-lyceens-et-etudiants-toujours-mobilises"
+  ],
+  "caption": "Même diplôme, mais pas du tout la même porte d’entrée.\n\nEn 2025, pour la licence de droit de Paris 1 Panthéon-Sorbonne, 11 % des candidats étaient assez bien classés pour avoir une place. À Nîmes, 99 %.\n\nParcoursup ouvre ce jeudi sa carte des formations pour la rentrée 2027. Les vœux commencent le 18 janvier.\n\nÀ noter : licences classiques, hors doubles diplômes et cours à distance. Ce taux n’est pas ta chance personnelle : ton dossier et ton académie comptent aussi.\n\nTa fac, c’était ton premier choix ?\n\nSource : ministère de l’Enseignement supérieur, « Parcoursup 2025 - vœux de poursuite d’études et de réorientation dans l’enseignement supérieur et réponses des établissements », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/5da141da06e3e726b029a305\nPhoto : Open Ed, CC BY (recadrée, assombrie)\n\n#statdefrance #opendata #parcoursup #droit #universite #etudes #lyceens"
+}
