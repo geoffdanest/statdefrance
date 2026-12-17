@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "slot": "actu12",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Éducation",
   "palette": "nuit",
@@ -62,5 +62,8 @@
     "https://www.letudiant.fr/etudes/parcoursup/en-pleine-mobilisation-lyceenne-parcoursup-2027-ouvre-ce-jeudi-avec-son-lot-de-promesses.html",
     "https://www.sudradio.fr/societe/parcoursup-la-carte-des-formations-devoilee-jeudi-les-lyceens-et-etudiants-toujours-mobilises"
   ],
-  "caption": "Même diplôme, mais pas du tout la même porte d’entrée.\n\nEn 2025, pour la licence de droit de Paris 1 Panthéon-Sorbonne, 11 % des candidats étaient assez bien classés pour avoir une place. À Nîmes, 99 %.\n\nParcoursup ouvre ce jeudi sa carte des formations pour la rentrée 2027. Les vœux commencent le 18 janvier.\n\nÀ noter : licences classiques, hors doubles diplômes et cours à distance. Ce taux n’est pas ta chance personnelle : ton dossier et ton académie comptent aussi.\n\nTa fac, c’était ton premier choix ?\n\nSource : ministère de l’Enseignement supérieur, « Parcoursup 2025 - vœux de poursuite d’études et de réorientation dans l’enseignement supérieur et réponses des établissements », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/5da141da06e3e726b029a305\nPhoto : Open Ed, CC BY (recadrée, assombrie)\n\n#statdefrance #opendata #parcoursup #droit #universite #etudes #lyceens"
+  "caption": "Même diplôme, mais pas du tout la même porte d’entrée.\n\nEn 2025, pour la licence de droit de Paris 1 Panthéon-Sorbonne, 11 % des candidats étaient assez bien classés pour avoir une place. À Nîmes, 99 %.\n\nParcoursup ouvre ce jeudi sa carte des formations pour la rentrée 2027. Les vœux commencent le 18 janvier.\n\nÀ noter : licences classiques, hors doubles diplômes et cours à distance. Ce taux n’est pas ta chance personnelle : ton dossier et ton académie comptent aussi.\n\nTa fac, c’était ton premier choix ?\n\nSource : ministère de l’Enseignement supérieur, « Parcoursup 2025 - vœux de poursuite d’études et de réorientation dans l’enseignement supérieur et réponses des établissements », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/5da141da06e3e726b029a305\nPhoto : Open Ed, CC BY (recadrée, assombrie)\n\n#statdefrance #opendata #parcoursup #droit #universite #etudes #lyceens",
+  "ig_media_id": "17990654991091623",
+  "ig_permalink": "https://www.instagram.com/p/DhDBvbrFtGR/",
+  "published_at": "2026-12-17T12:03:22.125322+01:00"
 }
