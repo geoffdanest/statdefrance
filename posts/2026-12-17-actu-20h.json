@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "slot": "actu20",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Territoires",
   "palette": "nuit",
@@ -28,5 +28,8 @@
     "https://www.lyonmag.com/article/155501/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france",
     "https://webtoulousain.fr/2026/12/17/toulouse-officiellement-3eme-ville-de-france-devant-lyon-les-chiffres-de-linsee-devoiles/"
   ],
-  "caption": "Toulouse passe devant Lyon. Mais la France, c’est aussi beaucoup de petites communes.\n\nL’Insee a publié ce jeudi les nouveaux chiffres de population, au 1er janvier 2025. Toulouse devient la 3e ville du pays, avec près de 5 000 habitants de plus que Lyon.\n\nÀ l’échelle du pays, 49 % des gens vivent dans une commune de moins de 10 000 habitants.\n\nÀ noter : une petite commune n’est pas toujours à la campagne, certaines touchent une grande ville. Chiffres hors Mayotte.\n\nCombien d’habitants dans ta commune ?\n\nSource : Insee, « Structure de la population selon la taille des communes »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_POP_REFERENCE_STRUCTURE_COM\nPhoto : Frédéric Neupont, CC0 (recadrée, assombrie)\n\n#statdefrance #opendata #toulouse #lyon #population #communes #insee"
+  "caption": "Toulouse passe devant Lyon. Mais la France, c’est aussi beaucoup de petites communes.\n\nL’Insee a publié ce jeudi les nouveaux chiffres de population, au 1er janvier 2025. Toulouse devient la 3e ville du pays, avec près de 5 000 habitants de plus que Lyon.\n\nÀ l’échelle du pays, 49 % des gens vivent dans une commune de moins de 10 000 habitants.\n\nÀ noter : une petite commune n’est pas toujours à la campagne, certaines touchent une grande ville. Chiffres hors Mayotte.\n\nCombien d’habitants dans ta commune ?\n\nSource : Insee, « Structure de la population selon la taille des communes »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_POP_REFERENCE_STRUCTURE_COM\nPhoto : Frédéric Neupont, CC0 (recadrée, assombrie)\n\n#statdefrance #opendata #toulouse #lyon #population #communes #insee",
+  "ig_media_id": "18102222422680343",
+  "ig_permalink": "https://www.instagram.com/p/DhD4pp5ldk-/",
+  "published_at": "2026-12-17T20:03:12.074075+01:00"
 }
