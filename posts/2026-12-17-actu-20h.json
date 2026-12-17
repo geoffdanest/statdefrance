@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-17",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Territoires",
+  "palette": "nuit",
+  "template": "grille",
+  "num": "ACTU · 17.12",
+  "une": [
+    "Population : Toulouse passe devant Lyon.",
+    "Mais 49 % des gens vivent dans une commune de moins de 10 000 habitants."
+  ],
+  "photo": "posts/photos/2026-12-17-actu-20h.jpg",
+  "photo_credit": "Photo : Frédéric Neupont, CC0",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Toulouse_-_Place_du_Capitole_et_croix_occitane.jpg",
+  "photo_focus": 0.5,
+  "pct": 49,
+  "label": "des habitants de France vivent dans une commune de moins de 10 000 habitants.",
+  "question": "Combien d’habitants dans ta commune ?",
+  "source": "Insee, populations de référence (2025)",
+  "source_url": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_POP_REFERENCE_STRUCTURE_COM",
+  "dataset_id": "insee:DS_POP_REFERENCE_STRUCTURE_COM",
+  "calc": "DS_POP_REFERENCE_STRUCTURE_COM (mis en ligne le 17/12/2026), TIME_PERIOD = 2025, GEO_OBJECT = FRANCE, GEO = F (métropole + Guadeloupe, Martinique, Guyane, La Réunion ; pas de ligne Mayotte), POPREF_MEASURE = PMUN (population municipale) : moins de 200 hab. = 1 016 392 ; de 200 à moins de 10 000 = 32 548 275 ; 10 000 ou plus = 35 099 625 ; total = 68 664 292. (1 016 392 + 32 548 275) / 68 664 292 = 48,9 %, arrondi 49. Métropole seule (FM) : 49,9 %. La somme des départements redonne le total. Jeu distinct de DS_POPULATIONS_REFERENCE (post du 09/12 : 52 % des communes ont moins de 500 hab., autre chiffre, édition 2023). Toulouse 523 875 et Lyon 518 921 habitants (écart 4 954) : chiffres Insee au 1er janvier 2025, rapportés à l'identique par Ouest-France, LyonMag et webtoulousain ; les fichiers Insee par commune étaient trop gros pour la collecte. Présidentielle : ralliement de L'Après à Jean-Luc Mélenchon écarté (un seul titre, soutien partisan sans chiffre électoral neutre). Écartés : manifestations du 19/12 (sujet sensible), hommage à Ginette Kolinka, décès de Serge Moati, affaires judiciaires.",
+  "news_topic": "Recensement : Toulouse dépasse Lyon et devient la 3e ville de France",
+  "news_links": [
+    "https://www.ouest-france.fr/economie/demographie/infographies-recensement-la-population-de-toulouse-depasse-celle-de-lyon-le-classement-des-grandes-villes-de-france-chamboule-baca8926-fa0f-11f1-8d3c-6c4c1e8f88a2",
+    "https://www.lyonmag.com/article/155501/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france",
+    "https://webtoulousain.fr/2026/12/17/toulouse-officiellement-3eme-ville-de-france-devant-lyon-les-chiffres-de-linsee-devoiles/"
+  ],
+  "caption": "Toulouse passe devant Lyon. Mais la France, c’est aussi beaucoup de petites communes.\n\nL’Insee a publié ce jeudi les nouveaux chiffres de population, au 1er janvier 2025. Toulouse devient la 3e ville du pays, avec près de 5 000 habitants de plus que Lyon.\n\nÀ l’échelle du pays, 49 % des gens vivent dans une commune de moins de 10 000 habitants.\n\nÀ noter : une petite commune n’est pas toujours à la campagne, certaines touchent une grande ville. Chiffres hors Mayotte.\n\nCombien d’habitants dans ta commune ?\n\nSource : Insee, « Structure de la population selon la taille des communes »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_POP_REFERENCE_STRUCTURE_COM\nPhoto : Frédéric Neupont, CC0 (recadrée, assombrie)\n\n#statdefrance #opendata #toulouse #lyon #population #communes #insee"
+}
