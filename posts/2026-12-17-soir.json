@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 122",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Pauvreté",
   "template": "compare",
   "title": "La pauvreté frappe près de deux fois plus en ville qu’à la campagne.",
@@ -29,5 +29,8 @@
   "dataset_id": "insee:DS_ERFS_RETROPOLE",
   "question": "Ville ou campagne ?",
   "calc": "DS_ERFS_RETROPOLE, GEO = FM (France métropolitaine), TIME_PERIOD = 2024, ERFS_MEASURE = PR_MD60 (taux de pauvreté au seuil de 60 % du niveau de vie médian), AGE = _T, TPH = _T, EMPSTA_ENQ = _T, par MUN_DENSITY_LEVEL : DENSE_URBAN (urbain dense) 19,8 % ; INT_URBAN (urbain intermédiaire) 15,3 % ; RURAL 10,5 % (dont rural périurbain 9,5 %, rural non périurbain 12,0 %) ; ensemble 15,4 %. 19,8 / 10,5 = 1,9 → « près de deux fois ».",
-  "caption": "La pauvreté, un problème de campagnes oubliées ? Pas d’après les chiffres.\n\nEn 2024, 19,8 % des habitants des grandes villes vivent sous le seuil de pauvreté. À la campagne, c’est 10,5 % : près de deux fois moins.\n\nÀ noter : « grandes villes » = communes densément peuplées selon l’Insee ; France métropolitaine.\n\nVille ou campagne ?\n\nSource : Insee, « Indicateurs de pauvreté et de niveau de vie de 1996 à 2024 (données rétropolées) »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ERFS_RETROPOLE\n\n#statdefrance #opendata #pauvrete #ville #campagne #insee"
+  "caption": "La pauvreté, un problème de campagnes oubliées ? Pas d’après les chiffres.\n\nEn 2024, 19,8 % des habitants des grandes villes vivent sous le seuil de pauvreté. À la campagne, c’est 10,5 % : près de deux fois moins.\n\nÀ noter : « grandes villes » = communes densément peuplées selon l’Insee ; France métropolitaine.\n\nVille ou campagne ?\n\nSource : Insee, « Indicateurs de pauvreté et de niveau de vie de 1996 à 2024 (données rétropolées) »\nhttps://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_ERFS_RETROPOLE\n\n#statdefrance #opendata #pauvrete #ville #campagne #insee",
+  "ig_media_id": "18124237361045817",
+  "ig_permalink": "https://www.instagram.com/p/DhDq9bZHihS/",
+  "published_at": "2026-12-17T18:03:30.210321+01:00"
 }
