@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "slot": "actu20",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Logement",
   "palette": "nuit",
@@ -29,5 +29,8 @@
     "https://www.moneyvox.fr/votre-argent/actualites/111740/le-gel-des-apl-et-de-la-prime-activite-confirme-en-2027",
     "https://actu.orange.fr/politique/budget-2027-sebastien-lecornu-affronte-ses-dernieres-motions-de-censure-avant-l-adoption-definitive-l-express-via-6medias-CNT000002uhOxp.html"
   ],
-  "caption": "Pas de hausse pour les aides au logement l'an prochain.\n\nLe budget 2027 gèle ces aides : d'habitude, elles suivent chaque automne l'évolution des loyers. En septembre 2026, 5,5 millions de foyers en touchaient une, selon la DREES.\n\nÀ noter : chiffre provisoire.\n\nTu aurais dit combien ?\n\nSource : DREES, « Données mensuelles sur les prestations de solidarité », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/donnees-mensuelles-sur-les-prestations-de-solidarite\nPhoto : Ötzi99, CC BY\n\n#statdefrance #opendata #actu #logement #APL #budget2027 #drees"
+  "caption": "Pas de hausse pour les aides au logement l'an prochain.\n\nLe budget 2027 gèle ces aides : d'habitude, elles suivent chaque automne l'évolution des loyers. En septembre 2026, 5,5 millions de foyers en touchaient une, selon la DREES.\n\nÀ noter : chiffre provisoire.\n\nTu aurais dit combien ?\n\nSource : DREES, « Données mensuelles sur les prestations de solidarité », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/donnees-mensuelles-sur-les-prestations-de-solidarite\nPhoto : Ötzi99, CC BY\n\n#statdefrance #opendata #actu #logement #APL #budget2027 #drees",
+  "ig_media_id": "18092197343651111",
+  "ig_permalink": "https://www.instagram.com/p/DhGdgLJj7qV/",
+  "published_at": "2026-12-18T20:03:36.080940+01:00"
 }
