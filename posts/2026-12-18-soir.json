@@ -3,7 +3,7 @@
   "slot": "soir",
   "num": "N° 124",
   "palette": "nuit",
-  "status": "validated",
+  "status": "published",
   "theme": "Transports",
   "template": "matrice",
   "display": "+12%",
@@ -31,5 +31,8 @@
   "dataset_id": "sncf:frequentation-gares-archive",
   "question": "Tu pars en train à Noël ?",
   "calc": "frequentation-gares-archive, somme de total_voyageurs_<année> sur les 3 021 gares : 2015 = 2 621 371 521 ; 2017 = 2 731 425 717 ; 2019 = 2 732 888 017 ; 2020 = 1 428 835 200 ; 2022 = 2 598 819 834 ; 2023 = 2 789 110 073 ; 2024 = 3 068 305 604 (maximum de la série 2015-2024). 3 068 / 2 733 = 1,123 → « +12 % ». Chiffre différent du post N° 089 (Gare du Nord vs Marseille, jeu sncf:frequentation-gares).",
-  "caption": "Les gares n’ont jamais vu autant de monde.\n\nEn 2024, 3,1 milliards de voyageurs sont passés par les gares SNCF, 12 % de plus qu’avant le Covid (2,7 milliards en 2019).\n\nÀ noter : total des voyageurs des 3 000 gares du fichier SNCF.\n\nTu pars en train à Noël ?\n\nSource : SNCF, « Fréquentation en gares 2015 – 2024 [Archive] »\nhttps://ressources.data.sncf.com/explore/dataset/frequentation-gares-archive/\n\n#statdefrance #opendata #transports #train #sncf #gares"
+  "caption": "Les gares n’ont jamais vu autant de monde.\n\nEn 2024, 3,1 milliards de voyageurs sont passés par les gares SNCF, 12 % de plus qu’avant le Covid (2,7 milliards en 2019).\n\nÀ noter : total des voyageurs des 3 000 gares du fichier SNCF.\n\nTu pars en train à Noël ?\n\nSource : SNCF, « Fréquentation en gares 2015 – 2024 [Archive] »\nhttps://ressources.data.sncf.com/explore/dataset/frequentation-gares-archive/\n\n#statdefrance #opendata #transports #train #sncf #gares",
+  "ig_media_id": "18120695351029214",
+  "ig_permalink": "https://www.instagram.com/p/DhGPxUuj2l3/",
+  "published_at": "2026-12-18T18:03:41.232288+01:00"
 }
