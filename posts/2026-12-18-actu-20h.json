@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "slot": "actu20",
+  "status": "validated",
+  "auto": true,
+  "theme": "Logement",
+  "palette": "nuit",
+  "template": "carte",
+  "num": "ACTU · 18.12",
+  "une": [
+    "Les aides au logement gelées en 2027.",
+    "5,5 millions de foyers sont concernés."
+  ],
+  "photo": "posts/photos/2026-12-18-actu-20h.jpg",
+  "photo_credit": "Photo : Ötzi99, CC BY",
+  "photo_source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/204637662",
+  "photo_focus": 0.5,
+  "number": "5,5",
+  "unit": "millions de foyers",
+  "hook": "touchaient une aide au logement en septembre 2026.",
+  "question": "Tu aurais dit combien ?",
+  "source": "DREES, prestations de solidarité (2026)",
+  "source_url": "https://www.data.gouv.fr/datasets/donnees-mensuelles-sur-les-prestations-de-solidarite",
+  "dataset_id": "drees:donnees-mensuelles-sur-les-prestations-de-solidarite",
+  "calc": "DREES, « Données mensuelles sur les prestations de solidarité » (collecte news.yml du 18/12/2026, dossier drees-donnees-mensuelles-sur-les-prestations-de-solidarite, sans meta.json ; page du jeu sur data.gouv.fr, mise à jour décembre 2026). Filtre serie = Aides_logement_beneficiaires (« Aides au logement - nombre de bénéficiaires »), nom_region = Ensemble, nom_departement = Ensemble, mois = 2026-09 : valeur = 5 471 600 (maturité Provisoire, unité Effectif), arrondi 5,5 millions. Dernier mois disponible pour cette série : 2026-09. Repères : 2025-09 = 5 494 700 ; 2021-09 = 5 778 200. Même chiffre (« 5,47 millions de foyers en septembre 2026, selon la DREES ») cité par Moneyvox le 15/12/2026. Jeu jamais utilisé dans posts/. Info : franceinfo 18/12 « gel des APL » parmi les principales mesures du budget 2027 ; article 74 du PLF 2027 (passé au 49.3) : les revalorisations des aides au logement (habituellement en octobre selon l'indice de référence des loyers) et de la prime d'activité « ne sont pas appliquées en 2027 » (Moneyvox 15/12). Dernières motions de censure examinées à l'Assemblée ce vendredi à partir de 16h avant adoption définitive (L'Express via Orange, 18/12) ; la une ne dit pas « adopté ». Post de 12h (dette publique record) : sujet différent. Écartés : mobilisation du 19/12 (sujet sensible, maintien de l'ordre), disparition de Luka (fait divers), Crépol, Depardieu, Falco, Le Pen (judiciaire), Lampedusa (drame), décès de W. Sheller, OM (sport), soutien de B. Cazeneuve à R. Glucksmann (soutien partisan, un seul titre). Photo : main tournant une clé dans une serrure de porte d'entrée, Wikimedia Commons (Ötzi99, « Schlüssel im Profilzylinder eines Schutzbeschlags 2026-07-23 02 »), CC BY, aucune personne reconnaissable, réduite à 1 600 px.",
+  "news_topic": "Budget 2027 : le gel des aides au logement (APL) maintenu dans les textes en voie d'adoption définitive",
+  "news_links": [
+    "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
+    "https://www.moneyvox.fr/votre-argent/actualites/111740/le-gel-des-apl-et-de-la-prime-activite-confirme-en-2027",
+    "https://actu.orange.fr/politique/budget-2027-sebastien-lecornu-affronte-ses-dernieres-motions-de-censure-avant-l-adoption-definitive-l-express-via-6medias-CNT000002uhOxp.html"
+  ],
+  "caption": "Pas de hausse pour les aides au logement l'an prochain.\n\nLe budget 2027 gèle ces aides : d'habitude, elles suivent chaque automne l'évolution des loyers. En septembre 2026, 5,5 millions de foyers en touchaient une, selon la DREES.\n\nÀ noter : chiffre provisoire.\n\nTu aurais dit combien ?\n\nSource : DREES, « Données mensuelles sur les prestations de solidarité », data.gouv.fr\nhttps://www.data.gouv.fr/datasets/donnees-mensuelles-sur-les-prestations-de-solidarite\nPhoto : Ötzi99, CC BY\n\n#statdefrance #opendata #actu #logement #APL #budget2027 #drees"
+}
