@@ -1,0 +1,33 @@
+{
+  "source": "ademe",
+  "dataset_id": "ademe:g3cgx7jb3cmys5voxz1mrm22",
+  "title": "DPE Logements neufs  (depuis juillet 2021)",
+  "page": "https://data.ademe.fr/datasets/g3cgx7jb3cmys5voxz1mrm22",
+  "organization": "ADEME",
+  "description": "### Le Diagnostic de Performance Energétique (DPE) IMPORTANT : en raison d’une modification d’informations concernant l’ensemble des DPE, l’actualisation hebdomadaire de ce jeu de données est provisoirement suspendue depuis le 15/12/2026 . La mise à disposition progressive de ces modifications dans le jeu de données se fera à partir du début du mois de janvier 2027. Le Diagnostic de Performance Energétique (DPE) renseigne sur la performance énergétique et environnementale d’un logement ou d’un bâtiment, en évaluant sa **consommation d’énergie** et son impact en matière d’**émissions de gaz à effet de serre**. Le contenu et les modalités d’établissement du DPE sont réglementés. Le DPE contient des informations sur les caractéristiques du bâtiment ou du logement (surface, orientation, murs, fenêtres, matériaux, etc.) ainsi que sur ses équipements (de chauffage, de production d’eau chaude sanitaire, de ventilation, etc.) Pour les logements, le DPE a fait l’objet d’une réforme entrée en vigueur le 1er juillet 2021. Son objectif est de fiabiliser le DPE afin d’en faire le dispositif central dans la réglementation liée à la rénovation énergétique. Les principales évolutions sont : * Généralisation de la méthode de calcul (3CL) à tous les logements * Passage de 3 à 5 usages énergétiques (ajout des consommations d’éclairage et d’auxiliaire) * Intégration d’un double-seuil prenant en compte les émissions de gaz à effet de serre dans l’étiquette DPE. ![](https://files.gitbook.com/v0/b/",
+  "resource_title": "DPE Logements neufs  (depuis juillet 2021)",
+  "resource_url": "https://data.ademe.fr/data-fair/api/v1/datasets/g3cgx7jb3cmys5voxz1mrm22/lines?format=csv&size=10000",
+  "last_modified": "2026-12-16T22:16:12.987Z",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "vent",
+  "query": "vent",
+  "news": [
+    {
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La vie aventureuse des « mamans nomades » : « On a fait tourner une mappemonde et on est partis dans le premier pays sur lequel on est tombés »",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/19/la-vie-aventureuse-des-mamans-nomades-on-a-fait-tourner-une-mappemonde-et-on-est-partis-dans-le-premier-pays-sur-lequel-on-est-tombes_6823351_4497916.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

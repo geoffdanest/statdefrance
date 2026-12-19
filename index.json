@@ -1,0 +1,669 @@
+{
+  "generated_at": "2026-12-19T17:45:55.248752+00:00",
+  "keywords": [
+    "tempête",
+    "vent",
+    "catastrophe naturelle",
+    "intempéries"
+  ],
+  "mode": "news",
+  "trends": [
+    {
+      "query": "aficionados",
+      "traffic": "500+",
+      "news": [
+        "Grandes Ligas y sindicato vuelven a negociar, sin acuerdo a la vista",
+        "Cómo el cierre patronal de la « MLB » podría tener consecuencias «catastróficas» más allá del campo de béisbol: «Ya no importamos»",
+        "Encuesta: fans creen que tope salarial ayuda a la igualdad"
+      ]
+    },
+    {
+      "query": "vanessa",
+      "traffic": "500+",
+      "news": [
+        "Tiger Woods Shares Rare Look at Life With Vanessa Trump in Heartfelt Birthday Message",
+        "Kai Trump Celebrates Mom Vanessa’s 49th Birthday After Cancer: ‘This Year Hasn’t Been the Easiest’",
+        "Kai Trump posts touching photo of her mom Vanessa's cancer treatment"
+      ]
+    },
+    {
+      "query": "geneviève bujold décédée",
+      "traffic": "200+",
+      "news": [
+        "Mort de Geneviève Bujold, actrice farouchement indépendante",
+        "Actrice lumineuse et indocile, partenaire de Jean-Paul Belmondo dans L’Incorrigible, Geneviève Bujold est morte à l’âge de 84 ans",
+        "L’indépendante et indomptable actrice Geneviève Bujold a rendu l’âme"
+      ]
+    },
+    {
+      "query": "melania trump",
+      "traffic": "200+",
+      "news": [
+        "Melania Trump rules out UN ambassador job — joining Ivanka in rebuffing president",
+        "Trump suggests Ivanka or Melania for U.N. ambassador; Ivanka rules herself out",
+        "Ivanka Trump, firmly out of her father’s political orbit, declines UN post | CNN Politics"
+      ]
+    },
+    {
+      "query": "milan - como",
+      "traffic": "100+",
+      "news": [
+        "Live Blog: Milan vs Como | Serie A",
+        "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
+        "Pronóstico Ac Milán - Como 1907 - Serie A"
+      ]
+    },
+    {
+      "query": "classement manchester city – hull city",
+      "traffic": "5000+",
+      "news": [
+        "Avec Rayan Cherki titulaire, Manchester City bat Hull et revient à 3 points d'Arsenal, Leeds quatrième",
+        "Premier League - Un doublé d'Erling Haaland et Manchester City s'impose sans briller face à Hull City (2-1)",
+        "Premier League : Man City se rassure contre Hull City, Leeds se rapproche du podium"
+      ]
+    },
+    {
+      "query": "a64",
+      "traffic": "200+",
+      "news": [
+        "Excès de vitesse sur l'A64 dans les Hautes-Pyrénées : 21 infractions relevées en 3 heures par les gendarmes, 7 permis retirés avant même le début des vacances",
+        "\"Un véhicule à contresens sur le périphérique de Toulouse\" pendant plusieurs minutes après plusieurs accidents signalés",
+        "Accident sur le périphérique au sud de Toulouse ce vendredi après-midi : plusieurs kilomètres de bouchons pour rejoindre l'A64"
+      ]
+    },
+    {
+      "query": "classement fc augsbourg – sc paderborn 07",
+      "traffic": "200+",
+      "news": [
+        "Augsburg vs Paderborn: German Bundesliga stats & head-to-head",
+        "Preview: Augsburg vs SC Paderborn - prediction, team news, lineups",
+        "Augsburg-Paderborn, Saturday: Augsburg arrive with two absentees"
+      ]
+    },
+    {
+      "query": "mer noire",
+      "traffic": "1000+",
+      "news": [
+        "EN DIRECT, guerre en Ukraine : l’UE apporte son soutien à la Roumanie et prépare un protocole d’urgence après l’attaque de navires marchands en mer Noire",
+        "La Roumanie accuse la Russie d'être responsable des attaques contre trois navires marchands en mer Noire",
+        "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou"
+      ]
+    },
+    {
+      "query": "centre pénitentiaire de riom",
+      "traffic": "200+",
+      "news": [
+        "Puy-de-Dôme : un détenu du centre pénitentiaire de Riom agresse plusieurs agents de la prison",
+        "Riom : un détenu agresse les agents avec des excréments lors du repas du soir",
+        "Prison de Riom : Agression en MA2 6 agents touchés"
+      ]
+    }
+  ],
+  "wiki_top": [
+    {
+      "article": "William Sheller",
+      "views": 322334
+    },
+    {
+      "article": "Richard Kolinka",
+      "views": 44974
+    },
+    {
+      "article": "Ginette Kolinka",
+      "views": 42393
+    },
+    {
+      "article": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "views": 42389
+    },
+    {
+      "article": "General Sherman (arbre)",
+      "views": 36785
+    },
+    {
+      "article": "Alexandre le Bienheureux",
+      "views": 30163
+    },
+    {
+      "article": "Serge Moati",
+      "views": 25288
+    },
+    {
+      "article": "Roman Kolinka",
+      "views": 23784
+    },
+    {
+      "article": "Mike Horn",
+      "views": 19232
+    },
+    {
+      "article": "Sarah Knafo",
+      "views": 17835
+    },
+    {
+      "article": "XXX",
+      "views": 17746
+    },
+    {
+      "article": "David Lisnard",
+      "views": 17276
+    },
+    {
+      "article": "Geneviève Bujold",
+      "views": 17261
+    },
+    {
+      "article": "JonBenét Ramsey",
+      "views": 16988
+    },
+    {
+      "article": "Inoxtag",
+      "views": 15760
+    },
+    {
+      "article": "Avengers: Doomsday",
+      "views": 15371
+    },
+    {
+      "article": "Aurélie Casse",
+      "views": 13745
+    },
+    {
+      "article": "Georges Ibrahim Abdallah",
+      "views": 12859
+    },
+    {
+      "article": "XNXX",
+      "views": 12806
+    },
+    {
+      "article": "Championnat d'Europe féminin de handball 2026",
+      "views": 12591
+    },
+    {
+      "article": "Françoise Brion",
+      "views": 11366
+    },
+    {
+      "article": "N'oubliez pas les paroles !",
+      "views": 11152
+    },
+    {
+      "article": "Marlène Jobert",
+      "views": 11035
+    },
+    {
+      "article": "Michel-Ange",
+      "views": 10844
+    },
+    {
+      "article": "Anne Nguyen (femme politique)",
+      "views": 10139
+    },
+    {
+      "article": "Marie Trintignant",
+      "views": 9208
+    },
+    {
+      "article": "Décès en décembre 2026",
+      "views": 8926
+    },
+    {
+      "article": "Anaclet Wamba",
+      "views": 8883
+    },
+    {
+      "article": "Timothée Chalamet",
+      "views": 8112
+    },
+    {
+      "article": "Liste des communes de France les plus peuplées",
+      "views": 8048
+    },
+    {
+      "article": "Sylvain Durif",
+      "views": 7997
+    },
+    {
+      "article": "Discographie de Georges Brassens",
+      "views": 7852
+    },
+    {
+      "article": "Cyril Féraud",
+      "views": 7760
+    },
+    {
+      "article": "Soudan du Sud",
+      "views": 7741
+    },
+    {
+      "article": "Incendies (film)",
+      "views": 7637
+    },
+    {
+      "article": "Téléphone (groupe)",
+      "views": 7630
+    },
+    {
+      "article": "Philippe Noiret",
+      "views": 7611
+    },
+    {
+      "article": "TeddyBear",
+      "views": 7553
+    },
+    {
+      "article": "Dune, troisième partie",
+      "views": 7303
+    },
+    {
+      "article": "Marcello Mastroianni",
+      "views": 7268
+    }
+  ],
+  "by_source": {
+    "data.gouv": 1,
+    "insee": 2,
+    "education": 1,
+    "odre": 1,
+    "sncf": 1,
+    "drees": 1,
+    "odisse": 1,
+    "ademe": 1
+  },
+  "actu_by_source": {
+    "data.gouv": 1,
+    "insee": 2,
+    "education": 1,
+    "odre": 1,
+    "sncf": 1,
+    "drees": 1,
+    "odisse": 1,
+    "ademe": 1
+  },
+  "headlines": [
+    {
+      "title": "Mobilisation du 19 décembre : des cortèges non autorisés au cœur de Paris et des tensions dans plusieurs villes, pas d'\"incident notable\" lors de la manifestation autorisée dans la capitale",
+      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+      "link": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Ça pique hein\" : des vidéos des caméras piétons des policiers montrent le tir de LBD qui a éborgné un lycéen à Tours",
+      "link": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/ca-pique-hein-des-videos-des-cameras-pietons-des-policiers-montrent-le-tir-de-lbd-qui-a-eborgne-un-lyceen-a-tours_8336547.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
+      "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+      "link": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Au Musée postal, à Paris, les bonnes fées se sont penchées sur une exposition qui réveille les contes d'autrefois",
+      "link": "https://www.franceinfo.fr/culture/arts-expos/au-musee-postal-a-paris-les-bonnes-fees-se-sont-penchees-sur-une-exposition-qui-reveille-les-contes-d-autrefois_8320287.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver \"de nouveaux investisseurs\" ou \"un plan de cession\"",
+      "link": "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Un homme de 21 ans tué par balles dans une fusillade à Roubaix, un autre grièvement blessé",
+      "link": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/roubaix/un-homme-de-23-ans-tue-par-balle-dans-une-fusillade-a-roubaix-un-autre-grievement-blesse-3469034.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La Fondation Brigitte Bardot assignée au tribunal par l'ex-compagnon de la star",
+      "link": "https://www.franceinfo.fr/culture/cinema/brigitte-bardot/la-fondation-brigitte-bardot-assignee-au-tribunal-par-l-ex-compagnon-de-la-star_8336730.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Le musée Guggenheim de New York réduit ses effectifs après l'ouverture de celui d'Abou Dhabi",
+      "link": "https://www.franceinfo.fr/culture/arts-expos/le-musee-guggenheim-de-new-york-reduit-ses-effectifs-apres-l-ouverture-de-celui-d-abou-dhabi_8336565.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro",
+      "link": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "457 enquêtes mettant en cause des policiers ont été ouvertes depuis le début du mouvement lycéen et de la mobilisation sociale, selon le patron de l'IGPN",
+      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/depuis-le-debut-du-mouvement-lyceen-et-de-la-mobilisation-sociale-457-enquetes-mettant-en-cause-des-policiers-ont-ete-ouvertes-selon-le-patron-de-l-igpn_8336493.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Sous une semaine, je saurai si je suis assez femme\" : la judokate Romane Dicko s'est résignée à passer un test de féminité en vue des JO 2028",
+      "link": "https://www.franceinfo.fr/les-jeux-olympiques/los-angeles-2028/sous-une-semaine-je-saurai-si-je-suis-assez-femme-la-judokate-romane-dicko-s-est-resignee-a-passer-un-test-de-feminite-en-vue-des-jo-2028_8336616.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts",
+      "link": "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Les douze indispensables thrillers et polars français 2026 pour bien frissonner en fin d'année",
+      "link": "https://www.franceinfo.fr/culture/livres/les-douze-indispensables-thrillers-et-polars-francais-2026-pour-bien-frissonner-en-fin-d-annee_8319813.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Cyprien Sarrazin fait l'impasse sur l'étape de Coupe du monde de ski à Bormio, lieu de sa grave blessure il y a deux ans",
+      "link": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/cyprien-sarrazin-fait-l-impasse-sur-l-etape-de-coupe-du-monde-de-ski-a-bormio-lieu-de-sa-grave-blessure-il-y-a-deux-ans_8336583.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, cinq personnes légèrement blessées",
+      "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
+      "link": "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Une réelle faiblesse\" : le contournement du veto de Donald Trump par le Congrès, signe de la perte d'influence du président américain sur les républicains",
+      "link": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/une-reelle-faiblesse-le-contournement-du-veto-de-donald-trump-par-le-congres-signe-de-la-perte-d-influence-du-president-americain-sur-les-republicains_8334828.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+      "link": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"L'impact du 17 octobre a été majeur\" : les restaurateurs parisiens notent une baisse de la fréquentation depuis le début de la mobilisation",
+      "link": "https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "\"Ils sont en train de tuer tout le commerce\": des commerçants parisiens résignés, à l'aube d'une nouvelle journée de mobilisation",
+      "link": "https://www.franceinfo.fr/societe/manifestations/reportage-ils-sont-en-train-de-tuer-tout-le-commerce-des-commercants-parisiens-resignes-a-l-aube-d-une-nouvelle-journee-de-mobilisation_8335761.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "EN DIRECT, mobilisations du 19 décembre : inquiétudes pour la fin de journée à Paris ; situation tendue à Marseille, à Lyon ou encore à Nantes",
+      "link": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Y aura-t-il de la haine à Noël ? Quand la présidentielle met en péril nos relations familiales et amicales",
+      "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/y-aura-t-il-de-la-haine-a-noel-quand-la-presidentielle-met-en-peril-nos-relations-familiales-et-amicales_6823251_4500055.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "La vie aventureuse des « mamans nomades » : « On a fait tourner une mappemonde et on est partis dans le premier pays sur lequel on est tombés »",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/19/la-vie-aventureuse-des-mamans-nomades-on-a-fait-tourner-une-mappemonde-et-on-est-partis-dans-le-premier-pays-sur-lequel-on-est-tombes_6823351_4497916.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : l’UE apporte son soutien à la Roumanie et prépare un protocole d’urgence après l’attaque de navires marchands en mer Noire",
+      "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
+      "link": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "De Tadej Pogacar à Jonas Vingegaard, les rumeurs de transfert de Paul Seixas agitent le peloton",
+      "link": "https://www.lemonde.fr/sport/article/2026/12/19/de-tadej-pogacar-a-jonas-vingegaard-les-rumeurs-de-transfert-de-paul-seixas-agitent-le-peloton_6823439_3242.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique »",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "« Phony », sur Disney+ : la crise d’adolescence d’un jeune garçon en mal de mère",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/19/phony-sur-disney-la-crise-d-adolescence-d-un-jeune-garcon-en-mal-de-mere_6823435_3246.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "« Etre un bandit, c’est presque un honneur » : le cinéaste Rabah Ameur-Zaïmeche dévoile ses « paysages alternatifs »",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/19/etre-un-bandit-c-est-presque-un-honneur-le-cineaste-rabah-ameur-zaimeche-devoile-ses-paysages-alternatifs_6823425_3246.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Un jour, une visite, spécial bac : découvrir le poste de commandement de Rol-Tanguy, à 20 mètres sous Paris",
+      "link": "https://www.lemonde.fr/intimites/article/2026/12/19/un-jour-une-visite-special-bac-decouvrir-le-poste-de-commandement-de-rol-tanguy-a-20-metres-sous-paris_6823394_6190330.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Le Rwanda va accueillir des migrants expulsés d’Europe : « L’idée est de leur montrer qu’emprunter ces routes dangereuses ne sert plus à rien »",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/19/le-rwanda-va-accueillir-des-migrants-expulses-d-europe-l-idee-est-de-leur-montrer-qu-emprunter-ces-routes-dangereuses-ne-sert-plus-a-rien_6823284_3212.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Comment est financé le Canon français ?",
+      "link": "https://www.20minutes.fr/societe/4270978-20261219-comment-finance-canon-francais?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "Extraterrestres, météorites ou débris spatiaux : Les assurances couvrent-elles les dégâts ?",
+      "link": "https://www.20minutes.fr/societe/4270015-20261219-extraterrestres-meteorites-debris-spatiaux-assurances-couvrent-elles-degats?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "EN DIRECT : Mobilisation du 19 décembre : 370 interpellations en France, dont 44 à Paris, selon le ministère de l’Intérieur...",
+      "link": "https://www.20minutes.fr/societe/4271093-20261219-direct-mobilisation-19-decembre-avant-manifs-laurent-nunez-pointe-mouvances-ultragauche-extreme-gauche-radicalisee?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "Tempête Diane : Orages, pluie, rafales… À quoi faut-il s’attendre ce week-end ?",
+      "link": "https://www.20minutes.fr/planete/4270948-20261218-tempete-diane-orages-pluie-rafales-quoi-faut-attendre-week-end?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "Pourquoi la tenue de Timothée Chalamet a entraîné l’annulation de l’avant-première de « Dune : Troisième partie » ?",
+      "link": "https://www.20minutes.fr/arts-stars/cinema/4271112-20261219-pourquoi-tenue-timothee-chalamet-entraine-annulation-avant-premiere-dune-troisieme-partie?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "À l’approche de Noël, gare aux fausses pubs de jouets générées par intelligence artificielle",
+      "link": "https://www.20minutes.fr/high-tech/by-the-web/4271084-20261219-approche-noel-gare-fausses-pubs-jouets-generees-intelligence-artificielle?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "EN IMAGES : Le nouveau Top 20 des villes les plus peuplées de France",
+      "link": "https://www.20minutes.fr/diaporama/diaporama-4270965-images-nouveau-top-20-villes-plus-peuplees-france?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "« Dunesday » : les cinémas se sont préparés à un week-end qui pourrait dépasser le phénomène « Barbenheimer »",
+      "link": "https://www.20minutes.fr/arts-stars/people/4270460-20261219-dunesday-cinemas-prepares-week-end-pourrait-depasser-phenomene-barbenheimer?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "« On en a marre de Noël »… Un maire RN saisit l’Education nationale pour une chanson de maternelle",
+      "link": "https://www.20minutes.fr/high-tech/by-the-web/4271100-20261219-marre-noel-maire-rn-saisit-education-nationale-chanson-maternelle?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "États-Unis : L’Intelligence artificielle va-t-elle seconder les contrôleurs aériens ?",
+      "link": "https://www.20minutes.fr/monde/4271109-20261219-etats-unis-intelligence-artificielle-va-seconder-controleurs-aeriens?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "« Un bon accueil, s’il se comporte comme un bon garçon »… C’était quoi ce gros coup de pression de Pogacar à Seixas ?",
+      "link": "https://www.20minutes.fr/sport/cyclisme/tour-de-france/4271099-20261219-bon-accueil-comporte-comme-bon-garcon-quoi-gros-coup-pression-pogacar-seixas?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "Bernard d’Ormale assigne la Fondation Brigitte Bardot au tribunal",
+      "link": "https://www.20minutes.fr/justice/4271111-20261219-bernard-ormale-assigne-fondation-brigitte-bardot-tribunal?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "En images - Hommage à Ginette Kolinka : Macron, Hollande, Ruquier, Chenu… Qui était présent ce jeudi ?",
+      "link": "https://www.20minutes.fr/diaporama/diaporama-4270709-images-hommage-ginette-kolinka-macron-ruquier-chenu-present-jeudi?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "Huit adolescents tunisiens en voyage éducatif portés disparus à Londres",
+      "link": "https://www.20minutes.fr/monde/4271105-20261219-huit-adolescents-tunisiens-voyage-educatifs-portes-disparus-londres?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "EN DIRECT Présidentielle 2027 : « Le projet de société de David Lisnard, c’est la loi du plus fort » pour le ministre David Amiel...",
+      "link": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "En images. Le casting de la saison 16 de « Danse avec les stars » se dévoile",
+      "link": "https://www.20minutes.fr/diaporama/diaporama-4269254-images-casting-saison-16-danse-stars-devoile?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    },
+    {
+      "title": "Guerre en Ukraine : Trois cargos visés par des drones en mer Noire, Bucarest accuse la Russie",
+      "link": "https://www.20minutes.fr/monde/ukraine/4271102-20261219-guerre-ukraine-trois-cargos-vises-drones-mer-noire-bucarest-accuse-russie?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ],
+  "datasets": [
+    {
+      "dataset_id": "63e235d52875d95fd7c1b0fe",
+      "title": "Tempêtes et Submersions historiques",
+      "organization": "Autorité de sûreté nucléaire et de radioprotection",
+      "origin": "actu",
+      "label": "tempête",
+      "source": "data.gouv",
+      "dir": "tempetes-et-submersions-historiques"
+    },
+    {
+      "dataset_id": "insee:DS_BTS_SERIES",
+      "title": "Salaires annuels dans le secteur privé - séries longues",
+      "organization": "Insee",
+      "origin": "actu",
+      "label": "vent",
+      "source": "insee",
+      "dir": "insee-ds_bts_series"
+    },
+    {
+      "dataset_id": "insee:DS_ENQPAT_TRANSM",
+      "title": "Transmissions intergénérationnelles",
+      "organization": "Insee",
+      "origin": "actu",
+      "label": "vent",
+      "source": "insee",
+      "dir": "insee-ds_enqpat_transm"
+    },
+    {
+      "dataset_id": "education:fr-en-lits-internats-publics-2d",
+      "title": "Nombre de lits dans les internats des établissements publics du second degré",
+      "organization": "Ministère de l'Éducation nationale",
+      "origin": "actu",
+      "label": "vent",
+      "source": "education",
+      "dir": "education-fr-en-lits-internats-publics-2d"
+    },
+    {
+      "dataset_id": "odre:courbes-de-production-mensuelles-eolien-solaire-complement-de-remuneration",
+      "title": "Courbes de production mensuelles Eolien & Solaire (complément de rémunération)",
+      "organization": "ODRÉ (RTE, GRTgaz, Enedis…)",
+      "origin": "actu",
+      "label": "vent",
+      "source": "odre",
+      "dir": "odre-courbes-de-production-mensuelles-eolien-solaire-complement-de-remuneration"
+    },
+    {
+      "dataset_id": "sncf:previweb-direction-des-achats-groupe-sncf-v4",
+      "title": "Achats : prévisions de consultations à 24 mois (previweb)",
+      "organization": "SNCF",
+      "origin": "actu",
+      "label": "vent",
+      "source": "sncf",
+      "dir": "sncf-previweb-direction-des-achats-groupe-sncf-v4"
+    },
+    {
+      "dataset_id": "drees:organismes_complementaires_comptes_detailles",
+      "title": "Organismes complémentaires santé - Comptes détaillés",
+      "organization": "DREES",
+      "origin": "actu",
+      "label": "vent",
+      "source": "drees",
+      "dir": "drees-organismes-complementaires-comptes-detailles"
+    },
+    {
+      "dataset_id": "odisse:ira-hospit-casgraves",
+      "title": "IRA National - Hospitalier - Cas graves",
+      "organization": "Santé publique France",
+      "origin": "actu",
+      "label": "vent",
+      "source": "odisse",
+      "dir": "odisse-ira-hospit-casgraves"
+    },
+    {
+      "dataset_id": "ademe:g3cgx7jb3cmys5voxz1mrm22",
+      "title": "DPE Logements neufs  (depuis juillet 2021)",
+      "organization": "ADEME",
+      "origin": "actu",
+      "label": "vent",
+      "source": "ademe",
+      "dir": "ademe-g3cgx7jb3cmys5voxz1mrm22"
+    }
+  ]
+}

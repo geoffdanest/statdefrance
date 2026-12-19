@@ -1,0 +1,33 @@
+{
+  "source": "education",
+  "dataset_id": "education:fr-en-lits-internats-publics-2d",
+  "title": "Nombre de lits dans les internats des établissements publics du second degré",
+  "page": "https://data.education.gouv.fr/explore/dataset/fr-en-lits-internats-publics-2d/",
+  "organization": "Ministère de l'Éducation nationale",
+  "description": "Avertissement : ce jeu de données n’est plus actualisé. Chaque année, l'enquête Immobilier - Cadre de vie recense les lits d'internat et combien d'entre eux sont occupés. Le établissements ventilent ces lits par niveau pré-bac ou post-bac et par genre. Seuls les établissements publics du second degré sont interrogés. S’agissant de données d’enquête, les informations relatives au nombre de lits ne sont parfois pas renseignées, ou de façon incomplète, par les établissements (valeurs manquantes). Le jeu de données ne permet donc pas de calculer des agrégats, notamment au niveau national, mais uniquement de disposer d’informations au niveau de chaque établissement. Une cité scolaire est un ensemble immobilier constitué d’au moins 2 établissements scolaires publics qui utilisent en commun des locaux, et dont au moins un est un établissement du 2nd degré. La variable binaire cite_scolaire indique 1 si l'établissement est en cité scolaire, 0 sinon. Si l'établissement est en cité scolaire, alors les données sont agrégées au niveau de la cité scolaire. L'UAI correspond à l'UAI de l'établissement tête de cité scolaire. Ce jeu de données recense les établissements qui ont un internat dépendant. Cependant, d'autres établissements peuvent proposer le service d'internat sans avoir d'internat, c'est-à-dire que les élèves internes de l'établissements sont hébergés dans un internat dépendant d'un autre établissement. Ceux-ci ne figurent pas dans le jeu de données. Les indicateurs ont été calc",
+  "resource_title": "Nombre de lits dans les internats des établissements publics du second degré",
+  "resource_url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-lits-internats-publics-2d/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-07-29T14:46:59.296000+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "vent",
+  "query": "vent",
+  "news": [
+    {
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La vie aventureuse des « mamans nomades » : « On a fait tourner une mappemonde et on est partis dans le premier pays sur lequel on est tombés »",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/19/la-vie-aventureuse-des-mamans-nomades-on-a-fait-tourner-une-mappemonde-et-on-est-partis-dans-le-premier-pays-sur-lequel-on-est-tombes_6823351_4497916.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

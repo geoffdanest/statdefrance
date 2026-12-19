@@ -1,0 +1,27 @@
+{
+  "source": "data.gouv",
+  "dataset_id": "63e235d52875d95fd7c1b0fe",
+  "title": "Tempêtes et Submersions historiques",
+  "page": "https://www.data.gouv.fr/datasets/tempetes-et-submersions-historiques",
+  "organization": "Autorité de sûreté nucléaire et de radioprotection",
+  "description": "Lors des journées REFMAR 2016, l’intérêt d’un groupe de travail (GT <http://refmar.shom.fr/evenements_remarquables/gt_tsh>) pluridisciplinaire sur le sujet des submersions et tempêtes historiques a été souligné. Depuis, ingénieurs, chercheurs, statisticiens et historiens appartenant à différents organismes (ASNR, EDF, Shom, BRGM, ARTELIA, UPLC 17, CEREMA, LIENSs) se réunissent au sein du groupe de travail « Tempêtes et Submersions historiques » (GT) dans le but de mutualiser les informations de tempêtes et submersions historiques au sein notamment d’une base de données commune. La base de données développée par l’ASNR a été retenue par les membres du GT comme un outil de mutualisation des apports de chacun. L’ASNR assure dans un premier temps la gestion et la maintenance de la base ainsi que l’organisation du GT.\nLa base de données BDDTSH (Base De Données Tempêtes et Submersions Historiques) recense tout type de documents relatifs à des tempêtes ou des submersions historiques sur le littoral Manche et Atlantique et permet d’extraire rapidement les niveaux d’eau ou impacts mentionnés dans les sources.  Les données disponibles dans la base sont entièrement publiques, la BD Tempêtes et Submersions historiques est soumise à la licence open source. La base de données recense plus de 800 événements en janvier 2021.\n\nUne interface graphique est également mise à disposition afin de consulter ces données sur [bddtsh.asnr.fr](https://bddtsh.asnr.fr)&#x20;\n\nLe fichier CSV mis à disposit",
+  "resource_title": "bddtsh.csv",
+  "resource_url": "https://static.data.gouv.fr/resources/tempetes-et-submersions-historiques/20230223-120256/bddtsh.csv",
+  "last_modified": "2023-02-24T10:33:38.126000+00:00",
+  "license": "lov2",
+  "origin": "actu",
+  "label": "tempête",
+  "query": "tempête",
+  "news": [
+    {
+      "title": "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "Tempête Diane : Orages, pluie, rafales… À quoi faut-il s’attendre ce week-end ?",
+      "link": "https://www.20minutes.fr/planete/4270948-20261218-tempete-diane-orages-pluie-rafales-quoi-faut-attendre-week-end?at_medium=display&at_campaign=149",
+      "feed": "https://www.20minutes.fr/feeds/rss-une.xml"
+    }
+  ]
+}

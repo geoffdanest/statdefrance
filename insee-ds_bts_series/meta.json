@@ -1,0 +1,34 @@
+{
+  "source": "insee",
+  "dataset_id": "insee:DS_BTS_SERIES",
+  "title": "Salaires annuels dans le secteur privé - séries longues",
+  "page": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_BTS_SERIES",
+  "organization": "Insee",
+  "description": "Le champ correspond aux salariés du privé, y compris alternants, stagiaires et bénéficiaires de contrats aidés ; hors salariés de l'agriculture et salariés des particuliers-employeurs. Les données sont ventilées selon le sexe et la catégorie socioprofessionnelle, et calculées au lieu de travail.\nCes données peuvent également être consultées dans l'outil de datavisualisation sur les salaires et dans l’Insee Résultats sur les séries longues sur les salaires.",
+  "resource_title": "DS_BTS_SERIES",
+  "resource_url": "https://api.insee.fr/melodi/file/DS_BTS_SERIES/DS_BTS_SERIES_CSV_FR",
+  "last_modified": "2026-12-17T14:12:46.855695501",
+  "license": "Licence ouverte Etalab",
+  "num_observations": 5598,
+  "origin": "actu",
+  "label": "vent",
+  "query": "vent",
+  "news": [
+    {
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La vie aventureuse des « mamans nomades » : « On a fait tourner une mappemonde et on est partis dans le premier pays sur lequel on est tombés »",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/19/la-vie-aventureuse-des-mamans-nomades-on-a-fait-tourner-une-mappemonde-et-on-est-partis-dans-le-premier-pays-sur-lequel-on-est-tombes_6823351_4497916.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; ». Valeur = OBS_VALUE. Les colonnes contiennent des codes : leurs libellés sont dans labels.csv (COD_VAR/LIB_VAR pour les colonnes, COD_MOD/LIB_MOD pour les valeurs)."
+}

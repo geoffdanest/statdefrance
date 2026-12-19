@@ -1,0 +1,33 @@
+{
+  "source": "drees",
+  "dataset_id": "drees:organismes_complementaires_comptes_detailles",
+  "title": "Organismes complémentaires santé - Comptes détaillés",
+  "page": "https://data.drees.solidarites-sante.gouv.fr/explore/dataset/organismes_complementaires_comptes_detailles/",
+  "organization": "DREES",
+  "description": "La Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) met à disposition les comptes de résultat technique en santé des organismes complémentaires depuis 2011, par type d'organismes complémentaires et de contrats. Les prestations y sont ventilées par type de soins à partir de l'année 2014, selon le type d'organismes complémentaires ou le type de contrats. Unité : Millions d'euros. Champ : Organismes assujettis à la taxe de solidarité additionnelle et contrôlés par l’ACPR au 31/12 de chaque année. Source : ACPR, calculs Drees.",
+  "resource_title": "Organismes complémentaires santé - Comptes détaillés",
+  "resource_url": "https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/organismes_complementaires_comptes_detailles/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-11T10:27:04+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "vent",
+  "query": "vent",
+  "news": [
+    {
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La vie aventureuse des « mamans nomades » : « On a fait tourner une mappemonde et on est partis dans le premier pays sur lequel on est tombés »",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/19/la-vie-aventureuse-des-mamans-nomades-on-a-fait-tourner-une-mappemonde-et-on-est-partis-dans-le-premier-pays-sur-lequel-on-est-tombes_6823351_4497916.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}

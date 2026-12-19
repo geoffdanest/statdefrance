@@ -1,0 +1,33 @@
+{
+  "source": "sncf",
+  "dataset_id": "sncf:previweb-direction-des-achats-groupe-sncf-v4",
+  "title": "Achats : prévisions de consultations à 24 mois (previweb)",
+  "page": "https://ressources.data.sncf.com/explore/dataset/previweb-direction-des-achats-groupe-sncf-v4/",
+  "organization": "SNCF",
+  "description": "Informations Une mise à jour du jeu de données a été effectuée au cours du mois de décembre 2026. La Direction des Achats Groupe SNCF (DAG) publie les données de prévision de consultations à 24 mois, soit près de 500 consultations à venir sur toute la France métropolitaine et sur toutes les tranches de marchés. La DAG intervient en qualité de Centrale d’Achats du Groupe Public Unifié (GPU), conformément aux missions qui lui incombent en application de l’article 3 de ses statuts et à l’article L. 2113-2 du Code de la commande publique. Les onglets \"Tableau\" (téléchargeable ici Prévisions de marchés | Groupe SNCF ) et \"Carte\" présentent les données ventilées par régions métropolitaines. L'onglet \"Analyse\" permet de visualiser les données sous forme de graphique en tenant compte des éventuels filtres apportés (Catégories d'achats, Régions...). Les onglets \"Export\" et \"API\" permettent de télécharger les données ou de les récupérer de façon automatisée. Dans son rôle de “Centrale d’achats”, la DAG produit les achats transverses au travers de 8 Catégories d’achats, correspondant chacune à un marché de fournisseurs cohérent sur des familles d’achats transverses au groupe SNCF. Vous retrouverez le détail des huit Catégories d’achats concernées dans l’onglet Management de la production de ce jeu de données. Dans cet onglet vous retrouverez 4 sous-onglets : Organisation, Objectifs, Lexiques, Contacts avec toutes les informations utiles. Si vous avez une question contactez-nous : sncf.r",
+  "resource_title": "Achats : prévisions de consultations à 24 mois (previweb)",
+  "resource_url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/previweb-direction-des-achats-groupe-sncf-v4/exports/csv?delimiter=%3B&limit=200000",
+  "last_modified": "2026-12-07T08:15:20+00:00",
+  "license": "Licence ouverte",
+  "origin": "actu",
+  "label": "vent",
+  "query": "vent",
+  "news": [
+    {
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "link": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-[lestitres]",
+      "feed": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "title": "La vie aventureuse des « mamans nomades » : « On a fait tourner une mappemonde et on est partis dans le premier pays sur lequel on est tombés »",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/19/la-vie-aventureuse-des-mamans-nomades-on-a-fait-tourner-une-mappemonde-et-on-est-partis-dans-le-premier-pays-sur-lequel-on-est-tombes_6823351_4497916.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
+      "feed": "https://www.lemonde.fr/rss/une.xml"
+    }
+  ],
+  "lecture": "CSV séparé par « ; »."
+}
