@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "slot": "actu12",
-  "status": "validated",
+  "status": "published",
   "auto": true,
   "theme": "Santé",
   "palette": "nuit",
@@ -41,5 +41,8 @@
   "news_links": [
     "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html",
     "https://www.santepubliquefrance.fr/en/flu/national-bulletin/acute-respiratory-infections-flu-bronchiolitis-covid-19-bulletin-dated-december-16-2026"
-  ]
+  ],
+  "ig_media_id": "17918175999657764",
+  "ig_permalink": "https://www.instagram.com/p/DhILTsPmnYF/",
+  "published_at": "2026-12-19T12:03:10.927584+01:00"
 }
